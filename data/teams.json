@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-04T07:35:02-05:00",
+    "updated":  "2026-12-04T08:10:48-05:00",
     "asOf":  "Records entering Week 13 Sunday (after Thursday night)",
     "teams":  {
                   "Bills":  {
@@ -10,6 +10,14 @@
                                               {
                                                   "n":  "Josh Allen",
                                                   "p":  "QB"
+                                              },
+                                              {
+                                                  "n":  "James Cook III",
+                                                  "p":  "RB"
+                                              },
+                                              {
+                                                  "n":  "Dalton Kincaid",
+                                                  "p":  "TE"
                                               }
                                           ]
                             },
@@ -56,6 +64,10 @@
                                                  {
                                                      "n":  "Mason Rudolph",
                                                      "p":  "QB"
+                                                 },
+                                                 {
+                                                     "n":  "Jalen Ramsey",
+                                                     "p":  "CB"
                                                  }
                                              ]
                                },
@@ -91,7 +103,14 @@
                                  "d":  "South",
                                  "r":  "5-6",
                                  "stars":  [
-
+                                               {
+                                                   "n":  "C.J. Stroud",
+                                                   "p":  "QB"
+                                               },
+                                               {
+                                                   "n":  "Will Anderson Jr.",
+                                                   "p":  "EDGE"
+                                               }
                                            ]
                              },
                   "Colts":  {
@@ -107,7 +126,10 @@
                                  "d":  "South",
                                  "r":  "1-10",
                                  "stars":  [
-
+                                               {
+                                                   "n":  "Carnell Tate",
+                                                   "p":  "WR"
+                                               }
                                            ]
                              },
                   "Chiefs":  {
@@ -130,7 +152,14 @@
                                   "d":  "West",
                                   "r":  "8-3",
                                   "stars":  [
-
+                                                {
+                                                    "n":  "Courtland Sutton",
+                                                    "p":  "WR"
+                                                },
+                                                {
+                                                    "n":  "Zach Allen",
+                                                    "p":  "DE"
+                                                }
                                             ]
                               },
                   "Raiders":  {
@@ -152,6 +181,10 @@
                                                  {
                                                      "n":  "Justin Herbert",
                                                      "p":  "QB"
+                                                 },
+                                                 {
+                                                     "n":  "Khalil Mack",
+                                                     "p":  "EDGE"
                                                  }
                                              ]
                                },
@@ -168,7 +201,10 @@
                                      "d":  "East",
                                      "r":  "5-5-1",
                                      "stars":  [
-
+                                                   {
+                                                       "n":  "Stefon Diggs",
+                                                       "p":  "WR"
+                                                   }
                                                ]
                                  },
                   "Cowboys":  {
@@ -176,7 +212,10 @@
                                   "d":  "East",
                                   "r":  "5-7",
                                   "stars":  [
-
+                                                {
+                                                    "n":  "CeeDee Lamb",
+                                                    "p":  "WR"
+                                                }
                                             ]
                               },
                   "Eagles":  {
@@ -195,7 +234,10 @@
                                 "d":  "North",
                                 "r":  "9-2",
                                 "stars":  [
-
+                                              {
+                                                  "n":  "Caleb Williams",
+                                                  "p":  "QB"
+                                              }
                                           ]
                             },
                   "Lions":  {
@@ -203,6 +245,10 @@
                                 "d":  "North",
                                 "r":  "8-3",
                                 "stars":  [
+                                              {
+                                                  "n":  "Jared Goff",
+                                                  "p":  "QB"
+                                              },
                                               {
                                                   "n":  "Jahmyr Gibbs",
                                                   "p":  "RB"
@@ -214,7 +260,10 @@
                                   "d":  "North",
                                   "r":  "8-3",
                                   "stars":  [
-
+                                                {
+                                                    "n":  "Justin Jefferson",
+                                                    "p":  "WR"
+                                                }
                                             ]
                               },
                   "Packers":  {
@@ -222,7 +271,14 @@
                                   "d":  "North",
                                   "r":  "6-5",
                                   "stars":  [
-
+                                                {
+                                                    "n":  "Micah Parsons",
+                                                    "p":  "EDGE"
+                                                },
+                                                {
+                                                    "n":  "Josh Jacobs",
+                                                    "p":  "RB"
+                                                }
                                             ]
                               },
                   "Panthers":  {
@@ -230,7 +286,10 @@
                                    "d":  "South",
                                    "r":  "6-5",
                                    "stars":  [
-
+                                                 {
+                                                     "n":  "Chuba Hubbard",
+                                                     "p":  "RB"
+                                                 }
                                              ]
                                },
                   "Buccaneers":  {
@@ -238,7 +297,14 @@
                                      "d":  "South",
                                      "r":  "3-8",
                                      "stars":  [
-
+                                                   {
+                                                       "n":  "Baker Mayfield",
+                                                       "p":  "QB"
+                                                   },
+                                                   {
+                                                       "n":  "Bucky Irving",
+                                                       "p":  "RB"
+                                                   }
                                                ]
                                  },
                   "Falcons":  {
@@ -246,7 +312,10 @@
                                   "d":  "South",
                                   "r":  "3-8",
                                   "stars":  [
-
+                                                {
+                                                    "n":  "Bijan Robinson",
+                                                    "p":  "RB"
+                                                }
                                             ]
                               },
                   "Saints":  {
@@ -268,6 +337,10 @@
                                               {
                                                   "n":  "Brock Purdy",
                                                   "p":  "QB"
+                                              },
+                                              {
+                                                  "n":  "Christian McCaffrey",
+                                                  "p":  "RB"
                                               }
                                           ]
                             },
@@ -309,10 +382,6 @@
                                                   {
                                                       "n":  "Trey McBride",
                                                       "p":  "TE"
-                                                  },
-                                                  {
-                                                      "n":  "Jeremiyah Love",
-                                                      "p":  "RB"
                                                   }
                                               ]
                                 }

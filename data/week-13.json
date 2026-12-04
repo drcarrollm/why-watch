@@ -2,7 +2,7 @@
     "season":  2026,
     "week":  13,
     "label":  "Week 13 · Dec 3–7, 2026",
-    "updated":  "2026-12-04T07:35:02-05:00",
+    "updated":  "2026-12-04T08:10:48-05:00",
     "games":  [
                   {
                       "id":  "kc-lar",
@@ -99,7 +99,8 @@
                                   "San Francisco is chasing the NFC\u0027s No. 1 seed and the only first-round bye.",
                                   "The Giants\u0027 NFC East title odds: about 85% with a win, 63% with a loss (NFL.com).",
                                   "Brock Purdy, No. 2 in MVP odds, was limited in practice this week with an ankle sprain. A return isn\u0027t guaranteed, and backup Mac Jones is nursing an ankle too.",
-                                  "49ers favored by about 5.5 to 6.5, so the Giants need to keep it tight early."
+                                  "49ers favored by about 5.5 to 6.5, so the Giants need to keep it tight early.",
+                                  "The Giants are without QB Jaxson Dart, out for the rest of the regular season after knee surgery, and WR Malik Nabers (heel) sat out early-week practice."
                               ],
                       "src":  [
                                   {
@@ -113,6 +114,14 @@
                                   {
                                       "t":  "FanDuel: Purdy limited",
                                       "u":  "https://www.fanduel.com/research/nfl/player-news/injuries/brock-purdy-limited-in-practice-ahead-of-week-13-against-giants-december-6-2026"
+                                  },
+                                  {
+                                      "t":  "Yahoo: 49ers Purdy update",
+                                      "u":  "https://sports.yahoo.com/nfl/articles/49ers-offer-murky-brock-purdy-213313596.html"
+                                  },
+                                  {
+                                      "t":  "NBC Sports Week 13 injury report",
+                                      "u":  "https://www.nbcsports.com/fantasy/football/news/nfl-week-13-injury-report-deshaun-watsons-season-ends-ajb-to-ir-tee-higgins-still-sidelined"
                                   }
                               ],
                       "players":  [
@@ -124,7 +133,8 @@
                                   ],
                       "look":  [
                                    "Check who starts at quarterback for San Francisco. If it\u0027s Purdy, watch whether he moves off his spot or stays in the pocket on the injured ankle.",
-                                   "The Giants want a close game early; if they\u0027re within a score at halftime, the NFC East math gets interesting."
+                                   "The Giants want a close game early; if they\u0027re within a score at halftime, the NFC East math gets interesting.",
+                                   "Look for Malik Nabers in warmups: his coach said he\u0027ll probably play through a heel injury, and he\u0027s the Giants\u0027 best shot at a big play."
                                ]
                   },
                   {
@@ -171,6 +181,21 @@
                                           "n":  "Mason Rudolph",
                                           "t":  "Steelers",
                                           "p":  "QB"
+                                      },
+                                      {
+                                          "n":  "C.J. Stroud",
+                                          "t":  "Texans",
+                                          "p":  "QB"
+                                      },
+                                      {
+                                          "n":  "Will Anderson Jr.",
+                                          "t":  "Texans",
+                                          "p":  "EDGE"
+                                      },
+                                      {
+                                          "n":  "Jalen Ramsey",
+                                          "t":  "Steelers",
+                                          "p":  "CB"
                                       }
                                   ],
                       "look":  [
@@ -200,7 +225,8 @@
                       "why":  [
                                   "Two division leaders: Jacksonville leads the AFC South, Chicago is No. 2 in the NFC.",
                                   "Bears favored by about 3 to 3.5, so it should go to the wire.",
-                                  "A preview of a possible Super Bowl matchup between two young, rising rosters."
+                                  "A preview of a possible Super Bowl matchup between two young, rising rosters.",
+                                  "Jacksonville is banged up: OT Walker Little is feared to have a season-ending knee injury, and WR Parker Washington (shoulder), RB Bhayshul Tuten and TE Brenton Strange (concussion) missed early-week practice."
                               ],
                       "src":  [
                                   {
@@ -210,14 +236,27 @@
                                   {
                                       "t":  "Bleacher Report standings",
                                       "u":  "https://bleacherreport.com/articles/25539935-nfl-standings-2026-week-13-records-playoff-bracket-scenarios-and-wild-card-picture"
+                                  },
+                                  {
+                                      "t":  "CBS Week 13 injury updates",
+                                      "u":  "https://www.cbssports.com/nfl/news/nfl-week-13-injury-updates-chiefs-kenneth-walker-iii-returns/"
+                                  },
+                                  {
+                                      "t":  "NBC Sports Week 13 injury report",
+                                      "u":  "https://www.nbcsports.com/fantasy/football/news/nfl-week-13-injury-report-deshaun-watsons-season-ends-ajb-to-ir-tee-higgins-still-sidelined"
                                   }
                               ],
                       "players":  [
-
+                                      {
+                                          "n":  "Caleb Williams",
+                                          "t":  "Bears",
+                                          "p":  "QB"
+                                      }
                                   ],
                       "look":  [
                                    "Two young rosters with a combined 17-5 record: watch which quarterback handles the pressure late.",
-                                   "Chicago at home in December. Weather and the ground game could matter."
+                                   "Chicago at home in December. Weather and the ground game could matter.",
+                                   "Watch the Jaguars\u0027 left side of the line without Walker Little; early sacks would tell you Chicago\u0027s rush has the edge."
                                ]
                   },
                   {
@@ -297,7 +336,8 @@
                       "why":  [
                                   "Buffalo has the inside track to the AFC\u0027s No. 1 seed; New England is fighting for the 7th.",
                                   "Division rivalry, and Josh Allen is No. 3 in MVP odds.",
-                                  "The catch: Bills are about 9.5- to 10.5-point favorites, so a blowout is possible."
+                                  "The catch: Bills are about 9.5- to 10.5-point favorites, so a blowout is possible.",
+                                  "New England is without QB Drake Maye (fibula), reportedly out at least six weeks, plus WR A.J. Brown (IR)."
                               ],
                       "src":  [
                                   {
@@ -307,6 +347,10 @@
                                   {
                                       "t":  "Fox Sports Week 13 odds",
                                       "u":  "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games"
+                                  },
+                                  {
+                                      "t":  "NBC Sports Week 13 injury report",
+                                      "u":  "https://www.nbcsports.com/fantasy/football/news/nfl-week-13-injury-report-deshaun-watsons-season-ends-ajb-to-ir-tee-higgins-still-sidelined"
                                   }
                               ],
                       "players":  [
@@ -314,6 +358,16 @@
                                           "n":  "Josh Allen",
                                           "t":  "Bills",
                                           "p":  "QB"
+                                      },
+                                      {
+                                          "n":  "James Cook III",
+                                          "t":  "Bills",
+                                          "p":  "RB"
+                                      },
+                                      {
+                                          "n":  "Dalton Kincaid",
+                                          "t":  "Bills",
+                                          "p":  "TE"
                                       }
                                   ],
                       "look":  [
@@ -351,7 +405,16 @@
                                   }
                               ],
                       "players":  [
-
+                                      {
+                                          "n":  "Justin Jefferson",
+                                          "t":  "Vikings",
+                                          "p":  "WR"
+                                      },
+                                      {
+                                          "n":  "Chuba Hubbard",
+                                          "t":  "Panthers",
+                                          "p":  "RB"
+                                      }
                                   ],
                       "look":  [
                                    "Carolina leads the NFC South but trails Minnesota by two games; a win would make them a real threat.",
@@ -432,7 +495,8 @@
                                   "Matt LaFleur\u0027s future in Green Bay is being openly questioned, and the Packers are on the playoff edge.",
                                   "Saints coach Kellen Moore slid onto hot-seat lists after losing to Cincinnati.",
                                   "New Orleans (3-8) is in the top-10 draft mix, so its pick moves with every loss.",
-                                  "Packers favored by about 6 to 7."
+                                  "Packers favored by about 6 to 7.",
+                                  "New Orleans QB Tyler Shough (shoulder) is out indefinitely."
                               ],
                       "src":  [
                                   {
@@ -442,10 +506,23 @@
                                   {
                                       "t":  "Bleacher Report standings",
                                       "u":  "https://bleacherreport.com/articles/25539324-nfl-standings-2026-week-13-records-playoff-bracket-scenarios-and-wild-card-picture"
+                                  },
+                                  {
+                                      "t":  "NBC Sports Week 13 injury report",
+                                      "u":  "https://www.nbcsports.com/fantasy/football/news/nfl-week-13-injury-report-deshaun-watsons-season-ends-ajb-to-ir-tee-higgins-still-sidelined"
                                   }
                               ],
                       "players":  [
-
+                                      {
+                                          "n":  "Micah Parsons",
+                                          "t":  "Packers",
+                                          "p":  "EDGE"
+                                      },
+                                      {
+                                          "n":  "Josh Jacobs",
+                                          "t":  "Packers",
+                                          "p":  "RB"
+                                      }
                                   ],
                       "look":  [
                                    "If Green Bay struggles against a 3-8 team, the LaFleur questions get louder.",
@@ -491,6 +568,16 @@
                                           "n":  "Jahmyr Gibbs",
                                           "t":  "Lions",
                                           "p":  "RB"
+                                      },
+                                      {
+                                          "n":  "Jared Goff",
+                                          "t":  "Lions",
+                                          "p":  "QB"
+                                      },
+                                      {
+                                          "n":  "Bijan Robinson",
+                                          "t":  "Falcons",
+                                          "p":  "RB"
                                       }
                                   ],
                       "look":  [
@@ -520,7 +607,7 @@
                                   "Nick Sirianni\u0027s seat has been heating up for weeks as the Eagles\u0027 season unraveled after Jalen Hurts\u0027 blood clot in October.",
                                   "Philadelphia (4-7) has been in the top-10 draft range most of the season, and Arizona (3-9) is right there too.",
                                   "Eagles favored by only about 3 to 4.5, so it should stay close.",
-                                  "Saquon Barkley vs. an Arizona offense built around Trey McBride and Jeremiyah Love."
+                                  "Saquon Barkley (limited in practice with a neck stinger) faces an Arizona offense without rookie RB Jeremiyah Love, who is on IR with an ankle injury and targeting a Week 15 return."
                               ],
                       "src":  [
                                   {
@@ -534,6 +621,10 @@
                                   {
                                       "t":  "Dimers preview",
                                       "u":  "https://www.dimers.com/nfl/news/philadelphia-eagles-vs-arizona-cardinals-early-prediction-nfl-week-13-2026-ac"
+                                  },
+                                  {
+                                      "t":  "NBC Sports Week 13 injury report",
+                                      "u":  "https://www.nbcsports.com/fantasy/football/news/nfl-week-13-injury-report-deshaun-watsons-season-ends-ajb-to-ir-tee-higgins-still-sidelined"
                                   }
                               ],
                       "players":  [
@@ -546,16 +637,11 @@
                                           "n":  "Trey McBride",
                                           "t":  "Cardinals",
                                           "p":  "TE"
-                                      },
-                                      {
-                                          "n":  "Jeremiyah Love",
-                                          "t":  "Cardinals",
-                                          "p":  "RB"
                                       }
                                   ],
                       "look":  [
                                    "Nick Sirianni\u0027s seat: a loss to a 3-9 team could be the last straw.",
-                                   "Rookie Jeremiyah Love vs. Saquon Barkley, two backs at very different career stages.",
+                                   "Arizona\u0027s quarterback spot is unsettled: Carson Beck (back) missed early-week practice and Gardner Minshew has a feared torn UCL, so check who takes the first snap.",
                                    "Draft implications: both teams are in the top-10 pick range."
                                ]
                   },
@@ -607,6 +693,16 @@
                                           "n":  "Justin Herbert",
                                           "t":  "Chargers",
                                           "p":  "QB"
+                                      },
+                                      {
+                                          "n":  "Baker Mayfield",
+                                          "t":  "Buccaneers",
+                                          "p":  "QB"
+                                      },
+                                      {
+                                          "n":  "Khalil Mack",
+                                          "t":  "Chargers",
+                                          "p":  "EDGE"
                                       }
                                   ],
                       "look":  [
@@ -653,7 +749,16 @@
                                   }
                               ],
                       "players":  [
-
+                                      {
+                                          "n":  "Stefon Diggs",
+                                          "t":  "Commanders",
+                                          "p":  "WR"
+                                      },
+                                      {
+                                          "n":  "Carnell Tate",
+                                          "t":  "Titans",
+                                          "p":  "WR"
+                                      }
                                   ],
                       "look":  [
                                    "Washington has lost three straight. Another loss and the wild card is slipping away.",
@@ -682,7 +787,8 @@
                                   "Kansas City won Thursday and leads the AFC West by a half-game; a Denver win puts the Broncos back in first, where they hold the tiebreaker.",
                                   "The Broncos are coming off a lopsided loss to the Steelers that dropped them in NFL.com\u0027s power rankings.",
                                   "Miami (1-10) is one of three teams tied for the league\u0027s worst record, so the top of the draft is on the line.",
-                                  "The catch: Denver is favored by about two touchdowns."
+                                  "The catch: Denver is favored by about two touchdowns.",
+                                  "Miami lost RB De\u0027Von Achane to a season-ending torn ACL."
                               ],
                       "src":  [
                                   {
@@ -696,10 +802,18 @@
                                   {
                                       "t":  "SI: Week 13 playoff picture",
                                       "u":  "https://www.si.com/nfl/2026-nfl-playoff-picture-week-13-whos-in-whos-out"
+                                  },
+                                  {
+                                      "t":  "NBC Sports Week 13 injury report",
+                                      "u":  "https://www.nbcsports.com/fantasy/football/news/nfl-week-13-injury-report-deshaun-watsons-season-ends-ajb-to-ir-tee-higgins-still-sidelined"
                                   }
                               ],
                       "players":  [
-
+                                      {
+                                          "n":  "Courtland Sutton",
+                                          "t":  "Broncos",
+                                          "p":  "WR"
+                                      }
                                   ],
                       "look":  [
                                    "Denver needs a bounce-back after a lopsided loss in Pittsburgh; check whether the offense looks fixed.",
