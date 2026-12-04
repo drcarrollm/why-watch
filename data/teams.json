@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-03T12:00:00-05:00",
-    "asOf":  "Records entering Week 13",
+    "updated":  "2026-12-04T07:35:02-05:00",
+    "asOf":  "Records entering Week 13 Sunday (after Thursday night)",
     "teams":  {
                   "Bills":  {
                                 "c":  "AFC",
@@ -32,7 +32,7 @@
                   "Jets":  {
                                "c":  "AFC",
                                "d":  "East",
-                               "r":  "",
+                               "r":  "4-8",
                                "stars":  [
 
                                          ]
@@ -73,7 +73,7 @@
                   "Ravens":  {
                                  "c":  "AFC",
                                  "d":  "North",
-                                 "r":  "",
+                                 "r":  "4-8",
                                  "stars":  [
 
                                            ]
@@ -97,7 +97,7 @@
                   "Colts":  {
                                 "c":  "AFC",
                                 "d":  "South",
-                                "r":  "",
+                                "r":  "3-9",
                                 "stars":  [
 
                                           ]
@@ -113,7 +113,7 @@
                   "Chiefs":  {
                                  "c":  "AFC",
                                  "d":  "West",
-                                 "r":  "8-3",
+                                 "r":  "9-3",
                                  "stars":  [
                                                {
                                                    "n":  "Patrick Mahomes",
@@ -136,9 +136,12 @@
                   "Raiders":  {
                                   "c":  "AFC",
                                   "d":  "West",
-                                  "r":  "",
+                                  "r":  "5-7",
                                   "stars":  [
-
+                                                {
+                                                    "n":  "Fernando Mendoza",
+                                                    "p":  "QB"
+                                                }
                                             ]
                               },
                   "Chargers":  {
@@ -251,7 +254,10 @@
                                  "d":  "South",
                                  "r":  "3-8",
                                  "stars":  [
-
+                                               {
+                                                   "n":  "Spencer Rattler",
+                                                   "p":  "QB"
+                                               }
                                            ]
                              },
                   "49ers":  {
@@ -268,7 +274,7 @@
                   "Rams":  {
                                "c":  "NFC",
                                "d":  "West",
-                               "r":  "7-4",
+                               "r":  "7-5",
                                "stars":  [
                                              {
                                                  "n":  "Matthew Stafford",

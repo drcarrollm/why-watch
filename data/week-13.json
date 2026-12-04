@@ -2,7 +2,7 @@
     "season":  2026,
     "week":  13,
     "label":  "Week 13 · Dec 3–7, 2026",
-    "updated":  "2026-12-03T09:00:01-05:00",
+    "updated":  "2026-12-04T07:35:02-05:00",
     "games":  [
                   {
                       "id":  "kc-lar",
@@ -70,7 +70,12 @@
                                    "With Nacua and Adams out, notice who Stafford looks to on third down; a new top target could emerge tonight.",
                                    "Kenneth Walker III returns from a groin injury. If KC leans on the run, it\u0027s a sign they don\u0027t trust their protection.",
                                    "Stafford has 11 interceptions; any turnover could swing a game this close."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  17,
+                                    "h":  10
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "sf-nyg",
@@ -93,7 +98,7 @@
                       "why":  [
                                   "San Francisco is chasing the NFC\u0027s No. 1 seed and the only first-round bye.",
                                   "The Giants\u0027 NFC East title odds: about 85% with a win, 63% with a loss (NFL.com).",
-                                  "Brock Purdy, No. 2 in MVP odds, is coming off an ankle injury that cost him last week.",
+                                  "Brock Purdy, No. 2 in MVP odds, was limited in practice this week with an ankle sprain. A return isn\u0027t guaranteed, and backup Mac Jones is nursing an ankle too.",
                                   "49ers favored by about 5.5 to 6.5, so the Giants need to keep it tight early."
                               ],
                       "src":  [
@@ -104,6 +109,10 @@
                                   {
                                       "t":  "Fox Sports Week 13 odds",
                                       "u":  "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games"
+                                  },
+                                  {
+                                      "t":  "FanDuel: Purdy limited",
+                                      "u":  "https://www.fanduel.com/research/nfl/player-news/injuries/brock-purdy-limited-in-practice-ahead-of-week-13-against-giants-december-6-2026"
                                   }
                               ],
                       "players":  [
@@ -114,7 +123,7 @@
                                       }
                                   ],
                       "look":  [
-                                   "Watch Purdy\u0027s mobility on his injured ankle: does he move off his spot or stay in the pocket?",
+                                   "Check who starts at quarterback for San Francisco. If it\u0027s Purdy, watch whether he moves off his spot or stays in the pocket on the injured ankle.",
                                    "The Giants want a close game early; if they\u0027re within a score at halftime, the NFC East math gets interesting."
                                ]
                   },
@@ -230,7 +239,7 @@
                             },
                       "lede":  "The Battle of Ohio with real AFC North stakes, and Shedeur Sanders takes over in Cleveland after Deshaun Watson\u0027s season-ending knee injury.",
                       "why":  [
-                                  "Cincinnati is part of the AFC\u0027s four-way 8-3 pack behind Buffalo and leads Pittsburgh (7-4) in the North.",
+                                  "Cincinnati (8-3) is in the crowded AFC chase behind Buffalo and Kansas City, and leads Pittsburgh (7-4) in the North.",
                                   "Cleveland is 6-5 and still in the wild-card mix, so a home upset would scramble the division.",
                                   "Shedeur Sanders is expected to start the rest of the season after Watson fractured his tibial plateau; the Browns chose to evaluate him rather than sign a veteran.",
                                   "Bengals favored by about 6.5 to 8.5 with a low total (about 42.5), so expect a grinder."
@@ -570,6 +579,7 @@
                       "lede":  "The Chargers, holders of the No. 2 pick, visit a Tampa Bay team that has also lost its way. Jim Harbaugh\u0027s future is the subplot.",
                       "why":  [
                                   "The Chargers are 1-10 and hold the No. 2 pick in the 2027 draft; a win could cost them position in a three-way race with Tennessee and Miami.",
+                                  "Justin Herbert missed Week 12 with a concussion. He practiced fully Thursday but was still in the protocol, so his status could come down to the weekend.",
                                   "Reports say a parting of ways with Jim Harbaugh is on the radar, and Justin Herbert\u0027s regression has been a season-long puzzle.",
                                   "Tampa Bay (3-8) plays on a short week after Monday night football.",
                                   "Bucs favored by about 5.5 to 6.5."
@@ -586,6 +596,10 @@
                                   {
                                       "t":  "Bleacher Report draft order",
                                       "u":  "https://bleacherreport.com/articles/25539243-updated-2027-nfl-draft-order-after-week-12-results-who-could-titans-dolphins-take"
+                                  },
+                                  {
+                                      "t":  "Chargers.com injury report",
+                                      "u":  "https://www.chargers.com/news/justin-herbert-fantasy-buccaneers-injury-report-2026"
                                   }
                               ],
                       "players":  [
@@ -597,7 +611,7 @@
                                   ],
                       "look":  [
                                    "A Chargers win could cost them the No. 2 pick. Watch late-game decisions.",
-                                   "Justin Herbert\u0027s season-long slump: look for signs of the old deep-ball accuracy.",
+                                   "If Justin Herbert is cleared from the concussion protocol, look for signs of his old deep-ball accuracy after a season-long slump.",
                                    "Jim Harbaugh\u0027s sideline: reports say his future is uncertain."
                                ]
                   },
@@ -655,7 +669,7 @@
                       "when":  "Sun 4:05 ET · FOX",
                       "kick":  "2026-12-06T21:05:00Z",
                       "f":  {
-                                "stakes":  7,
+                                "stakes":  8,
                                 "stars":  5,
                                 "close":  2,
                                 "drama":  4,
@@ -665,7 +679,7 @@
                             },
                       "lede":  "Denver needs to bounce back from a lopsided loss in Pittsburgh to stay in the AFC West and seeding race. Miami is in the three-way chase for the top pick.",
                       "why":  [
-                                  "Denver is in the 8-3 pack chasing Buffalo for AFC seeding, and the AFC West with Kansas City.",
+                                  "Kansas City won Thursday and leads the AFC West by a half-game; a Denver win puts the Broncos back in first, where they hold the tiebreaker.",
                                   "The Broncos are coming off a lopsided loss to the Steelers that dropped them in NFL.com\u0027s power rankings.",
                                   "Miami (1-10) is one of three teams tied for the league\u0027s worst record, so the top of the draft is on the line.",
                                   "The catch: Denver is favored by about two touchdowns."
@@ -678,6 +692,10 @@
                                   {
                                       "t":  "Bleacher Report draft order",
                                       "u":  "https://bleacherreport.com/articles/25539243-updated-2027-nfl-draft-order-after-week-12-results-who-could-titans-dolphins-take"
+                                  },
+                                  {
+                                      "t":  "SI: Week 13 playoff picture",
+                                      "u":  "https://www.si.com/nfl/2026-nfl-playoff-picture-week-13-whos-in-whos-out"
                                   }
                               ],
                       "players":  [
@@ -686,7 +704,17 @@
                       "look":  [
                                    "Denver needs a bounce-back after a lopsided loss in Pittsburgh; check whether the offense looks fixed.",
                                    "Miami is in a three-way race for the top pick, so a Dolphins upset would reshuffle the draft order."
-                               ]
+                               ],
+                      "pf":  {
+                                 "stakes":  7,
+                                 "stars":  5,
+                                 "close":  2,
+                                 "drama":  4,
+                                 "fresh":  3,
+                                 "show":  4,
+                                 "draft":  8
+                             },
+                      "moved":  "Chiefs won Thursday and moved a half-game ahead in the AFC West, so Denver now needs this one to take first place back."
                   }
               ],
     "status":  "researched"
