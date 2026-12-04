@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b3a27">
+<meta name="description" content="A Watch Score for every NFL game: what's at stake, who to watch, and why it's worth the couch.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Why Watch">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>[hidden]{display:none!important}img{max-width:100%}</style><title>Why Watch This Game</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, a pocket companion for game night
+   IDEA a stadium scoreboard you carry: one number per game, the reasons behind it, and what to look for
+   PICTURE the next game's Watch Score dial, ring split into the seven factors, with your personal boost as a flag-yellow outer arc
+   COLOUR night turf green, chalk white, penalty-flag yellow accent
+   TYPE Barlow Condensed 800 display + Barlow text
+   LAYOUT phone first: sticky top bar (week picker, profile), hero with dial, lens chips, tap-to-open game cards; laptop: hero splits text and dial, cards in two columns */
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f1,#0c1611);--card:light-dark(#ffffff,#13221a);--ink:light-dark(#0e1a14,#eef3ee);--mute:light-dark(#4d5c53,#a3b3a8);--line:light-dark(#d9e0da,#24372c);--turf:#0f4a32;--turf2:#0b3a27;--chalk:#f4f7f2;--flag:#ffd21f;--bar:light-dark(#0f4a32,#5fcf95);--link:light-dark(#0f4a32,#8fe0b4);--up:light-dark(#127a45,#5fcf95);--down:light-dark(#b8321b,#ff8a6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em;line-height:1.05;margin:0}
+a{color:var(--link)}
+button,select,input{font:inherit;color:inherit}
+.pad{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.top{position:sticky;top:0;z-index:20;background:var(--turf2);color:var(--chalk);padding-top:calc(env(safe-area-inset-top,0px) + 8px);padding-bottom:8px}
+.top .wrap{display:flex;align-items:center;gap:10px}
+.logo{display:flex;align-items:center;gap:8px;font-family:"Barlow Condensed";font-weight:800;font-size:22px;white-space:nowrap;margin-right:auto}
+.logo svg{width:30px;height:30px;flex:none}
+.top select{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:8px 10px;min-height:42px;color:var(--chalk);max-width:52vw;font-weight:600}
+.top select option{color:#111}
+.you{background:var(--flag);color:#111;border:0;border-radius:999px;min-height:42px;padding:0 14px;font-weight:600;cursor:pointer;white-space:nowrap}
+.hero{background:var(--turf);color:var(--chalk);position:relative;overflow:hidden;padding-block:20px 26px}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,var(--turf) 0 10%,var(--turf2) 10% 20%);opacity:.6}
+.hero>*{position:relative}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:center}
+.slot{display:inline-block;background:var(--flag);color:#111;font-weight:600;font-size:14px;padding:2px 10px;border-radius:3px}
+.match{font-size:clamp(38px,7vw,72px);font-weight:800;margin:10px 0 4px}
+.rec{opacity:.85;font-size:15px}
+.lede{font-size:17px;max-width:58ch;margin:10px 0 12px}
+.hero h3{font-size:20px;margin:14px 0 8px;color:var(--flag)}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.why li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px}
+.why li i{font-style:normal;font-family:"Barlow Condensed";font-weight:800;background:rgba(255,255,255,.14);border-radius:3px;text-align:center;line-height:24px;height:24px}
+.dialbox{display:grid;justify-items:center;gap:10px}
+.fig{position:relative;width:min(100%,330px);aspect-ratio:1}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.pchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pchip{font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;background:var(--flag);color:#111;white-space:nowrap}
+.pchip.o{background:transparent;border:1px solid currentColor;color:inherit;font-weight:500}
+.banner{background:light-dark(#fff6cc,#2b2a12);border-bottom:1px solid var(--line);padding-block:10px;font-size:15px}
+.lens{padding-block:12px;border-bottom:1px solid var(--line);background:var(--card)}
+.lens .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;align-items:center}
+.lens .wrap::-webkit-scrollbar{display:none}
+.lens b{font-family:"Barlow Condensed";font-size:18px;white-space:nowrap;margin-right:4px}
+.chip{font-weight:600;font-size:15px;border:1px solid var(--line);background:transparent;padding:8px 14px;border-radius:999px;cursor:pointer;min-height:42px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.slate{padding-block:20px 40px}
+.slate h2{font-size:clamp(26px,3.4vw,36px)}
+.sub{color:var(--mute);margin:4px 0 16px;font-size:15px}
+.list{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+@media(min-width:980px){.list{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+.game{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.game.past{opacity:.72}
+.ghead{display:grid;grid-template-columns:64px minmax(0,1fr) 24px;gap:12px;padding:12px 14px;width:100%;text-align:left;background:none;border:0;cursor:pointer;align-items:center}
+.sc{font-family:"Barlow Condensed";font-weight:800;font-size:44px;line-height:.9;text-align:center}
+.sc small{display:block;font:600 11px Barlow;color:var(--mute);margin-top:4px}
+.gname{font-family:"Barlow Condensed";font-weight:700;font-size:24px;line-height:1.05}
+.gmeta{font-size:13px;color:var(--mute);margin-top:2px}
+.tier{display:inline-block;font:600 12px Barlow;padding:1px 7px;border-radius:3px;margin-top:5px}
+.t1{background:var(--flag);color:#111}.t2{background:var(--turf);color:#fff}.t3{background:var(--line);color:var(--ink)}.t4{border:1px solid var(--line);color:var(--mute)}
+.mv{font:600 12px Barlow;margin-left:6px}.mv.u{color:var(--up)}.mv.d{color:var(--down)}
+.chev{transition:transform .2s;color:var(--mute)}
+.game.open .chev{transform:rotate(180deg)}
+.gbody{padding:0 14px 14px;border-top:1px solid var(--line)}
+.gbody h4{font:700 17px "Barlow Condensed";margin:12px 0 6px}
+.gbody ul{margin:0;padding-left:18px}
+.gbody li{margin:3px 0}
+.math{font-size:14px;color:var(--mute);margin-top:10px}
+.bars{display:grid;gap:4px;font-size:13px;margin-top:6px}
+.bar{display:grid;grid-template-columns:90px minmax(0,1fr) 26px;gap:8px;align-items:center}
+.bar span:nth-child(2){height:7px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar b{display:block;height:100%;background:var(--c);border-radius:4px}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.src{font-size:13px;color:var(--mute);margin-top:10px}
+.final{display:flex;gap:10px;align-items:center;margin-top:10px;font-size:15px}
+.reveal{border:1px solid var(--line);background:transparent;border-radius:6px;padding:6px 10px;cursor:pointer;min-height:36px}
+.how{border-top:1px solid var(--line);padding-block:28px 48px}
+.how .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.how h2{font-size:28px;margin-bottom:8px}
+.how p,.how li{font-size:15px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center}
+.panel{background:var(--card);color:var(--ink);width:min(100%,560px);max-height:92svh;overflow:auto;border-radius:16px 16px 0 0;padding:20px max(18px,env(safe-area-inset-left,0px)) calc(20px + env(safe-area-inset-bottom,0px))}
+@media(min-width:700px){.sheet{align-items:center}.panel{border-radius:16px}}
+.panel h2{font-size:32px}
+.panel p{color:var(--mute);margin:4px 0 14px}
+.q{margin:14px 0}
+.q label,.q .ql{display:block;font-weight:600;margin-bottom:6px}
+.q select,.q input{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);min-height:46px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.row{display:flex;gap:10px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
+.btn{min-height:46px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;font-weight:600;cursor:pointer}
+.btn.p{background:var(--turf);color:#fff;border-color:var(--turf)}
+.toggle{display:flex;gap:10px;align-items:center;font-size:15px;margin-top:10px}
+.toggle input{width:20px;height:20px}
+.sliders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;margin-top:8px}
+.sliders label{display:grid;grid-template-columns:minmax(0,1fr) auto;font-size:14px;font-weight:500}
+.sliders input{grid-column:1/-1;width:100%;accent-color:var(--turf);min-height:28px;padding:0;border:0;background:none}
+details summary{cursor:pointer;font-weight:600;min-height:36px;display:flex;align-items:center}
+.err{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+@media(max-width:760px){.hgrid,.how .wrap{grid-template-columns:minmax(0,1fr)}.dialbox{order:-1}.fig{width:min(70vw,260px)}.logo span{display:none}}
+@media(prefers-reduced-motion:no-preference){.ring{transition:stroke-dasharray .5s ease}}
+</style>
+</head>
+<body>
+
+
+<header class="top pad">
+ <div class="wrap">
+  <div class="logo"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="36" fill="none" stroke="#ffffff" stroke-opacity=".2" stroke-width="14"/><circle cx="50" cy="50" r="36" fill="none" stroke="#ffd21f" stroke-width="14" stroke-dasharray="66 300" transform="rotate(-90 50 50)"/><circle cx="50" cy="50" r="36" fill="none" stroke="#5fcf95" stroke-width="14" stroke-dasharray="32 300" stroke-dashoffset="-70" transform="rotate(-90 50 50)"/><circle cx="50" cy="50" r="36" fill="none" stroke="#7fb2ff" stroke-width="14" stroke-dasharray="32 300" stroke-dashoffset="-106" transform="rotate(-90 50 50)"/><circle cx="50" cy="50" r="36" fill="none" stroke="#ff8a5c" stroke-width="14" stroke-dasharray="32 300" stroke-dashoffset="-142" transform="rotate(-90 50 50)"/><ellipse cx="50" cy="50" rx="17" ry="10" fill="#8a4520" transform="rotate(-35 50 50)"/></svg><span>Why Watch</span></div>
+  <label for="week" style="position:absolute;left:-9999px">Week</label>
+  <select id="week" aria-label="Choose week"></select>
+  <button class="you" id="youBtn">You</button>
+ </div>
+</header>
+
+<section class="hero pad" id="hero">
+ <div class="wrap hgrid">
+  <div>
+   <span class="slot" id="fslot">Loading</span>
+   <h1 class="match" id="fmatch">Why Watch This Game</h1>
+   <div class="rec" id="frec"></div>
+   <div class="pchips" id="fchips"></div>
+   <p class="lede" id="flede"></p>
+   <h3 id="flookh" hidden>What to watch for</h3>
+   <ul class="why" id="flook"></ul>
+  </div>
+  <div class="dialbox"><div class="fig" id="dial"></div></div>
+ </div>
+</section>
+
+<div class="banner pad" id="banner" hidden><div class="wrap" id="bannerText"></div></div>
+
+<nav class="lens pad" aria-label="Scoring lens"><div class="wrap"><b>Lens</b><span id="presets" style="display:contents"></span></div></nav>
+
+<main class="slate pad">
+ <div class="wrap">
+  <h2 id="slateTitle">This week, ranked</h2>
+  <p class="sub" id="slateSub">Tap a game for the storylines and what to watch for.</p>
+  <div class="list" id="list"><div class="err">Loading games…</div></div>
+ </div>
+</main>
+
+<section class="how pad">
+ <div class="wrap">
+  <div>
+   <h2>How the Watch Score works</h2>
+   <p>Each game is rated 0–10 on seven factors. Your lens sets the weights, and the score is the weighted total out of 100. Your answers in <b>You</b> add a personal boost on top: your team, your player, division rivals, and games that move your team's playoff or draft race.</p>
+   <div class="scroll"><table><thead><tr><th>Factor</th><th>Weight</th><th>What feeds it</th></tr></thead><tbody id="ftable"></tbody></table></div>
+  </div>
+  <div>
+   <h2>When it updates</h2>
+   <ul>
+    <li>Every morning, a research job checks news, injuries and standings for the current week and rewrites the scores.</li>
+    <li>On Sundays it also runs late afternoon and evening, so night games are re-scored after the early results.</li>
+    <li>Arrows on a game show how far its score moved since the last update, and why.</li>
+    <li>Future weeks show an <b>early look</b> estimated from records and the schedule. Full research arrives the Tuesday of game week.</li>
+   </ul>
+   <p class="mute" id="upd" style="color:var(--mute)"></p>
+  </div>
+ </div>
+</section>
+
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+ <form class="panel" id="pform">
+  <h2 id="sheetTitle">Make it yours</h2>
+  <p>Four quick questions, all optional. Answers stay on this device and tune every Watch Score to you.</p>
+  <div class="q"><label for="pTeam">Favorite team</label><select id="pTeam"></select></div>
+  <div class="q"><label for="pPlayer">Favorite player</label><input id="pPlayer" list="plist" placeholder="Start typing a name" autocomplete="off"><datalist id="plist"></datalist></div>
+  <div class="q"><span class="ql">Position you love to watch</span><div class="opts" id="pPos"></div></div>
+  <div class="q"><span class="ql">What makes a game fun for you?</span><div class="opts" id="pLens"></div></div>
+  <details><summary>Fine-tune the weights</summary><div class="sliders" id="sliders"></div></details>
+  <label class="toggle"><input type="checkbox" id="pSpoil" checked> Hide final scores until I tap</label>
+  <div class="row"><button type="button" class="btn" id="skipBtn">Skip for now</button><button type="submit" class="btn p">Save</button></div>
+ </form>
+</div>
+
+<script>
+{
+const F=[
+ {k:"stakes",n:"Stakes",w:30,c:"#ffd21f",d:"Playoff odds swing, division lead, No. 1 seed and bye, elimination risk"},
+ {k:"stars",n:"Star power",w:15,c:"#5fcf95",d:"MVP and award races, records and milestones, Hall of Fame résumés; stars ruled out subtract"},
+ {k:"close",n:"Closeness",w:15,c:"#7fb2ff",d:"How tight it should be, from the point spread"},
+ {k:"drama",n:"Drama",w:15,c:"#ff8a5c",d:"Hot seats, QB controversies, rivalries, revenge games, streaks, rumors"},
+ {k:"fresh",n:"New faces",w:10,c:"#c79bff",d:"Rookie starts, debuts, stars returning from injury"},
+ {k:"show",n:"Spectacle",w:10,c:"#4fd1d9",d:"Primetime or holiday slot, projected scoring, weather, venue"},
+ {k:"draft",n:"Draft stakes",w:5,c:"#e0e0e0",d:"Top-10 draft pick order on the line"}
+];
+const LENS={
+ "Balanced":{stakes:30,stars:15,close:15,drama:15,fresh:10,show:10,draft:5},
+ "Playoff chase":{stakes:50,stars:10,close:15,drama:10,fresh:5,show:5,draft:5},
+ "Drama":{stakes:15,stars:15,close:10,drama:40,fresh:10,show:10,draft:0},
+ "Stars & records":{stakes:15,stars:40,close:10,drama:10,fresh:10,show:15,draft:0},
+ "Close games":{stakes:20,stars:10,close:45,drama:10,fresh:5,show:10,draft:0},
+ "Future":{stakes:10,stars:10,close:10,drama:10,fresh:35,show:5,draft:20}
+};
+const POS={"QB":["QB"],"RB":["RB"],"WR":["WR"],"TE":["TE"],"Defense":["DE","DT","EDGE","LB","CB","S","DL","DB"],"Kicker":["K","P"]};
+const $=id=>document.getElementById(id);
+const esc=t=>String(t??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const safeUrl=u=>/^https?:\/\//i.test(String(u||""))?esc(u):"#";
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const num=v=>clamp(Math.round(+v||0),0,10);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let prof=store.get("ww-profile",null);
+let W={...LENS.Balanced},lensName="Balanced";
+if(prof&&prof.w){W={...prof.w};lensName=prof.lens||""}else if(prof&&prof.lens&&LENS[prof.lens]){W={...LENS[prof.lens]};lensName=prof.lens}
+let IDX=null,TEAMS={},WK=null,curWeek=null,open=new Set(),revealed=new Set(store.get("ww-revealed",[]));
+const team=n=>TEAMS[n]||{};
+function wp(r){if(!r)return null;const p=String(r).split("-").map(Number);if(p.some(isNaN))return null;const [w,l,t=0]=p,g=w+l+t;return g?(w+t/2)/g:null}
+function recOf(g,side){return (side==="a"?g.ar:g.hr)||team(side==="a"?g.a:g.h).r||""}
+function sameDiv(x,y){const a=team(x),b=team(y);return a.c&&a.c===b.c&&a.d===b.d}
+function estimate(g){
+ const pa=wp(recOf(g,"a"))??.5,ph=wp(recOf(g,"h"))??.5,rel=p=>clamp((p-.3)/.4,0,1),div=sameDiv(g.a,g.h),wk=WK?WK.week:13;
+ const late=wk>=16?1:0,prime=/8:1|8:2|Christmas|Sat|Thu|Mon|Netflix/.test(g.when||"");
+ const st=(team(g.a).stars||[]).length+(team(g.h).stars||[]).length;
+ return {stakes:num(2+7*(rel(pa)+rel(ph))/2+(div?1:0)+late),stars:num(3+1.5*st),close:num(10-14*Math.abs(pa-ph)),drama:num(3+(div?3:0)+late+((pa<.35||ph<.35)?1:0)),fresh:3,show:prime?7:4,draft:(pa<.35&&ph<.35)?8:(pa<.35||ph<.35)?4:0};
+}
+function estWhy(g){
+ const ra=recOf(g,"a"),rh=recOf(g,"h"),pa=wp(ra),ph=wp(rh),out=[];
+ if(sameDiv(g.a,g.h))out.push(`Division game: ${team(g.h).c} ${team(g.h).d} rivals, with tiebreakers on the line.`);
+ if(pa!=null&&ph!=null){
+  if(pa>=.55&&ph>=.55)out.push(`Both teams are in the playoff hunt (${ra} and ${rh}).`);
+  else if(pa<.35&&ph<.35)out.push(`Two of the league's worst records (${ra} and ${rh}), so draft order is on the line.`);
+  else if(Math.abs(pa-ph)<.12)out.push(`Evenly matched on paper: ${ra} vs. ${rh}.`);
+  else out.push(`${pa>ph?g.a:g.h} (${pa>ph?ra:rh}) should be favored over ${pa>ph?g.h:g.a} (${pa>ph?rh:ra}).`);
+ }
+ const stars=[...(team(g.a).stars||[]),...(team(g.h).stars||[])].map(s=>s.n);
+ if(stars.length)out.push(`Players to watch: ${stars.slice(0,3).join(", ")}.`);
+ if(/Christmas/.test(g.when))out.push("A Christmas Day game with the whole country watching.");
+ else if(/8:1|8:2/.test(g.when))out.push("Primetime spotlight.");
+ return out;
+}
+const factors=g=>g.f?Object.fromEntries(F.map(x=>[x.k,num(g.f[x.k])])):estimate(g);
+const base=(f,w=W)=>{const t=F.reduce((s,x)=>s+(w[x.k]||0),0);return t?Math.round(F.reduce((s,x)=>s+(w[x.k]||0)*f[x.k]/10,0)*100/t):0};
+function personal(g){
+ const out=[];if(!prof)return out;
+ const mine=prof.team,ts=[g.a,g.h];
+ if(mine&&ts.includes(mine))out.push(["Your team",20]);
+ else if(mine&&ts.some(t=>sameDiv(t,mine)))out.push(["Division rival",5]);
+ if(mine&&!ts.includes(mine)){
+  const pm=wp(team(mine).r);
+  if(pm!=null){
+   if(pm>=.45&&ts.some(t=>team(t).c===team(mine).c&&Math.abs((wp(recOf(g,t===g.a?"a":"h"))??0)-pm)<=.2&&(wp(recOf(g,t===g.a?"a":"h"))??0)>=.45))out.push(["Moves your playoff race",5]);
+   if(pm<.35&&ts.some(t=>(wp(recOf(g,t===g.a?"a":"h"))??1)<.35))out.push(["Draft race",4]);
+  }
+ }
+ const pl=(prof.player||"").trim().toLowerCase();
+ if(pl.length>2){
+  const roster=[...(g.players||[]).map(p=>p.n),...(team(g.a).stars||[]).map(s=>s.n),...(team(g.h).stars||[]).map(s=>s.n)];
+  const text=[g.lede,...(g.why||[]),...(g.look||[])].join(" ").toLowerCase();
+  const last=pl.split(/\s+/).pop();
+  if(roster.some(n=>n.toLowerCase().includes(pl))||text.includes(pl)||(last.length>3&&roster.some(n=>n.toLowerCase().endsWith(" "+last))))out.push([prof.player.trim(),10]);
+ }
+ if(prof.pos&&POS[prof.pos]){
+  const all=[...(g.players||[]),...(team(g.a).stars||[]),...(team(g.h).stars||[])],seen=new Set();
+  const c=all.filter(p=>POS[prof.pos].includes(p.p)&&!seen.has(p.n)&&seen.add(p.n)).length;
+  if(c)out.push([c>1&&prof.pos==="QB"?"QB duel":prof.pos+" spotlight",Math.min(6,3*c)]);
+ }
+ return out;
+}
+function total(g){const f=factors(g),b=base(f),p=personal(g),bonus=p.reduce((s,x)=>s+x[1],0);return {f,b,p,s:clamp(b+bonus,0,100)}}
+const tier=s=>s>=70?["Clear your evening","t1"]:s>=60?["Worth the couch","t2"]:s>=50?["Have it on","t3"]:["Check the highlights","t4"];
+const isFinal=g=>g.status==="final"||!!g.final||(g.kick&&!g.tbd&&Date.now()>Date.parse(g.kick)+4*3600e3);
+const isLive=g=>!isFinal(g)&&g.kick&&!g.tbd&&Date.now()>=Date.parse(g.kick);
+function moved(g){if(!g.pf||!g.f)return null;const d=base(factors(g))-base(Object.fromEntries(F.map(x=>[x.k,num(g.pf[x.k])])));return d?d:null}
+function pickFeat(gs){
+ if(WK&&IDX&&WK.week===IDX.current){
+  const up=gs.filter(g=>!isFinal(g)).sort((a,b)=>Date.parse(a.kick)-Date.parse(b.kick)||total(b).s-total(a).s);
+  if(up.length){const k=Date.parse(up[0].kick);return up.filter(g=>Date.parse(g.kick)===k).sort((a,b)=>total(b).s-total(a).s)[0]}
+ }
+ return [...gs].sort((a,b)=>total(b).s-total(a).s)[0];
+}
+function slotText(g){
+ if(isLive(g))return "Live now · "+g.when;
+ if(isFinal(g))return "Top game · "+g.when;
+ if(!(WK&&IDX&&WK.week===IDX.current))return "Top game · "+g.when;
+ const d=new Date(Date.parse(g.kick));return (d.toDateString()===new Date().toDateString()?"Tonight · ":"Next up · ")+g.when;
+}
+function drawHero(g){
+ const t=total(g),tr=tier(t.s);
+ $("fslot").textContent=slotText(g);
+ $("fmatch").textContent=g.a+" at "+g.h;
+ $("frec").textContent=(recOf(g,"a")||"—")+" at "+(recOf(g,"h")||"—");
+ $("fchips").innerHTML=t.p.map(p=>`<span class="pchip">${esc(p[0])} +${p[1]}</span>`).join("")+(g.f?"":`<span class="pchip o">Early look</span>`);
+ $("flede").textContent=g.lede||(g.f?"":"Early look based on records and schedule. Storylines arrive in game week.");
+ const look=(g.look&&g.look.length?g.look:(g.why&&g.why.length?g.why:estWhy(g))).slice(0,4);
+ $("flookh").hidden=!look.length;$("flookh").textContent=g.look&&g.look.length?"What to watch for":"Why it matters";
+ $("flook").innerHTML=look.map((w,i)=>`<li><i>${i+1}</i><span>${esc(w)}</span></li>`).join("");
+ const tot=F.reduce((a,x)=>a+(W[x.k]||0),0)||1,R=140,C=2*Math.PI*R,R2=168,C2=2*Math.PI*R2;let off=0;
+ const segs=F.map(x=>{const full=(W[x.k]||0)/tot*C,got=full*t.f[x.k]/10;const s=`<circle cx="180" cy="180" r="${R}" fill="none" stroke="rgba(255,255,255,.13)" stroke-width="30" stroke-dasharray="${Math.max(0,full-3)} ${C}" stroke-dashoffset="${-off}" transform="rotate(-90 180 180)"/><circle class="ring" cx="180" cy="180" r="${R}" fill="none" stroke="${x.c}" stroke-width="30" stroke-dasharray="${Math.max(0,got-3)} ${C}" stroke-dashoffset="${-off}" transform="rotate(-90 180 180)"/>`;off+=full;return s}).join("");
+ const bonus=t.s-t.b,arc=bonus>0?`<circle cx="180" cy="180" r="${R2}" fill="none" stroke="#ffd21f" stroke-width="8" stroke-linecap="round" stroke-dasharray="${bonus/100*C2} ${C2}" transform="rotate(-90 180 180)"/>`:"";
+ $("dial").innerHTML=`<svg viewBox="0 0 360 360" role="img" aria-label="Watch Score ${t.s} of 100">${segs}${arc}<text x="180" y="112" text-anchor="middle" font-family="Barlow" font-size="15" fill="#f4f7f2" opacity=".85">${bonus>0?"Your Watch Score":"Watch Score"}</text><text x="180" y="200" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="108" fill="#f4f7f2">${t.s}</text><text x="180" y="236" text-anchor="middle" font-family="Barlow" font-weight="600" font-size="17" fill="#ffd21f">${tr[0]}</text>${bonus>0?`<text x="180" y="260" text-anchor="middle" font-family="Barlow" font-size="14" fill="#f4f7f2" opacity=".8">${t.b} base + ${bonus} for you</text>`:""}</svg>`;
+}
+function card(g,rank){
+ const t=total(g),tr=tier(t.s),fin=isFinal(g),live=isLive(g),o=open.has(g.id),mv=moved(g),hide=!(prof?prof.spoil===false:false);
+ const why=(g.why&&g.why.length?g.why:estWhy(g)),look=g.look||[];
+ const src=(g.src||[]).slice(0,4).map(x=>`<a href="${safeUrl(x.u)}">${esc(x.t)}</a>`).join(" · ");
+ let finalHtml="";
+ if(g.final&&(g.final.a!=null)){const shown=!hide||revealed.has(g.id);finalHtml=`<div class="final"><b>Final</b>${shown?`<span>${esc(g.a)} ${esc(g.final.a)}, ${esc(g.h)} ${esc(g.final.h)}</span>`:`<button class="reveal" data-rv="${esc(g.id)}">Show score</button>`}</div>`}
+ return `<article class="game${fin?" past":""}${o?" open":""}" data-id="${esc(g.id)}">
+ <button class="ghead" aria-expanded="${o}" data-tg="${esc(g.id)}">
+  <div class="sc">${t.s}<small>${fin?"Final":live?"Live":"#"+rank}</small></div>
+  <div><div class="gname">${esc(g.a)} at ${esc(g.h)}</div><div class="gmeta">${esc(g.when)} · <span style="white-space:nowrap">${esc(recOf(g,"a")||"—")} vs ${esc(recOf(g,"h")||"—")}</span></div>
+   <span class="tier ${tr[1]}">${tr[0]}</span>${mv?`<span class="mv ${mv>0?"u":"d"}">${mv>0?"▲":"▼"} ${Math.abs(mv)}</span>`:""}${g.f?"":`<span class="tier t4" style="margin-left:6px">Early look</span>`}
+   ${t.p.length?`<div class="pchips">${t.p.map(p=>`<span class="pchip">${esc(p[0])} +${p[1]}</span>`).join("")}</div>`:""}
+  </div>
+  <svg class="chev" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+ </button>
+ ${o?`<div class="gbody">
+  ${g.lede?`<p style="margin:12px 0 0">${esc(g.lede)}</p>`:""}
+  ${g.moved?`<p class="math" style="margin-top:8px">Score moved: ${esc(g.moved)}</p>`:""}
+  ${finalHtml}
+  <h4>Why it matters</h4><ul>${why.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
+  ${look.length?`<h4>What to watch for</h4><ul>${look.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>`:""}
+  <h4>Score breakdown</h4>
+  <div class="bars">${F.map(x=>`<div class="bar"><span>${x.n}</span><span><b style="width:${t.f[x.k]*10}%;--c:${x.k==="stakes"?"var(--bar)":x.c}"></b></span><span>${t.f[x.k]}</span></div>`).join("")}</div>
+  <div class="math">${t.b} base (${esc(lensName||"custom")} lens)${t.p.map(p=>` + ${p[1]} ${esc(p[0])}`).join("")} = <b>${t.s}</b></div>
+  ${src?`<div class="src">Sources: ${src}</div>`:""}
+ </div>`:""}
+ </article>`;
+}
+function drawList(){
+ const gs=(WK&&WK.games)||[];
+ const r=gs.map(g=>({g,t:total(g),fin:isFinal(g)})).sort((a,b)=>(a.fin-b.fin)||(b.t.s-a.t.s));
+ let n=0;$("list").innerHTML=r.map(x=>card(x.g,x.fin?0:++n)).join("")||`<div class="err">No games listed for this week yet.</div>`;
+}
+function render(){
+ if(!WK)return;
+ const gs=WK.games||[];if(!gs.length){$("list").innerHTML=`<div class="err">No games listed for this week yet.</div>`;return}
+ drawHero(pickFeat(gs));drawList();
+ const early=WK.status!=="researched";
+ $("banner").hidden=!early;
+ $("bannerText").textContent=early?"Early look: these scores are estimated from team records and the schedule. Storylines, injuries and full scores arrive the Tuesday of game week.":"";
+ $("slateTitle").textContent=(WK.label||"This week").split("·")[0].trim()+", ranked for "+(prof&&prof.team?"you":"you to watch");
+ const u=WK.updated?new Date(WK.updated):null;
+ $("upd").textContent=u&&!isNaN(u)?"This week last updated "+u.toLocaleString([],{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+".":"";
+}
+function drawPresets(){
+ $("presets").innerHTML=Object.keys(LENS).map(n=>`<button class="chip" aria-pressed="${n===lensName}" data-l="${n}">${n}</button>`).join("");
+}
+$("presets").addEventListener("click",e=>{const b=e.target.closest("[data-l]");if(!b)return;lensName=b.dataset.l;W={...LENS[lensName]};prof={...(prof||{}),lens:lensName,w:null};store.set("ww-profile",prof);drawPresets();render()});
+$("list").addEventListener("click",e=>{
+ const rv=e.target.closest("[data-rv]");if(rv){revealed.add(rv.dataset.rv);store.set("ww-revealed",[...revealed]);drawList();return}
+ const b=e.target.closest("[data-tg]");if(!b)return;const id=b.dataset.tg;open.has(id)?open.delete(id):open.add(id);drawList();
+});
+$("week").addEventListener("change",e=>loadWeek(+e.target.value));
+async function getJSON(p){const r=await fetch(p,{cache:"no-store"});if(!r.ok)throw new Error(p+" "+r.status);return r.json()}
+async function loadWeek(n){
+ curWeek=n;const w=IDX.weeks.find(x=>x.n===n);
+ try{WK=await getJSON("data/"+w.file);WK.games=(WK.games||[]).filter(g=>g&&g.a&&g.h);open=new Set();render()}
+ catch(e){$("list").innerHTML=`<div class="err">Couldn't load ${esc(w.label)}. Try again in a moment.</div>`}
+ try{history.replaceState(null,"","#week-"+n)}catch(e){}
+}
+async function boot(){
+ try{
+  [IDX,TEAMS]=await Promise.all([getJSON("data/weeks.json"),getJSON("data/teams.json").then(d=>d.teams||{})]);
+  $("week").innerHTML=IDX.weeks.map(w=>`<option value="${w.n}">${esc(w.label.replace(/,\s*\d{4}/g,""))}${w.status==="researched"?"":" · early"}</option>`).join("");
+  const hm=/^#week-(\d+)$/.exec(location.hash||""),want=hm&&IDX.weeks.some(w=>w.n===+hm[1])?+hm[1]:IDX.current;
+  $("week").value=want;await loadWeek(want);fillSheet();
+  if(!prof)openSheet();
+ }catch(e){
+  $("fmatch").textContent="Couldn't load games";$("list").innerHTML=`<div class="err">The game data couldn't be loaded. Check your connection and reopen the app.</div>`;
+ }
+}
+// profile sheet
+function fillSheet(){
+ const divs={};Object.entries(TEAMS).forEach(([n,t])=>{const k=t.c+" "+t.d;(divs[k]=divs[k]||[]).push(n)});
+ $("pTeam").innerHTML=`<option value="">No favorite (just here for good football)</option>`+Object.keys(divs).sort().map(k=>`<optgroup label="${esc(k)}">${divs[k].sort().map(n=>`<option>${esc(n)}</option>`).join("")}</optgroup>`).join("");
+ const names=new Set();Object.values(TEAMS).forEach(t=>(t.stars||[]).forEach(s=>names.add(s.n)));((WK&&WK.games)||[]).forEach(g=>(g.players||[]).forEach(p=>names.add(p.n)));
+ $("plist").innerHTML=[...names].sort().map(n=>`<option value="${esc(n)}">`).join("");
+ $("pPos").innerHTML=Object.keys(POS).map(p=>`<button type="button" class="chip" data-pos="${p}" aria-pressed="false">${p}</button>`).join("");
+ $("pLens").innerHTML=Object.keys(LENS).map(n=>`<button type="button" class="chip" data-pl="${n}" aria-pressed="false">${n}</button>`).join("");
+ $("sliders").innerHTML=F.map(x=>`<label for="w-${x.k}"><span>${x.n}</span><span id="v-${x.k}">0</span><input type="range" id="w-${x.k}" min="0" max="60" step="5"></label>`).join("");
+}
+let draft={};
+function syncSheet(){
+ $("pTeam").value=draft.team||"";$("pPlayer").value=draft.player||"";$("pSpoil").checked=draft.spoil!==false;
+ syncChips();
+}
+function syncChips(){
+ $("pPos").querySelectorAll("[data-pos]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.pos===draft.pos)));
+ $("pLens").querySelectorAll("[data-pl]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.pl===draft.lens)));
+ F.forEach(x=>{$("w-"+x.k).value=draft.w[x.k];$("v-"+x.k).textContent=draft.w[x.k]});
+}
+function openSheet(){draft={...(prof||{}),w:{...W},lens:lensName};syncSheet();$("sheet").hidden=false;setTimeout(()=>$("pTeam").focus(),50)}
+function closeSheet(){$("sheet").hidden=true}
+$("youBtn").onclick=openSheet;
+$("pPos").addEventListener("click",e=>{const b=e.target.closest("[data-pos]");if(!b)return;draft.pos=draft.pos===b.dataset.pos?"":b.dataset.pos;syncChips()});
+$("pLens").addEventListener("click",e=>{const b=e.target.closest("[data-pl]");if(!b)return;draft.lens=b.dataset.pl;draft.w={...LENS[draft.lens]};syncChips()});
+$("sliders").addEventListener("input",e=>{const k=e.target.id.replace("w-","");draft.w[k]=+e.target.value;draft.lens="";$("v-"+k).textContent=draft.w[k];$("pLens").querySelectorAll("[data-pl]").forEach(b=>b.setAttribute("aria-pressed","false"))});
+$("skipBtn").onclick=()=>{if(!prof){prof={skipped:true,spoil:true};store.set("ww-profile",prof)}closeSheet();render()};
+$("sheet").addEventListener("click",e=>{if(e.target===$("sheet"))$("skipBtn").click()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("sheet").hidden)$("skipBtn").click()});
+$("pform").addEventListener("submit",e=>{
+ e.preventDefault();
+ prof={team:$("pTeam").value,player:$("pPlayer").value.trim(),pos:draft.pos||"",lens:draft.lens||"",w:draft.lens?null:{...draft.w},spoil:$("pSpoil").checked};
+ store.set("ww-profile",prof);
+ if(prof.lens&&LENS[prof.lens]){W={...LENS[prof.lens]};lensName=prof.lens}else{W={...draft.w};lensName=""}
+ closeSheet();drawPresets();render();
+});
+$("ftable").innerHTML=F.map(x=>`<tr><td><b>${x.n}</b></td><td class="n">${x.w}</td><td>${x.d}</td></tr>`).join("");
+drawPresets();boot();
+// pull fresh results while the app is open
+setInterval(async()=>{if(document.hidden||!IDX||curWeek==null)return;try{const w=IDX.weeks.find(x=>x.n===curWeek);const d=await getJSON("data/"+w.file);if(d.updated!==WK.updated){d.games=(d.games||[]).filter(g=>g&&g.a&&g.h);WK=d;render()}else render()}catch(e){}},10*60e3);
+}
+</script>
+
+<script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}</script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+{
+    "season":  2026,
+    "week":  17,
+    "label":  "Week 17 · Dec 31, 2026 – Jan 4, 2027",
+    "updated":  "2026-12-03T12:00:00-05:00",
+    "status":  "early",
+    "games":  [
+                  {
+                      "id":  "bal-cin",
+                      "a":  "Ravens",
+                      "h":  "Bengals",
+                      "when":  "Thu 8:15 ET · Prime Video",
+                      "kick":  "2027-01-01T01:15:00Z"
+                  },
+                  {
+                      "id":  "kc-lac",
+                      "a":  "Chiefs",
+                      "h":  "Chargers",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-03T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "den-ne",
+                      "a":  "Broncos",
+                      "h":  "Patriots",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-03T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "lar-tb",
+                      "a":  "Rams",
+                      "h":  "Buccaneers",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-03T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "was-jax",
+                      "a":  "Commanders",
+                      "h":  "Jaguars",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-03T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "buf-mia",
+                      "a":  "Bills",
+                      "h":  "Dolphins",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2027-01-03T18:00:00Z"
+                  },
+                  {
+                      "id":  "ind-cle",
+                      "a":  "Colts",
+                      "h":  "Browns",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2027-01-03T18:00:00Z"
+                  },
+                  {
+                      "id":  "min-nyj",
+                      "a":  "Vikings",
+                      "h":  "Jets",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2027-01-03T18:00:00Z"
+                  },
+                  {
+                      "id":  "no-atl",
+                      "a":  "Saints",
+                      "h":  "Falcons",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2027-01-03T18:00:00Z"
+                  },
+                  {
+                      "id":  "nyg-dal",
+                      "a":  "Giants",
+                      "h":  "Cowboys",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2027-01-03T18:00:00Z"
+                  },
+                  {
+                      "id":  "pit-ten",
+                      "a":  "Steelers",
+                      "h":  "Titans",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2027-01-03T18:00:00Z"
+                  },
+                  {
+                      "id":  "sea-car",
+                      "a":  "Seahawks",
+                      "h":  "Panthers",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2027-01-03T18:00:00Z"
+                  },
+                  {
+                      "id":  "lv-ari",
+                      "a":  "Raiders",
+                      "h":  "Cardinals",
+                      "when":  "Sun 4:05 ET · CBS",
+                      "kick":  "2027-01-03T21:05:00Z"
+                  },
+                  {
+                      "id":  "det-chi",
+                      "a":  "Lions",
+                      "h":  "Bears",
+                      "when":  "Sun 4:25 ET · FOX",
+                      "kick":  "2027-01-03T21:25:00Z"
+                  },
+                  {
+                      "id":  "phi-sf",
+                      "a":  "Eagles",
+                      "h":  "49ers",
+                      "when":  "Sun 8:20 ET · NBC",
+                      "kick":  "2027-01-04T01:20:00Z"
+                  },
+                  {
+                      "id":  "hou-gb",
+                      "a":  "Texans",
+                      "h":  "Packers",
+                      "when":  "Mon 8:15 ET · ESPN",
+                      "kick":  "2027-01-05T01:15:00Z"
+                  }
+              ]
+}

@@ -1,0 +1,693 @@
+{
+    "season":  2026,
+    "week":  13,
+    "label":  "Week 13 · Dec 3–7, 2026",
+    "updated":  "2026-12-03T09:00:01-05:00",
+    "games":  [
+                  {
+                      "id":  "kc-lar",
+                      "a":  "Chiefs",
+                      "h":  "Rams",
+                      "ar":  "8-3",
+                      "hr":  "7-4",
+                      "when":  "Thu 8:15 ET · Prime Video",
+                      "kick":  "2026-12-04T01:15:00Z",
+                      "f":  {
+                                "stakes":  8,
+                                "stars":  9,
+                                "close":  9,
+                                "drama":  8,
+                                "fresh":  3,
+                                "show":  7,
+                                "draft":  0
+                            },
+                      "lede":  "Two playoff teams, two franchise quarterbacks, and a line of about two points. The Rams bring a five-game win streak into SoFi; the Chiefs bring a patched-up offensive line.",
+                      "why":  [
+                                  "Seeding race on both sides: KC is in a four-way 8-3 logjam behind Buffalo, and LA holds the NFC\u0027s last wild-card spot.",
+                                  "Mahomes vs. Stafford, both cleared after full practices. Think back to their 105-point Monday-night shootout in 2018.",
+                                  "The Rams play without Puka Nacua (out for the season) and Davante Adams (IR), so watch who Stafford trusts, and his 11 interceptions.",
+                                  "KC ruled out guard Trey Smith, tackle Jaylon Moore, WR Jalen Royals and DT Omarr Norman-Lott; the Rams\u0027 pass rush against that line could decide the night.",
+                                  "Andy Reid vs. Sean McVay, two of the winningest active coaches. Chiefs favored by about 1.5 to 2.5."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "Rams injury report",
+                                      "u":  "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football"
+                                  },
+                                  {
+                                      "t":  "Yahoo: Chiefs final injury report",
+                                      "u":  "https://sports.yahoo.com/nfl/articles/chiefs-rams-week-13-final-183000114.html"
+                                  },
+                                  {
+                                      "t":  "SIC Score injury preview",
+                                      "u":  "https://sicscore.com/news/2026-nfl-week-13-thursday-night-football-injury-preview-chiefs-rams"
+                                  }
+                              ],
+                      "players":  [
+                                      {
+                                          "n":  "Patrick Mahomes",
+                                          "t":  "Chiefs",
+                                          "p":  "QB"
+                                      },
+                                      {
+                                          "n":  "Kenneth Walker III",
+                                          "t":  "Chiefs",
+                                          "p":  "RB"
+                                      },
+                                      {
+                                          "n":  "Matthew Stafford",
+                                          "t":  "Rams",
+                                          "p":  "QB"
+                                      },
+                                      {
+                                          "n":  "Tyler Higbee",
+                                          "t":  "Rams",
+                                          "p":  "TE"
+                                      }
+                                  ],
+                      "look":  [
+                                   "Count how often Mahomes is hurried in the first quarter. KC is missing two linemen, and the Rams\u0027 rush will test that early.",
+                                   "With Nacua and Adams out, notice who Stafford looks to on third down; a new top target could emerge tonight.",
+                                   "Kenneth Walker III returns from a groin injury. If KC leans on the run, it\u0027s a sign they don\u0027t trust their protection.",
+                                   "Stafford has 11 interceptions; any turnover could swing a game this close."
+                               ]
+                  },
+                  {
+                      "id":  "sf-nyg",
+                      "a":  "49ers",
+                      "h":  "Giants",
+                      "ar":  "10-1",
+                      "hr":  "7-3-1",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-06T18:00:00Z",
+                      "f":  {
+                                "stakes":  9,
+                                "stars":  7,
+                                "close":  6,
+                                "drama":  6,
+                                "fresh":  3,
+                                "show":  5,
+                                "draft":  0
+                            },
+                      "lede":  "The NFC\u0027s best record visits the NFC East leader. San Francisco is playing for the only first-round bye; New York is playing to hold off the division.",
+                      "why":  [
+                                  "San Francisco is chasing the NFC\u0027s No. 1 seed and the only first-round bye.",
+                                  "The Giants\u0027 NFC East title odds: about 85% with a win, 63% with a loss (NFL.com).",
+                                  "Brock Purdy, No. 2 in MVP odds, is coming off an ankle injury that cost him last week.",
+                                  "49ers favored by about 5.5 to 6.5, so the Giants need to keep it tight early."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "NFL.com playoff probabilities",
+                                      "u":  "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season"
+                                  },
+                                  {
+                                      "t":  "Fox Sports Week 13 odds",
+                                      "u":  "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games"
+                                  }
+                              ],
+                      "players":  [
+                                      {
+                                          "n":  "Brock Purdy",
+                                          "t":  "49ers",
+                                          "p":  "QB"
+                                      }
+                                  ],
+                      "look":  [
+                                   "Watch Purdy\u0027s mobility on his injured ankle: does he move off his spot or stay in the pocket?",
+                                   "The Giants want a close game early; if they\u0027re within a score at halftime, the NFC East math gets interesting."
+                               ]
+                  },
+                  {
+                      "id":  "hou-pit",
+                      "a":  "Texans",
+                      "h":  "Steelers",
+                      "ar":  "5-6",
+                      "hr":  "7-4",
+                      "when":  "Sun 8:20 ET · NBC",
+                      "kick":  "2026-12-07T01:20:00Z",
+                      "f":  {
+                                "stakes":  9,
+                                "stars":  5,
+                                "close":  8,
+                                "drama":  9,
+                                "fresh":  3,
+                                "show":  7,
+                                "draft":  2
+                            },
+                      "lede":  "Pittsburgh just moved on from Aaron Rodgers after a public fallout with Mike McCarthy, and Mason Rudolph gets the Sunday-night stage against a Houston team fighting for its season.",
+                      "why":  [
+                                  "A loss nearly ends Houston\u0027s season. They came into the week with about a 32% playoff chance.",
+                                  "The Rodgers saga: reports say he was benched (some say released) and then blasted McCarthy in a live TV interview. Mason Rudolph starts after leading a lopsided Week 12 win over Denver.",
+                                  "Houston is a slight road favorite (about 2.5 to 3), so this should be close.",
+                                  "Pittsburgh (7-4) can tighten its grip on a playoff spot in the AFC North race with Cincinnati.",
+                                  "Sunday night spotlight."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "NBC: how to watch Texans-Steelers",
+                                      "u":  "https://www.nbcphiladelphia.com/news/sports/nfl/texans-steelers-sunday-night-football-week-13-how-to-watch-nbc-peacock/4504712/"
+                                  },
+                                  {
+                                      "t":  "SI betting preview",
+                                      "u":  "https://www.si.com/betting/texans-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+                                  },
+                                  {
+                                      "t":  "CBS playoff projections",
+                                      "u":  "https://www.cbssports.com/nfl/news/predicting-nfl-playoff-field-bracket-week-13-2026/"
+                                  }
+                              ],
+                      "players":  [
+                                      {
+                                          "n":  "Mason Rudolph",
+                                          "t":  "Steelers",
+                                          "p":  "QB"
+                                      }
+                                  ],
+                      "look":  [
+                                   "All eyes on Mason Rudolph after the Rodgers fallout: can he run the offense in prime time?",
+                                   "Mike McCarthy\u0027s sideline demeanor tells you how the locker room is handling the week.",
+                                   "Houston is basically in an elimination game. Watch for aggressive fourth-down calls."
+                               ]
+                  },
+                  {
+                      "id":  "jax-chi",
+                      "a":  "Jaguars",
+                      "h":  "Bears",
+                      "ar":  "8-3",
+                      "hr":  "9-2",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-06T18:00:00Z",
+                      "f":  {
+                                "stakes":  8,
+                                "stars":  6,
+                                "close":  8,
+                                "drama":  6,
+                                "fresh":  5,
+                                "show":  6,
+                                "draft":  0
+                            },
+                      "lede":  "Two of the league\u0027s rising young rosters meet with a combined 17-5 record. Chicago is the NFC\u0027s No. 2 team; Jacksonville leads the AFC South.",
+                      "why":  [
+                                  "Two division leaders: Jacksonville leads the AFC South, Chicago is No. 2 in the NFC.",
+                                  "Bears favored by about 3 to 3.5, so it should go to the wire.",
+                                  "A preview of a possible Super Bowl matchup between two young, rising rosters."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "Yahoo Week 13 picks",
+                                      "u":  "https://sports.yahoo.com/nfl/articles/nfl-week-13-picks-rams-110000796.html"
+                                  },
+                                  {
+                                      "t":  "Bleacher Report standings",
+                                      "u":  "https://bleacherreport.com/articles/25539935-nfl-standings-2026-week-13-records-playoff-bracket-scenarios-and-wild-card-picture"
+                                  }
+                              ],
+                      "players":  [
+
+                                  ],
+                      "look":  [
+                                   "Two young rosters with a combined 17-5 record: watch which quarterback handles the pressure late.",
+                                   "Chicago at home in December. Weather and the ground game could matter."
+                               ]
+                  },
+                  {
+                      "id":  "cin-cle",
+                      "a":  "Bengals",
+                      "h":  "Browns",
+                      "ar":  "8-3",
+                      "hr":  "6-5",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-06T18:00:00Z",
+                      "f":  {
+                                "stakes":  8,
+                                "stars":  5,
+                                "close":  5,
+                                "drama":  7,
+                                "fresh":  7,
+                                "show":  3,
+                                "draft":  0
+                            },
+                      "lede":  "The Battle of Ohio with real AFC North stakes, and Shedeur Sanders takes over in Cleveland after Deshaun Watson\u0027s season-ending knee injury.",
+                      "why":  [
+                                  "Cincinnati is part of the AFC\u0027s four-way 8-3 pack behind Buffalo and leads Pittsburgh (7-4) in the North.",
+                                  "Cleveland is 6-5 and still in the wild-card mix, so a home upset would scramble the division.",
+                                  "Shedeur Sanders is expected to start the rest of the season after Watson fractured his tibial plateau; the Browns chose to evaluate him rather than sign a veteran.",
+                                  "Bengals favored by about 6.5 to 8.5 with a low total (about 42.5), so expect a grinder."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "NBC Sports: Watson injury, Sanders",
+                                      "u":  "https://www.nbcsportsphiladelphia.com/nfl/deshaun-watson-browns-torn-acl-injury-update-shedeur-sanders/770620/"
+                                  },
+                                  {
+                                      "t":  "Ravens.com AFC North roundup",
+                                      "u":  "https://www.baltimoreravens.com/news/deshaun-watson-season-ending-knee-injury-shedeur-sanders-joe-burrow-downplays-ankle-injury-steelers-trust-mason-rudolph-replacing-aaron-rodgers"
+                                  },
+                                  {
+                                      "t":  "Dimers preview",
+                                      "u":  "https://www.dimers.com/nfl/news/cincinnati-bengals-vs-cleveland-browns-early-prediction-nfl-week-13-2026-ac"
+                                  }
+                              ],
+                      "players":  [
+                                      {
+                                          "n":  "Joe Burrow",
+                                          "t":  "Bengals",
+                                          "p":  "QB"
+                                      },
+                                      {
+                                          "n":  "Shedeur Sanders",
+                                          "t":  "Browns",
+                                          "p":  "QB"
+                                      }
+                                  ],
+                      "look":  [
+                                   "Shedeur Sanders\u0027 first chance as Cleveland\u0027s long-term starter: watch his poise against blitzes.",
+                                   "Joe Burrow is the MVP favorite, and he\u0027s playing through an ankle issue he downplayed this week.",
+                                   "Low total, so field position and turnovers will decide it."
+                               ]
+                  },
+                  {
+                      "id":  "buf-ne",
+                      "a":  "Bills",
+                      "h":  "Patriots",
+                      "ar":  "10-1",
+                      "hr":  "6-5",
+                      "when":  "Sun 4:25 ET · CBS",
+                      "kick":  "2026-12-06T21:25:00Z",
+                      "f":  {
+                                "stakes":  7,
+                                "stars":  8,
+                                "close":  4,
+                                "drama":  8,
+                                "fresh":  4,
+                                "show":  7,
+                                "draft":  0
+                            },
+                      "lede":  "Buffalo is closing in on the AFC\u0027s top seed; New England is clinging to the 7th spot. Division rivalry, late-afternoon national window.",
+                      "why":  [
+                                  "Buffalo has the inside track to the AFC\u0027s No. 1 seed; New England is fighting for the 7th.",
+                                  "Division rivalry, and Josh Allen is No. 3 in MVP odds.",
+                                  "The catch: Bills are about 9.5- to 10.5-point favorites, so a blowout is possible."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "CBS playoff projections",
+                                      "u":  "https://www.cbssports.com/nfl/news/predicting-nfl-playoff-field-bracket-week-13-2026/"
+                                  },
+                                  {
+                                      "t":  "Fox Sports Week 13 odds",
+                                      "u":  "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games"
+                                  }
+                              ],
+                      "players":  [
+                                      {
+                                          "n":  "Josh Allen",
+                                          "t":  "Bills",
+                                          "p":  "QB"
+                                      }
+                                  ],
+                      "look":  [
+                                   "Josh Allen\u0027s MVP case: count his designed runs and scrambles; that\u0027s where he breaks defenses.",
+                                   "If New England keeps it within 10 into the fourth quarter, the wild-card race tightens."
+                               ]
+                  },
+                  {
+                      "id":  "car-min",
+                      "a":  "Panthers",
+                      "h":  "Vikings",
+                      "ar":  "6-5",
+                      "hr":  "8-3",
+                      "when":  "Sun 4:25 ET · CBS",
+                      "kick":  "2026-12-06T21:25:00Z",
+                      "f":  {
+                                "stakes":  8,
+                                "stars":  5,
+                                "close":  6,
+                                "drama":  5,
+                                "fresh":  5,
+                                "show":  5,
+                                "draft":  0
+                            },
+                      "lede":  "The NFC South leader visits the third-best team in the NFC North. Both teams\u0027 playoff paths shift with the result.",
+                      "why":  [
+                                  "Carolina currently holds the NFC\u0027s 4th seed as the NFC South leader.",
+                                  "Minnesota is 8-3 and fighting Detroit and Chicago in the NFC\u0027s toughest division.",
+                                  "Vikings favored by about 5.5 to 6.5; both teams\u0027 playoff odds swing hard on this one."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "Bleacher Nation playoff picture",
+                                      "u":  "https://www.bleachernation.com/bears/2026/12/01/nfl-playoff-picture-wk13/"
+                                  }
+                              ],
+                      "players":  [
+
+                                  ],
+                      "look":  [
+                                   "Carolina leads the NFC South but trails Minnesota by two games; a win would make them a real threat.",
+                                   "Watch how Minnesota\u0027s offense starts. They need to keep pace with Detroit and Chicago."
+                               ]
+                  },
+                  {
+                      "id":  "dal-sea",
+                      "a":  "Cowboys",
+                      "h":  "Seahawks",
+                      "ar":  "5-7",
+                      "hr":  "6-5",
+                      "when":  "Mon 8:15 ET · ESPN/ABC",
+                      "kick":  "2026-12-08T01:15:00Z",
+                      "f":  {
+                                "stakes":  6,
+                                "stars":  6,
+                                "close":  5,
+                                "drama":  8,
+                                "fresh":  2,
+                                "show":  7,
+                                "draft":  3
+                            },
+                      "lede":  "The defending champions are on the bubble, and their quarterback\u0027s job was openly questioned this week. Monday night closes the week in Seattle.",
+                      "why":  [
+                                  "The defending champs are on the playoff bubble (about 38% per CBS) and a loss could knock them out.",
+                                  "Sam Darnold\u0027s job was questioned this week before Mike Macdonald reaffirmed him as QB1.",
+                                  "Dallas at 5-7 is close to playing for next year.",
+                                  "Seahawks favored by 6.5 with a total around 51.5, so points are expected."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "Yahoo power rankings",
+                                      "u":  "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-13-seattles-super-bowl-encore-hinges-on-them-figuring-out-what-do-to-at-qb-044045074.html"
+                                  },
+                                  {
+                                      "t":  "ESPN Week 13 odds",
+                                      "u":  "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
+                                  }
+                              ],
+                      "players":  [
+                                      {
+                                          "n":  "Sam Darnold",
+                                          "t":  "Seahawks",
+                                          "p":  "QB"
+                                      },
+                                      {
+                                          "n":  "Jaxon Smith-Njigba",
+                                          "t":  "Seahawks",
+                                          "p":  "WR"
+                                      }
+                                  ],
+                      "look":  [
+                                   "Sam Darnold\u0027s job was just questioned publicly; a slow start would fire up the QB debate again.",
+                                   "Jaxon Smith-Njigba is second in Offensive Player of the Year odds; every big catch counts.",
+                                   "Total near 51.5: expect points under the Monday lights."
+                               ]
+                  },
+                  {
+                      "id":  "gb-no",
+                      "a":  "Packers",
+                      "h":  "Saints",
+                      "ar":  "6-5",
+                      "hr":  "3-8",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-06T18:00:00Z",
+                      "f":  {
+                                "stakes":  6,
+                                "stars":  4,
+                                "close":  5,
+                                "drama":  8,
+                                "fresh":  4,
+                                "show":  3,
+                                "draft":  6
+                            },
+                      "lede":  "Two coaches feeling the heat. Green Bay needs this one to stay on the playoff edge; New Orleans is sliding toward a high pick.",
+                      "why":  [
+                                  "Matt LaFleur\u0027s future in Green Bay is being openly questioned, and the Packers are on the playoff edge.",
+                                  "Saints coach Kellen Moore slid onto hot-seat lists after losing to Cincinnati.",
+                                  "New Orleans (3-8) is in the top-10 draft mix, so its pick moves with every loss.",
+                                  "Packers favored by about 6 to 7."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "DAZN hot seat",
+                                      "u":  "https://www.dazn.com/en-US/news/football/week-13-nfl-coaching-hot-seat-harbaugh-bowles/1mlcyi5eyh1yg1d1g1n68ze45o"
+                                  },
+                                  {
+                                      "t":  "Bleacher Report standings",
+                                      "u":  "https://bleacherreport.com/articles/25539324-nfl-standings-2026-week-13-records-playoff-bracket-scenarios-and-wild-card-picture"
+                                  }
+                              ],
+                      "players":  [
+
+                                  ],
+                      "look":  [
+                                   "If Green Bay struggles against a 3-8 team, the LaFleur questions get louder.",
+                                   "Saints\u0027 effort level late in the game shows whether they\u0027re still playing for Kellen Moore."
+                               ]
+                  },
+                  {
+                      "id":  "det-atl",
+                      "a":  "Lions",
+                      "h":  "Falcons",
+                      "ar":  "8-3",
+                      "hr":  "3-8",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-06T18:00:00Z",
+                      "f":  {
+                                "stakes":  6,
+                                "stars":  8,
+                                "close":  7,
+                                "drama":  4,
+                                "fresh":  3,
+                                "show":  7,
+                                "draft":  4
+                            },
+                      "lede":  "Jahmyr Gibbs and the Lions\u0027 offense head indoors in Atlanta with one of the week\u0027s highest totals.",
+                      "why":  [
+                                  "Jahmyr Gibbs is the heavy Offensive Player of the Year favorite and 4th in MVP odds; every touch adds to his case.",
+                                  "Detroit needs wins to keep pace in the NFC North.",
+                                  "Total around 52.5 to 54.5, one of the highest of the week. Lions favored by about 3.5 to 5.5.",
+                                  "Atlanta (3-8) is in the top-10 draft mix."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "Yahoo Week 13 storylines",
+                                      "u":  "https://sports.yahoo.com/nfl/betting/article/nfl-week-13-betting-5-biggest-storylines-including-the-bills-and-49ers-closing-in-on-no-1-seeds-151429229.html"
+                                  },
+                                  {
+                                      "t":  "Fox Sports Week 13 odds",
+                                      "u":  "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games"
+                                  }
+                              ],
+                      "players":  [
+                                      {
+                                          "n":  "Jahmyr Gibbs",
+                                          "t":  "Lions",
+                                          "p":  "RB"
+                                      }
+                                  ],
+                      "look":  [
+                                   "Jahmyr Gibbs is the OPOY favorite: track his total yards; 150+ would boost his case.",
+                                   "Indoors with a total over 52, so this could turn into a shootout."
+                               ]
+                  },
+                  {
+                      "id":  "phi-ari",
+                      "a":  "Eagles",
+                      "h":  "Cardinals",
+                      "ar":  "4-7",
+                      "hr":  "3-9",
+                      "when":  "Sun 4:05 ET · FOX",
+                      "kick":  "2026-12-06T21:05:00Z",
+                      "f":  {
+                                "stakes":  2,
+                                "stars":  5,
+                                "close":  8,
+                                "drama":  8,
+                                "fresh":  5,
+                                "show":  4,
+                                "draft":  7
+                            },
+                      "lede":  "A lost season in Philadelphia, a coach under fire, and a close line in the desert. Both teams are playing for pride and draft position.",
+                      "why":  [
+                                  "Nick Sirianni\u0027s seat has been heating up for weeks as the Eagles\u0027 season unraveled after Jalen Hurts\u0027 blood clot in October.",
+                                  "Philadelphia (4-7) has been in the top-10 draft range most of the season, and Arizona (3-9) is right there too.",
+                                  "Eagles favored by only about 3 to 4.5, so it should stay close.",
+                                  "Saquon Barkley vs. an Arizona offense built around Trey McBride and Jeremiyah Love."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "Inquirer: Sirianni seat",
+                                      "u":  "https://www.inquirer.com/eagles/nick-sirianni-cowboys-loss-monday-night-football-nfl-week-7-20261027.html"
+                                  },
+                                  {
+                                      "t":  "theScore matchup",
+                                      "u":  "https://www.thescore.com/nfl/event/140764"
+                                  },
+                                  {
+                                      "t":  "Dimers preview",
+                                      "u":  "https://www.dimers.com/nfl/news/philadelphia-eagles-vs-arizona-cardinals-early-prediction-nfl-week-13-2026-ac"
+                                  }
+                              ],
+                      "players":  [
+                                      {
+                                          "n":  "Saquon Barkley",
+                                          "t":  "Eagles",
+                                          "p":  "RB"
+                                      },
+                                      {
+                                          "n":  "Trey McBride",
+                                          "t":  "Cardinals",
+                                          "p":  "TE"
+                                      },
+                                      {
+                                          "n":  "Jeremiyah Love",
+                                          "t":  "Cardinals",
+                                          "p":  "RB"
+                                      }
+                                  ],
+                      "look":  [
+                                   "Nick Sirianni\u0027s seat: a loss to a 3-9 team could be the last straw.",
+                                   "Rookie Jeremiyah Love vs. Saquon Barkley, two backs at very different career stages.",
+                                   "Draft implications: both teams are in the top-10 pick range."
+                               ]
+                  },
+                  {
+                      "id":  "lac-tb",
+                      "a":  "Chargers",
+                      "h":  "Buccaneers",
+                      "ar":  "1-10",
+                      "hr":  "3-8",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-06T18:00:00Z",
+                      "f":  {
+                                "stakes":  1,
+                                "stars":  4,
+                                "close":  6,
+                                "drama":  7,
+                                "fresh":  2,
+                                "show":  3,
+                                "draft":  9
+                            },
+                      "lede":  "The Chargers, holders of the No. 2 pick, visit a Tampa Bay team that has also lost its way. Jim Harbaugh\u0027s future is the subplot.",
+                      "why":  [
+                                  "The Chargers are 1-10 and hold the No. 2 pick in the 2027 draft; a win could cost them position in a three-way race with Tennessee and Miami.",
+                                  "Reports say a parting of ways with Jim Harbaugh is on the radar, and Justin Herbert\u0027s regression has been a season-long puzzle.",
+                                  "Tampa Bay (3-8) plays on a short week after Monday night football.",
+                                  "Bucs favored by about 5.5 to 6.5."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "Chargers.com preview",
+                                      "u":  "https://www.chargers.com/news/buccaneers-week-13-justin-herbert-2026"
+                                  },
+                                  {
+                                      "t":  "Yardbarker: Harbaugh",
+                                      "u":  "https://www.yardbarker.com/r/20261128/0/ar/44616519_13132"
+                                  },
+                                  {
+                                      "t":  "Bleacher Report draft order",
+                                      "u":  "https://bleacherreport.com/articles/25539243-updated-2027-nfl-draft-order-after-week-12-results-who-could-titans-dolphins-take"
+                                  }
+                              ],
+                      "players":  [
+                                      {
+                                          "n":  "Justin Herbert",
+                                          "t":  "Chargers",
+                                          "p":  "QB"
+                                      }
+                                  ],
+                      "look":  [
+                                   "A Chargers win could cost them the No. 2 pick. Watch late-game decisions.",
+                                   "Justin Herbert\u0027s season-long slump: look for signs of the old deep-ball accuracy.",
+                                   "Jim Harbaugh\u0027s sideline: reports say his future is uncertain."
+                               ]
+                  },
+                  {
+                      "id":  "was-ten",
+                      "a":  "Commanders",
+                      "h":  "Titans",
+                      "ar":  "5-5-1",
+                      "hr":  "1-10",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-06T18:00:00Z",
+                      "f":  {
+                                "stakes":  4,
+                                "stars":  3,
+                                "close":  7,
+                                "drama":  4,
+                                "fresh":  4,
+                                "show":  3,
+                                "draft":  8
+                            },
+                      "lede":  "Washington needs to stop a three-game slide to stay in the wild-card picture; Tennessee holds the No. 1 pick.",
+                      "why":  [
+                                  "Washington (5-5-1) has lost three straight and is fading from the NFC wild-card race.",
+                                  "Tennessee is 1-10 with six straight losses and holds the No. 1 pick; Ohio State WR Jeremiah Smith is the top prospect in most mocks.",
+                                  "Commanders favored by about 3.5 to 5.5 with a total near 49.5."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "Yardbarker preview",
+                                      "u":  "https://www.yardbarker.com/nfl/articles/commanders_high_octane_offense_meets_titans_defensive_wall/s1_17615_41319121"
+                                  },
+                                  {
+                                      "t":  "FanSided mock draft",
+                                      "u":  "https://fansided.com/nfl/nfl-mock-draft-2027-updated-draft-order-and-projected-top-10-picks-after-week-12"
+                                  },
+                                  {
+                                      "t":  "Dimers odds",
+                                      "u":  "https://www.dimers.com/bet-hub/nfl/schedule/2026_13_ten_was"
+                                  }
+                              ],
+                      "players":  [
+
+                                  ],
+                      "look":  [
+                                   "Washington has lost three straight. Another loss and the wild card is slipping away.",
+                                   "Tennessee holds the No. 1 pick; every Titans loss makes Jeremiah Smith more likely."
+                               ]
+                  },
+                  {
+                      "id":  "mia-den",
+                      "a":  "Dolphins",
+                      "h":  "Broncos",
+                      "ar":  "1-10",
+                      "hr":  "8-3",
+                      "when":  "Sun 4:05 ET · FOX",
+                      "kick":  "2026-12-06T21:05:00Z",
+                      "f":  {
+                                "stakes":  7,
+                                "stars":  5,
+                                "close":  2,
+                                "drama":  4,
+                                "fresh":  3,
+                                "show":  4,
+                                "draft":  8
+                            },
+                      "lede":  "Denver needs to bounce back from a lopsided loss in Pittsburgh to stay in the AFC West and seeding race. Miami is in the three-way chase for the top pick.",
+                      "why":  [
+                                  "Denver is in the 8-3 pack chasing Buffalo for AFC seeding, and the AFC West with Kansas City.",
+                                  "The Broncos are coming off a lopsided loss to the Steelers that dropped them in NFL.com\u0027s power rankings.",
+                                  "Miami (1-10) is one of three teams tied for the league\u0027s worst record, so the top of the draft is on the line.",
+                                  "The catch: Denver is favored by about two touchdowns."
+                              ],
+                      "src":  [
+                                  {
+                                      "t":  "NFL.com power rankings",
+                                      "u":  "https://www.nfl.com/news/nfl-power-rankings-week-13-2026-nfl-season"
+                                  },
+                                  {
+                                      "t":  "Bleacher Report draft order",
+                                      "u":  "https://bleacherreport.com/articles/25539243-updated-2027-nfl-draft-order-after-week-12-results-who-could-titans-dolphins-take"
+                                  }
+                              ],
+                      "players":  [
+
+                                  ],
+                      "look":  [
+                                   "Denver needs a bounce-back after a lopsided loss in Pittsburgh; check whether the offense looks fixed.",
+                                   "Miami is in a three-way race for the top pick, so a Dolphins upset would reshuffle the draft order."
+                               ]
+                  }
+              ],
+    "status":  "researched"
+}

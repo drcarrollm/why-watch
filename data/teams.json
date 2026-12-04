@@ -1,0 +1,314 @@
+{
+    "updated":  "2026-12-03T12:00:00-05:00",
+    "asOf":  "Records entering Week 13",
+    "teams":  {
+                  "Bills":  {
+                                "c":  "AFC",
+                                "d":  "East",
+                                "r":  "10-1",
+                                "stars":  [
+                                              {
+                                                  "n":  "Josh Allen",
+                                                  "p":  "QB"
+                                              }
+                                          ]
+                            },
+                  "Patriots":  {
+                                   "c":  "AFC",
+                                   "d":  "East",
+                                   "r":  "6-5",
+                                   "stars":  [
+
+                                             ]
+                               },
+                  "Dolphins":  {
+                                   "c":  "AFC",
+                                   "d":  "East",
+                                   "r":  "1-10",
+                                   "stars":  [
+
+                                             ]
+                               },
+                  "Jets":  {
+                               "c":  "AFC",
+                               "d":  "East",
+                               "r":  "",
+                               "stars":  [
+
+                                         ]
+                           },
+                  "Bengals":  {
+                                  "c":  "AFC",
+                                  "d":  "North",
+                                  "r":  "8-3",
+                                  "stars":  [
+                                                {
+                                                    "n":  "Joe Burrow",
+                                                    "p":  "QB"
+                                                }
+                                            ]
+                              },
+                  "Steelers":  {
+                                   "c":  "AFC",
+                                   "d":  "North",
+                                   "r":  "7-4",
+                                   "stars":  [
+                                                 {
+                                                     "n":  "Mason Rudolph",
+                                                     "p":  "QB"
+                                                 }
+                                             ]
+                               },
+                  "Browns":  {
+                                 "c":  "AFC",
+                                 "d":  "North",
+                                 "r":  "6-5",
+                                 "stars":  [
+                                               {
+                                                   "n":  "Shedeur Sanders",
+                                                   "p":  "QB"
+                                               }
+                                           ]
+                             },
+                  "Ravens":  {
+                                 "c":  "AFC",
+                                 "d":  "North",
+                                 "r":  "",
+                                 "stars":  [
+
+                                           ]
+                             },
+                  "Jaguars":  {
+                                  "c":  "AFC",
+                                  "d":  "South",
+                                  "r":  "8-3",
+                                  "stars":  [
+
+                                            ]
+                              },
+                  "Texans":  {
+                                 "c":  "AFC",
+                                 "d":  "South",
+                                 "r":  "5-6",
+                                 "stars":  [
+
+                                           ]
+                             },
+                  "Colts":  {
+                                "c":  "AFC",
+                                "d":  "South",
+                                "r":  "",
+                                "stars":  [
+
+                                          ]
+                            },
+                  "Titans":  {
+                                 "c":  "AFC",
+                                 "d":  "South",
+                                 "r":  "1-10",
+                                 "stars":  [
+
+                                           ]
+                             },
+                  "Chiefs":  {
+                                 "c":  "AFC",
+                                 "d":  "West",
+                                 "r":  "8-3",
+                                 "stars":  [
+                                               {
+                                                   "n":  "Patrick Mahomes",
+                                                   "p":  "QB"
+                                               },
+                                               {
+                                                   "n":  "Kenneth Walker III",
+                                                   "p":  "RB"
+                                               }
+                                           ]
+                             },
+                  "Broncos":  {
+                                  "c":  "AFC",
+                                  "d":  "West",
+                                  "r":  "8-3",
+                                  "stars":  [
+
+                                            ]
+                              },
+                  "Raiders":  {
+                                  "c":  "AFC",
+                                  "d":  "West",
+                                  "r":  "",
+                                  "stars":  [
+
+                                            ]
+                              },
+                  "Chargers":  {
+                                   "c":  "AFC",
+                                   "d":  "West",
+                                   "r":  "1-10",
+                                   "stars":  [
+                                                 {
+                                                     "n":  "Justin Herbert",
+                                                     "p":  "QB"
+                                                 }
+                                             ]
+                               },
+                  "Giants":  {
+                                 "c":  "NFC",
+                                 "d":  "East",
+                                 "r":  "7-3-1",
+                                 "stars":  [
+
+                                           ]
+                             },
+                  "Commanders":  {
+                                     "c":  "NFC",
+                                     "d":  "East",
+                                     "r":  "5-5-1",
+                                     "stars":  [
+
+                                               ]
+                                 },
+                  "Cowboys":  {
+                                  "c":  "NFC",
+                                  "d":  "East",
+                                  "r":  "5-7",
+                                  "stars":  [
+
+                                            ]
+                              },
+                  "Eagles":  {
+                                 "c":  "NFC",
+                                 "d":  "East",
+                                 "r":  "4-7",
+                                 "stars":  [
+                                               {
+                                                   "n":  "Saquon Barkley",
+                                                   "p":  "RB"
+                                               }
+                                           ]
+                             },
+                  "Bears":  {
+                                "c":  "NFC",
+                                "d":  "North",
+                                "r":  "9-2",
+                                "stars":  [
+
+                                          ]
+                            },
+                  "Lions":  {
+                                "c":  "NFC",
+                                "d":  "North",
+                                "r":  "8-3",
+                                "stars":  [
+                                              {
+                                                  "n":  "Jahmyr Gibbs",
+                                                  "p":  "RB"
+                                              }
+                                          ]
+                            },
+                  "Vikings":  {
+                                  "c":  "NFC",
+                                  "d":  "North",
+                                  "r":  "8-3",
+                                  "stars":  [
+
+                                            ]
+                              },
+                  "Packers":  {
+                                  "c":  "NFC",
+                                  "d":  "North",
+                                  "r":  "6-5",
+                                  "stars":  [
+
+                                            ]
+                              },
+                  "Panthers":  {
+                                   "c":  "NFC",
+                                   "d":  "South",
+                                   "r":  "6-5",
+                                   "stars":  [
+
+                                             ]
+                               },
+                  "Buccaneers":  {
+                                     "c":  "NFC",
+                                     "d":  "South",
+                                     "r":  "3-8",
+                                     "stars":  [
+
+                                               ]
+                                 },
+                  "Falcons":  {
+                                  "c":  "NFC",
+                                  "d":  "South",
+                                  "r":  "3-8",
+                                  "stars":  [
+
+                                            ]
+                              },
+                  "Saints":  {
+                                 "c":  "NFC",
+                                 "d":  "South",
+                                 "r":  "3-8",
+                                 "stars":  [
+
+                                           ]
+                             },
+                  "49ers":  {
+                                "c":  "NFC",
+                                "d":  "West",
+                                "r":  "10-1",
+                                "stars":  [
+                                              {
+                                                  "n":  "Brock Purdy",
+                                                  "p":  "QB"
+                                              }
+                                          ]
+                            },
+                  "Rams":  {
+                               "c":  "NFC",
+                               "d":  "West",
+                               "r":  "7-4",
+                               "stars":  [
+                                             {
+                                                 "n":  "Matthew Stafford",
+                                                 "p":  "QB"
+                                             },
+                                             {
+                                                 "n":  "Tyler Higbee",
+                                                 "p":  "TE"
+                                             }
+                                         ]
+                           },
+                  "Seahawks":  {
+                                   "c":  "NFC",
+                                   "d":  "West",
+                                   "r":  "6-5",
+                                   "stars":  [
+                                                 {
+                                                     "n":  "Sam Darnold",
+                                                     "p":  "QB"
+                                                 },
+                                                 {
+                                                     "n":  "Jaxon Smith-Njigba",
+                                                     "p":  "WR"
+                                                 }
+                                             ]
+                               },
+                  "Cardinals":  {
+                                    "c":  "NFC",
+                                    "d":  "West",
+                                    "r":  "3-9",
+                                    "stars":  [
+                                                  {
+                                                      "n":  "Trey McBride",
+                                                      "p":  "TE"
+                                                  },
+                                                  {
+                                                      "n":  "Jeremiyah Love",
+                                                      "p":  "RB"
+                                                  }
+                                              ]
+                                }
+              }
+}

@@ -1,0 +1,121 @@
+{
+    "season":  2026,
+    "week":  15,
+    "label":  "Week 15 · Dec 17–21, 2026",
+    "updated":  "2026-12-03T12:00:00-05:00",
+    "status":  "early",
+    "games":  [
+                  {
+                      "id":  "sf-lac",
+                      "a":  "49ers",
+                      "h":  "Chargers",
+                      "when":  "Thu 8:15 ET · Prime Video",
+                      "kick":  "2026-12-18T01:15:00Z"
+                  },
+                  {
+                      "id":  "sea-phi",
+                      "a":  "Seahawks",
+                      "h":  "Eagles",
+                      "when":  "Sat 5:00 ET · FOX",
+                      "kick":  "2026-12-19T22:00:00Z"
+                  },
+                  {
+                      "id":  "chi-buf",
+                      "a":  "Bears",
+                      "h":  "Bills",
+                      "when":  "Sat 8:20 ET · CBS",
+                      "kick":  "2026-12-20T01:20:00Z"
+                  },
+                  {
+                      "id":  "bal-pit",
+                      "a":  "Ravens",
+                      "h":  "Steelers",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-20T18:00:00Z"
+                  },
+                  {
+                      "id":  "atl-was",
+                      "a":  "Falcons",
+                      "h":  "Commanders",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-20T18:00:00Z"
+                  },
+                  {
+                      "id":  "cin-car",
+                      "a":  "Bengals",
+                      "h":  "Panthers",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-20T18:00:00Z"
+                  },
+                  {
+                      "id":  "cle-nyg",
+                      "a":  "Browns",
+                      "h":  "Giants",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-20T18:00:00Z"
+                  },
+                  {
+                      "id":  "ind-ten",
+                      "a":  "Colts",
+                      "h":  "Titans",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-20T18:00:00Z"
+                  },
+                  {
+                      "id":  "jax-hou",
+                      "a":  "Jaguars",
+                      "h":  "Texans",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-20T18:00:00Z"
+                  },
+                  {
+                      "id":  "mia-gb",
+                      "a":  "Dolphins",
+                      "h":  "Packers",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-20T18:00:00Z"
+                  },
+                  {
+                      "id":  "no-tb",
+                      "a":  "Saints",
+                      "h":  "Buccaneers",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-20T18:00:00Z"
+                  },
+                  {
+                      "id":  "nyj-ari",
+                      "a":  "Jets",
+                      "h":  "Cardinals",
+                      "when":  "Sun 4:05 ET · FOX",
+                      "kick":  "2026-12-20T21:05:00Z"
+                  },
+                  {
+                      "id":  "dal-lar",
+                      "a":  "Cowboys",
+                      "h":  "Rams",
+                      "when":  "Sun 4:25 ET · CBS",
+                      "kick":  "2026-12-20T21:25:00Z"
+                  },
+                  {
+                      "id":  "den-lv",
+                      "a":  "Broncos",
+                      "h":  "Raiders",
+                      "when":  "Sun 4:25 ET · CBS",
+                      "kick":  "2026-12-20T21:25:00Z"
+                  },
+                  {
+                      "id":  "det-min",
+                      "a":  "Lions",
+                      "h":  "Vikings",
+                      "when":  "Sun 8:20 ET · NBC",
+                      "kick":  "2026-12-21T01:20:00Z"
+                  },
+                  {
+                      "id":  "ne-kc",
+                      "a":  "Patriots",
+                      "h":  "Chiefs",
+                      "when":  "Mon 8:15 ET · ABC",
+                      "kick":  "2026-12-22T01:15:00Z"
+                  }
+              ]
+}

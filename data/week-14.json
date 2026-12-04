@@ -1,0 +1,114 @@
+{
+    "season":  2026,
+    "week":  14,
+    "label":  "Week 14 · Dec 10–14, 2026",
+    "updated":  "2026-12-03T12:00:00-05:00",
+    "status":  "early",
+    "games":  [
+                  {
+                      "id":  "min-ne",
+                      "a":  "Vikings",
+                      "h":  "Patriots",
+                      "when":  "Thu 8:15 ET · Prime Video",
+                      "kick":  "2026-12-11T01:15:00Z"
+                  },
+                  {
+                      "id":  "chi-mia",
+                      "a":  "Bears",
+                      "h":  "Dolphins",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-13T18:00:00Z"
+                  },
+                  {
+                      "id":  "atl-cle",
+                      "a":  "Falcons",
+                      "h":  "Browns",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-13T18:00:00Z"
+                  },
+                  {
+                      "id":  "den-nyj",
+                      "a":  "Broncos",
+                      "h":  "Jets",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-13T18:00:00Z"
+                  },
+                  {
+                      "id":  "hou-was",
+                      "a":  "Texans",
+                      "h":  "Commanders",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-13T18:00:00Z"
+                  },
+                  {
+                      "id":  "ind-phi",
+                      "a":  "Colts",
+                      "h":  "Eagles",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-13T18:00:00Z"
+                  },
+                  {
+                      "id":  "kc-cin",
+                      "a":  "Chiefs",
+                      "h":  "Bengals",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-13T18:00:00Z"
+                  },
+                  {
+                      "id":  "no-car",
+                      "a":  "Saints",
+                      "h":  "Panthers",
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-13T18:00:00Z"
+                  },
+                  {
+                      "id":  "tb-bal",
+                      "a":  "Buccaneers",
+                      "h":  "Ravens",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-13T18:00:00Z"
+                  },
+                  {
+                      "id":  "ten-det",
+                      "a":  "Titans",
+                      "h":  "Lions",
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-13T18:00:00Z"
+                  },
+                  {
+                      "id":  "lac-lv",
+                      "a":  "Chargers",
+                      "h":  "Raiders",
+                      "when":  "Sun 4:05 ET · CBS",
+                      "kick":  "2026-12-13T21:05:00Z"
+                  },
+                  {
+                      "id":  "lar-sf",
+                      "a":  "Rams",
+                      "h":  "49ers",
+                      "when":  "Sun 4:25 ET · FOX",
+                      "kick":  "2026-12-13T21:25:00Z"
+                  },
+                  {
+                      "id":  "nyg-sea",
+                      "a":  "Giants",
+                      "h":  "Seahawks",
+                      "when":  "Sun 4:25 ET · FOX",
+                      "kick":  "2026-12-13T21:25:00Z"
+                  },
+                  {
+                      "id":  "buf-gb",
+                      "a":  "Bills",
+                      "h":  "Packers",
+                      "when":  "Sun 8:20 ET · NBC",
+                      "kick":  "2026-12-14T01:20:00Z"
+                  },
+                  {
+                      "id":  "pit-jax",
+                      "a":  "Steelers",
+                      "h":  "Jaguars",
+                      "when":  "Mon 8:15 ET · ESPN",
+                      "kick":  "2026-12-15T01:15:00Z"
+                  }
+              ]
+}

@@ -1,0 +1,137 @@
+{
+    "season":  2026,
+    "week":  18,
+    "label":  "Week 18 · Jan 9–10, 2027",
+    "updated":  "2026-12-03T12:00:00-05:00",
+    "status":  "early",
+    "games":  [
+                  {
+                      "id":  "atl-car",
+                      "a":  "Falcons",
+                      "h":  "Panthers",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "chi-min",
+                      "a":  "Bears",
+                      "h":  "Vikings",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "cle-cin",
+                      "a":  "Browns",
+                      "h":  "Bengals",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "dal-was",
+                      "a":  "Cowboys",
+                      "h":  "Commanders",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "det-gb",
+                      "a":  "Lions",
+                      "h":  "Packers",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "jax-ind",
+                      "a":  "Jaguars",
+                      "h":  "Colts",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "lac-den",
+                      "a":  "Chargers",
+                      "h":  "Broncos",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "lv-kc",
+                      "a":  "Raiders",
+                      "h":  "Chiefs",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "mia-ne",
+                      "a":  "Dolphins",
+                      "h":  "Patriots",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "nyj-buf",
+                      "a":  "Jets",
+                      "h":  "Bills",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "phi-nyg",
+                      "a":  "Eagles",
+                      "h":  "Giants",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "pit-bal",
+                      "a":  "Steelers",
+                      "h":  "Ravens",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "sf-ari",
+                      "a":  "49ers",
+                      "h":  "Cardinals",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "sea-lar",
+                      "a":  "Seahawks",
+                      "h":  "Rams",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "tb-no",
+                      "a":  "Buccaneers",
+                      "h":  "Saints",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  },
+                  {
+                      "id":  "ten-hou",
+                      "a":  "Titans",
+                      "h":  "Texans",
+                      "when":  "Sun time TBD",
+                      "kick":  "2027-01-10T18:00:00Z",
+                      "tbd":  true
+                  }
+              ]
+}

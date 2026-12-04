@@ -1,0 +1,43 @@
+{
+    "season":  2026,
+    "current":  13,
+    "updated":  "2026-12-03T12:00:00-05:00",
+    "weeks":  [
+                  {
+                      "n":  13,
+                      "label":  "Week 13 · Dec 3–7, 2026",
+                      "file":  "week-13.json",
+                      "status":  "researched"
+                  },
+                  {
+                      "n":  14,
+                      "label":  "Week 14 · Dec 10–14, 2026",
+                      "file":  "week-14.json",
+                      "status":  "early"
+                  },
+                  {
+                      "n":  15,
+                      "label":  "Week 15 · Dec 17–21, 2026",
+                      "file":  "week-15.json",
+                      "status":  "early"
+                  },
+                  {
+                      "n":  16,
+                      "label":  "Week 16 · Dec 24–28, 2026",
+                      "file":  "week-16.json",
+                      "status":  "early"
+                  },
+                  {
+                      "n":  17,
+                      "label":  "Week 17 · Dec 31, 2026 – Jan 4, 2027",
+                      "file":  "week-17.json",
+                      "status":  "early"
+                  },
+                  {
+                      "n":  18,
+                      "label":  "Week 18 · Jan 9–10, 2027",
+                      "file":  "week-18.json",
+                      "status":  "early"
+                  }
+              ]
+}
