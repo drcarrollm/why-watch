@@ -2,7 +2,7 @@
     "season":  2026,
     "week":  13,
     "label":  "Week 13 · Dec 3–7, 2026",
-    "updated":  "2026-12-07T07:37:35-05:00",
+    "updated":  "2026-12-07T08:08:40-05:00",
     "games":  [
                   {
                       "id":  "kc-lar",
@@ -472,7 +472,7 @@
                       "why":  [
                                   "Seattle (6-5) sits a game behind Los Angeles and Green Bay (both 7-5) for the NFC\u0027s No. 7 seed; a win pulls the defending champs level, a loss puts them two back with five to play.",
                                   "Sam Darnold\u0027s job was questioned before Mike Macdonald reaffirmed him as QB1, and backup Drew Lock is now out for the season, so the job is Darnold\u0027s either way.",
-                                  "Dallas at 5-7 is close to playing for next year, and the Cowboys are missing TE Jake Ferguson and WRs KaVontae Turpin and Jonathan Mingo.",
+                                  "Dallas at 5-7 is close to playing for next year, and the Cowboys are missing TE Jake Ferguson and WRs KaVontae Turpin and Jonathan Mingo. They also waived Von Miller this week to activate first-round pick Malachi Lawrence.",
                                   "Seattle has injuries of its own: rookie RB Jadarian Price is out for the season and RT Abraham Lucas and DT Jarran Reed are out, though LG Quenton Nelson is back.",
                                   "Seahawks favored by about a touchdown with a total around 51.5, so points are expected."
                               ],
@@ -496,6 +496,10 @@
                                   {
                                       "t":  "The RX: Darnold starts, Lock out",
                                       "u":  "https://www.therx.com/nfl/cowboys-seahawks-mnf-betting-odds-mnf-dec-7-2026/56836/"
+                                  },
+                                  {
+                                      "t":  "Yahoo: Cowboys rule out 5",
+                                      "u":  "https://sports.yahoo.com/nfl/articles/cowboys-ruled-5-players-monday-143453882.html"
                                   }
                               ],
                       "players":  [

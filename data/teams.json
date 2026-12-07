@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-07T07:37:35-05:00",
+    "updated":  "2026-12-07T08:08:40-05:00",
     "asOf":  "Records entering Week 13 Monday night",
     "teams":  {
                   "Bills":  {
@@ -26,7 +26,10 @@
                                    "d":  "East",
                                    "r":  "7-5",
                                    "stars":  [
-
+                                                 {
+                                                     "n":  "Tommy DeVito",
+                                                     "p":  "QB"
+                                                 }
                                              ]
                                },
                   "Dolphins":  {
@@ -34,7 +37,10 @@
                                    "d":  "East",
                                    "r":  "1-11",
                                    "stars":  [
-
+                                                 {
+                                                     "n":  "Kyle McCord",
+                                                     "p":  "QB"
+                                                 }
                                              ]
                                },
                   "Jets":  {
@@ -42,7 +48,10 @@
                                "d":  "East",
                                "r":  "4-8",
                                "stars":  [
-
+                                             {
+                                                 "n":  "Geno Smith",
+                                                 "p":  "QB"
+                                             }
                                          ]
                            },
                   "Bengals":  {
@@ -128,7 +137,14 @@
                                 "d":  "South",
                                 "r":  "3-9",
                                 "stars":  [
-
+                                              {
+                                                  "n":  "Jonathan Taylor",
+                                                  "p":  "RB"
+                                              },
+                                              {
+                                                  "n":  "Anthony Richardson",
+                                                  "p":  "QB"
+                                              }
                                           ]
                             },
                   "Titans":  {
@@ -203,7 +219,10 @@
                                  "d":  "East",
                                  "r":  "7-4-1",
                                  "stars":  [
-
+                                               {
+                                                   "n":  "J.J. McCarthy",
+                                                   "p":  "QB"
+                                               }
                                            ]
                              },
                   "Commanders":  {
