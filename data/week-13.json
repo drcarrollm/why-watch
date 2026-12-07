@@ -2,7 +2,7 @@
     "season":  2026,
     "week":  13,
     "label":  "Week 13 · Dec 3–7, 2026",
-    "updated":  "2026-12-04T08:10:48-05:00",
+    "updated":  "2026-12-07T07:37:35-05:00",
     "games":  [
                   {
                       "id":  "kc-lar",
@@ -135,7 +135,12 @@
                                    "Check who starts at quarterback for San Francisco. If it\u0027s Purdy, watch whether he moves off his spot or stays in the pocket on the injured ankle.",
                                    "The Giants want a close game early; if they\u0027re within a score at halftime, the NFC East math gets interesting.",
                                    "Look for Malik Nabers in warmups: his coach said he\u0027ll probably play through a heel injury, and he\u0027s the Giants\u0027 best shot at a big play."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  33,
+                                    "h":  23
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "hou-pit",
@@ -202,7 +207,12 @@
                                    "All eyes on Mason Rudolph after the Rodgers fallout: can he run the offense in prime time?",
                                    "Mike McCarthy\u0027s sideline demeanor tells you how the locker room is handling the week.",
                                    "Houston is basically in an elimination game. Watch for aggressive fourth-down calls."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  10,
+                                    "h":  13
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "jax-chi",
@@ -257,7 +267,12 @@
                                    "Two young rosters with a combined 17-5 record: watch which quarterback handles the pressure late.",
                                    "Chicago at home in December. Weather and the ground game could matter.",
                                    "Watch the Jaguars\u0027 left side of the line without Walker Little; early sacks would tell you Chicago\u0027s rush has the edge."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  9,
+                                    "h":  27
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "cin-cle",
@@ -313,7 +328,12 @@
                                    "Shedeur Sanders\u0027 first chance as Cleveland\u0027s long-term starter: watch his poise against blitzes.",
                                    "Joe Burrow is the MVP favorite, and he\u0027s playing through an ankle issue he downplayed this week.",
                                    "Low total, so field position and turnovers will decide it."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  10,
+                                    "h":  27
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "buf-ne",
@@ -373,7 +393,12 @@
                       "look":  [
                                    "Josh Allen\u0027s MVP case: count his designed runs and scrambles; that\u0027s where he breaks defenses.",
                                    "If New England keeps it within 10 into the fourth quarter, the wild-card race tightens."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  24,
+                                    "h":  26
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "car-min",
@@ -419,7 +444,12 @@
                       "look":  [
                                    "Carolina leads the NFC South but trails Minnesota by two games; a win would make them a real threat.",
                                    "Watch how Minnesota\u0027s offense starts. They need to keep pace with Detroit and Chicago."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  17,
+                                    "h":  30
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "dal-sea",
@@ -438,12 +468,13 @@
                                 "show":  7,
                                 "draft":  3
                             },
-                      "lede":  "The defending champions are on the bubble, and their quarterback\u0027s job was openly questioned this week. Monday night closes the week in Seattle.",
+                      "lede":  "The defending champions are on the bubble, a game behind the Rams and Packers for the NFC\u0027s last wild-card spot, and their quarterback\u0027s job was openly questioned last week. Monday night closes Week 13 in Seattle.",
                       "why":  [
-                                  "The defending champs are on the playoff bubble (about 38% per CBS) and a loss could knock them out.",
-                                  "Sam Darnold\u0027s job was questioned this week before Mike Macdonald reaffirmed him as QB1.",
-                                  "Dallas at 5-7 is close to playing for next year.",
-                                  "Seahawks favored by 6.5 with a total around 51.5, so points are expected."
+                                  "Seattle (6-5) sits a game behind Los Angeles and Green Bay (both 7-5) for the NFC\u0027s No. 7 seed; a win pulls the defending champs level, a loss puts them two back with five to play.",
+                                  "Sam Darnold\u0027s job was questioned before Mike Macdonald reaffirmed him as QB1, and backup Drew Lock is now out for the season, so the job is Darnold\u0027s either way.",
+                                  "Dallas at 5-7 is close to playing for next year, and the Cowboys are missing TE Jake Ferguson and WRs KaVontae Turpin and Jonathan Mingo.",
+                                  "Seattle has injuries of its own: rookie RB Jadarian Price is out for the season and RT Abraham Lucas and DT Jarran Reed are out, though LG Quenton Nelson is back.",
+                                  "Seahawks favored by about a touchdown with a total around 51.5, so points are expected."
                               ],
                       "src":  [
                                   {
@@ -453,6 +484,18 @@
                                   {
                                       "t":  "ESPN Week 13 odds",
                                       "u":  "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
+                                  },
+                                  {
+                                      "t":  "Seahawks.com injury report",
+                                      "u":  "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys"
+                                  },
+                                  {
+                                      "t":  "Inside The Star: Cowboys rule out 5",
+                                      "u":  "https://insidethestar.com/week-13-injury-report-cowboys-rule-out-5-for-monday-night"
+                                  },
+                                  {
+                                      "t":  "The RX: Darnold starts, Lock out",
+                                      "u":  "https://www.therx.com/nfl/cowboys-seahawks-mnf-betting-odds-mnf-dec-7-2026/56836/"
                                   }
                               ],
                       "players":  [
@@ -465,12 +508,23 @@
                                           "n":  "Jaxon Smith-Njigba",
                                           "t":  "Seahawks",
                                           "p":  "WR"
+                                      },
+                                      {
+                                          "n":  "Dak Prescott",
+                                          "t":  "Cowboys",
+                                          "p":  "QB"
+                                      },
+                                      {
+                                          "n":  "CeeDee Lamb",
+                                          "t":  "Cowboys",
+                                          "p":  "WR"
                                       }
                                   ],
                       "look":  [
-                                   "Sam Darnold\u0027s job was just questioned publicly; a slow start would fire up the QB debate again.",
-                                   "Jaxon Smith-Njigba is second in Offensive Player of the Year odds; every big catch counts.",
-                                   "Total near 51.5: expect points under the Monday lights."
+                                   "Darnold has 11 interceptions in 11 games; a turnover early would fire up the QB debate again.",
+                                   "Jaxon Smith-Njigba is second in Offensive Player of the Year odds; watch how often Darnold looks his way on third down.",
+                                   "Without Ferguson, see who Dak Prescott leans on besides CeeDee Lamb when Dallas needs a first down.",
+                                   "Seattle\u0027s right side is patched up with Lucas out; count how often Dallas brings pressure from that edge."
                                ]
                   },
                   {
@@ -527,7 +581,12 @@
                       "look":  [
                                    "If Green Bay struggles against a 3-8 team, the LaFleur questions get louder.",
                                    "Saints\u0027 effort level late in the game shows whether they\u0027re still playing for Kellen Moore."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  33,
+                                    "h":  20
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "det-atl",
@@ -583,7 +642,12 @@
                       "look":  [
                                    "Jahmyr Gibbs is the OPOY favorite: track his total yards; 150+ would boost his case.",
                                    "Indoors with a total over 52, so this could turn into a shootout."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  20,
+                                    "h":  12
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "phi-ari",
@@ -643,7 +707,12 @@
                                    "Nick Sirianni\u0027s seat: a loss to a 3-9 team could be the last straw.",
                                    "Arizona\u0027s quarterback spot is unsettled: Carson Beck (back) missed early-week practice and Gardner Minshew has a feared torn UCL, so check who takes the first snap.",
                                    "Draft implications: both teams are in the top-10 pick range."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  38,
+                                    "h":  39
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "lac-tb",
@@ -709,7 +778,12 @@
                                    "A Chargers win could cost them the No. 2 pick. Watch late-game decisions.",
                                    "If Justin Herbert is cleared from the concussion protocol, look for signs of his old deep-ball accuracy after a season-long slump.",
                                    "Jim Harbaugh\u0027s sideline: reports say his future is uncertain."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  12,
+                                    "h":  20
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "was-ten",
@@ -763,7 +837,12 @@
                       "look":  [
                                    "Washington has lost three straight. Another loss and the wild card is slipping away.",
                                    "Tennessee holds the No. 1 pick; every Titans loss makes Jeremiah Smith more likely."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  20,
+                                    "h":  27
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "mia-den",
@@ -819,16 +898,11 @@
                                    "Denver needs a bounce-back after a lopsided loss in Pittsburgh; check whether the offense looks fixed.",
                                    "Miami is in a three-way race for the top pick, so a Dolphins upset would reshuffle the draft order."
                                ],
-                      "pf":  {
-                                 "stakes":  7,
-                                 "stars":  5,
-                                 "close":  2,
-                                 "drama":  4,
-                                 "fresh":  3,
-                                 "show":  4,
-                                 "draft":  8
-                             },
-                      "moved":  "Chiefs won Thursday and moved a half-game ahead in the AFC West, so Denver now needs this one to take first place back."
+                      "final":  {
+                                    "a":  10,
+                                    "h":  41
+                                },
+                      "status":  "final"
                   }
               ],
     "status":  "researched"
