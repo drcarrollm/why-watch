@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-07T08:08:40-05:00",
-    "asOf":  "Records entering Week 13 Monday night",
+    "updated":  "2026-12-08T08:30:00-05:00",
+    "asOf":  "Records entering Week 14",
     "teams":  {
                   "Bills":  {
                                 "c":  "AFC",
@@ -29,6 +29,10 @@
                                                  {
                                                      "n":  "Tommy DeVito",
                                                      "p":  "QB"
+                                                 },
+                                                 {
+                                                     "n":  "Christian Gonzalez",
+                                                     "p":  "CB"
                                                  }
                                              ]
                                },
@@ -155,6 +159,10 @@
                                                {
                                                    "n":  "Carnell Tate",
                                                    "p":  "WR"
+                                               },
+                                               {
+                                                   "n":  "Cam Ward",
+                                                   "p":  "QB"
                                                }
                                            ]
                              },
@@ -178,6 +186,10 @@
                                   "d":  "West",
                                   "r":  "9-3",
                                   "stars":  [
+                                                {
+                                                    "n":  "Bo Nix",
+                                                    "p":  "QB"
+                                                },
                                                 {
                                                     "n":  "Courtland Sutton",
                                                     "p":  "WR"
@@ -239,7 +251,7 @@
                   "Cowboys":  {
                                   "c":  "NFC",
                                   "d":  "East",
-                                  "r":  "5-7",
+                                  "r":  "5-8",
                                   "stars":  [
                                                 {
                                                     "n":  "CeeDee Lamb",
@@ -266,6 +278,10 @@
                                               {
                                                   "n":  "Caleb Williams",
                                                   "p":  "QB"
+                                              },
+                                              {
+                                                  "n":  "Rome Odunze",
+                                                  "p":  "WR"
                                               }
                                           ]
                             },
@@ -391,7 +407,7 @@
                   "Seahawks":  {
                                    "c":  "NFC",
                                    "d":  "West",
-                                   "r":  "6-5",
+                                   "r":  "7-5",
                                    "stars":  [
                                                  {
                                                      "n":  "Sam Darnold",

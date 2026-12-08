@@ -2,7 +2,7 @@
     "season":  2026,
     "week":  13,
     "label":  "Week 13 · Dec 3–7, 2026",
-    "updated":  "2026-12-07T08:08:40-05:00",
+    "updated":  "2026-12-08T08:30:00-05:00",
     "games":  [
                   {
                       "id":  "kc-lar",
@@ -529,7 +529,12 @@
                                    "Jaxon Smith-Njigba is second in Offensive Player of the Year odds; watch how often Darnold looks his way on third down.",
                                    "Without Ferguson, see who Dak Prescott leans on besides CeeDee Lamb when Dallas needs a first down.",
                                    "Seattle\u0027s right side is patched up with Lucas out; count how often Dallas brings pressure from that edge."
-                               ]
+                               ],
+                      "final":  {
+                                    "a":  10,
+                                    "h":  36
+                                },
+                      "status":  "final"
                   },
                   {
                       "id":  "gb-no",
