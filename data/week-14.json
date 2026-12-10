@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 14,
   "label": "Week 14 · Dec 10–14, 2026",
-  "updated": "2026-12-09T08:10:00-05:00",
+  "updated": "2026-12-10T08:30:00-05:00",
   "status": "researched",
   "games": [
     {
@@ -14,7 +14,8 @@
         "Both teams are in the playoff field right now: Minnesota as an NFC wild card behind 10-2 Chicago, New England as an AFC wild card.",
         "ESPN Analytics gave the Patriots about a 65% chance to make the playoffs after the Bills win; a home loss here tightens a crowded AFC wild-card race with Cleveland.",
         "Justin Jefferson is coming off a 13-catch, 219-yard game, the second-best of his career.",
-        "DeVito's run as Maye's fill-in (Maye is out with a fractured fibula) is the feel-good story of the AFC. DeVito was added to the injury report with a chest issue but practiced fully and is set to start."
+        "DeVito's run as Maye's fill-in (Maye is out with a fractured fibula) is the feel-good story of the AFC. DeVito practiced fully through a chest issue and carries no injury designation, so he starts.",
+        "New England expects DT Christian Barmore back from a knee injury, a boost for the run defense."
       ],
       "look": [
         "Christian Gonzalez is expected to shadow Jefferson; track who wins their first few one-on-one snaps.",
@@ -32,7 +33,9 @@
         {"t": "ESPN: Week 13 takeaways", "u": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026"},
         {"t": "Star Tribune preview", "u": "https://www.startribune.com/minnesota-vikings-new-england-patriots-prediction-odds-nfl-week-14-thursday-night-football-channel/601932080"},
         {"t": "Pats Pulpit: injury report", "u": "https://www.patspulpit.com/new-england-patriots-news/146536/patriots-vs-vikings-monday-injury-report-demario-douglas-marcus-jones-nine-limited-participants"},
-        {"t": "PFT: DeVito on injury report", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant"}
+        {"t": "PFT: DeVito on injury report", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant"},
+        {"t": "NESN: final injury report", "u": "https://nesn.com/new-england-patriots/news/patriots-injury-report-thursday-night-football-vikings/5c678085c41a942f18d3e65b"},
+        {"t": "Patriots.com: injury analysis", "u": "https://www.patriots.com/news/injury-report-analysis-cb-carlton-davis-iii-dt-christian-barmore-expected-to-return-for-thursday-night-football-vs-the-vikings"}
       ]
     },
     {
@@ -259,7 +262,7 @@
       "lede": "Rookie Carnell Tate set a rookie record with 174 first-half receiving yards last week. Next he faces a 9-3 Lions team led by the league's top rusher, in the week's highest-scoring projected game.",
       "why": [
         "Detroit is 9-3 and in a three-way NFC North fight with Chicago and Minnesota; it can't afford a loss here.",
-        "Jahmyr Gibbs leads the NFL in rushing, though his 2,000-yard pace has slipped, and he is day-to-day with a low-ankle sprain from last week.",
+        "Jahmyr Gibbs leads the NFL in rushing, though his 2,000-yard pace has slipped, and he sat out Wednesday's walkthrough with a low-ankle sprain; he could miss his first game of the season. If he sits, Detroit expects to bring Isiah Pacheco back from injured reserve.",
         "Tate and Cam Ward give Tennessee a young duo to watch, and the Titans are still in the race for the No. 1 pick.",
         "Detroit is without Aidan Hutchinson (season) and Penei Sewell (knee)."
       ],
@@ -278,7 +281,8 @@
         {"t": "Yahoo: Week 13 live", "u": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html"},
         {"t": "SI: Titans-Lions preview", "u": "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"},
-        {"t": "Yahoo: Gibbs, Daniels ankle news", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-13-131112047.html"}
+        {"t": "Yahoo: Gibbs, Daniels ankle news", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-13-131112047.html"},
+        {"t": "SI: Lions Wednesday injury report", "u": "https://www.si.com/nfl/lions/onsi/detroit-lions-week-14-wednesday-estimated-injury-report-gibbs-sits"}
       ]
     },
     {
@@ -404,7 +408,7 @@
       "why": [
         "Pittsburgh leads the AFC North on a tiebreaker and Jacksonville leads the AFC South; the winner moves up in the AFC seeding race.",
         "Chris Boswell's walk-off kick last week made him the Steelers' all-time leading scorer.",
-        "The Jaguars are down to their fourth left tackle of the season and just added RB J.K. Dobbins and S Jessie Bates III.",
+        "The Jaguars are down to their fourth left tackle of the season: Anton Harrison and Walker Little are out for the year, and Cole Van Lanen hurt his knee in Chicago. They just added RB J.K. Dobbins and S Jessie Bates III.",
         "Trevor Lawrence had his worst passing game in two seasons against Chicago."
       ],
       "look": [
@@ -423,7 +427,8 @@
         {"t": "SI: MNF opening odds", "u": "https://www.si.com/betting/steelers-vs-jaguars-opening-odds-for-monday-night-football-in-week-14-jacksonville-heavily-favored-at-home"},
         {"t": "Yahoo: Dobbins' Jaguars debut", "u": "https://sports.yahoo.com/nfl/articles/steelers-last-team-j-k-162433529.html"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"},
-        {"t": "BetMGM: MNF preview", "u": "https://sports.betmgm.com/en/blog/nfl/jaguars-vs-steelers-prediction-odds-picks-week-14-2026-bm16/"}
+        {"t": "BetMGM: MNF preview", "u": "https://sports.betmgm.com/en/blog/nfl/jaguars-vs-steelers-prediction-odds-picks-week-14-2026-bm16/"},
+        {"t": "Athlon: Jaguars' battered line", "u": "https://athlonsports.com/nfl/steelers-week-14-scouting-report-jaguars-battered-offensive-line-gives-pittsburghs-pass-rush-an-opening"}
       ]
     }
   ]
