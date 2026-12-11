@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 14,
   "label": "Week 14 · Dec 10–14, 2026",
-  "updated": "2026-12-10T08:30:00-05:00",
+  "updated": "2026-12-11T08:20:00-05:00",
   "status": "researched",
   "games": [
     {
@@ -35,16 +35,21 @@
         {"t": "Pats Pulpit: injury report", "u": "https://www.patspulpit.com/new-england-patriots-news/146536/patriots-vs-vikings-monday-injury-report-demario-douglas-marcus-jones-nine-limited-participants"},
         {"t": "PFT: DeVito on injury report", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant"},
         {"t": "NESN: final injury report", "u": "https://nesn.com/new-england-patriots/news/patriots-injury-report-thursday-night-football-vikings/5c678085c41a942f18d3e65b"},
-        {"t": "Patriots.com: injury analysis", "u": "https://www.patriots.com/news/injury-report-analysis-cb-carlton-davis-iii-dt-christian-barmore-expected-to-return-for-thursday-night-football-vs-the-vikings"}
-      ]
+        {"t": "Patriots.com: injury analysis", "u": "https://www.patriots.com/news/injury-report-analysis-cb-carlton-davis-iii-dt-christian-barmore-expected-to-return-for-thursday-night-football-vs-the-vikings"},
+        {"t": "PFT: TNF recap", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-vikings-hold-on-for-10-9-win-over-patriots"}
+      ],
+      "final": {"a": 10, "h": 9}, "status": "final"
     },
     {
       "id": "chi-mia", "a": "Bears", "h": "Dolphins", "ar": "10-2", "hr": "1-11",
       "when": "Sun 1:00 ET · CBS", "kick": "2026-12-13T18:00:00Z",
-      "f": {"stakes": 4, "stars": 6, "close": 1, "drama": 4, "fresh": 3, "show": 2, "draft": 9},
+      "f": {"stakes": 5, "stars": 6, "close": 1, "drama": 4, "fresh": 3, "show": 2, "draft": 9},
+      "pf": {"stakes": 4, "stars": 6, "close": 1, "drama": 4, "fresh": 3, "show": 2, "draft": 9},
+      "moved": "Minnesota won Thursday, so Chicago needs this one to stay ahead in the NFC North.",
       "lede": "The Bears have won seven straight and are chasing the NFC's top seed. The Dolphins are eliminated and fighting for the No. 1 pick, which makes this the week's biggest mismatch.",
       "why": [
         "Chicago trails 11-1 San Francisco by one game for the NFC's only bye; a slip here would be costly.",
+        "Minnesota won Thursday to reach 10-3, so a Bears loss would drop Chicago into a tie atop the NFC North.",
         "Miami is in a three-way race with Tennessee and the Chargers for the top draft pick.",
         "Caleb Williams is playing through a splinted finger and still hitting deep shots."
       ],
@@ -67,12 +72,14 @@
     {
       "id": "atl-cle", "a": "Falcons", "h": "Browns", "ar": "3-9", "hr": "7-5",
       "when": "Sun 1:00 ET · CBS", "kick": "2026-12-13T18:00:00Z",
-      "f": {"stakes": 5, "stars": 3, "close": 8, "drama": 5, "fresh": 6, "show": 2, "draft": 6},
+      "f": {"stakes": 6, "stars": 3, "close": 8, "drama": 5, "fresh": 6, "show": 2, "draft": 6},
+      "pf": {"stakes": 5, "stars": 3, "close": 8, "drama": 5, "fresh": 6, "show": 2, "draft": 6},
+      "moved": "New England lost Thursday, so a Browns win moves Cleveland past the Patriots in the AFC wild-card race.",
       "lede": "Shedeur Sanders just led Cleveland past Cincinnati, and the Browns are suddenly in the AFC wild-card hunt. Atlanta arrives without Michael Penix Jr., who is out with a shoulder injury.",
       "why": [
-        "At 7-5, Cleveland is fighting New England for the AFC's last playoff spots; this is a game the Browns are expected to win.",
+        "At 7-5, Cleveland is fighting New England for the AFC's last playoff spots; the Patriots lost Thursday to fall to 7-6, so a win puts the Browns ahead of them.",
         "Sanders is three starts into his run as the starter and playing efficient, mistake-free football.",
-        "Penix is ruled out, so Atlanta turns to a backup QB, likely Andy Dalton.",
+        "Penix is ruled out and has been placed on injured reserve, so Atlanta turns to a backup QB, likely Andy Dalton.",
         "At 3-9, Atlanta is in the top-10 draft mix."
       ],
       "look": [
@@ -125,7 +132,7 @@
       "lede": "Houston's last-second loss at Pittsburgh left the Texans two games out of the AFC's final playoff spot. Jayden Daniels' MRI on his sprained ankle came back clean, and Washington expects him to play.",
       "why": [
         "The Texans are two games behind New England and Cleveland for the No. 7 seed; another loss would all but end their season.",
-        "Daniels left last week with an ankle injury, but his MRI came back clean and he is preparing to play.",
+        "Daniels left last week with an ankle injury, but his MRI came back clean and he practiced fully Thursday, saying the ankle feels good.",
         "Both teams are coming off losses to underdogs, so whoever loses this will hear it all week."
       ],
       "look": [
@@ -185,7 +192,7 @@
       "look": [
         "Burrow was sacked five times last week; count how often the Chiefs get to him in the first half.",
         "Cincinnati's run game has been weak, so watch whether the Bengals even try to run against Kansas City.",
-        "Check whether Tee Higgins plays after missing last week; without him, Cincinnati's passing game is easier to defend.",
+        "Tee Higgins practiced fully and says he expects to play after missing last week; watch how often Burrow looks his way early.",
         "If this is close late, it comes down to Mahomes or Burrow on the last drive."
       ],
       "players": [
@@ -197,7 +204,8 @@
         {"t": "CBS: early Week 14 odds", "u": "https://www.cbssports.com/nfl/news/nfl-week-14-early-odds-packers-bills-chiefs-bengals-2026/"},
         {"t": "Arrowhead Pride: opening line", "u": "https://www.arrowheadpride.com/kansas-city-chiefs-odds/218528/chiefs-vs-bengals-odds-week-14-opening-lines-point-spread-total"},
         {"t": "ESPN: Week 13 takeaways", "u": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026"},
-        {"t": "SI: Steelers take AFC North lead", "u": "https://www.si.com/nfl/2026-nfl-playoff-picture-week-13-whos-in-whos-out"}
+        {"t": "SI: Steelers take AFC North lead", "u": "https://www.si.com/nfl/2026-nfl-playoff-picture-week-13-whos-in-whos-out"},
+        {"t": "NFL.com: injury report", "u": "https://www.nfl.com/injuries/"}
       ]
     },
     {
@@ -258,11 +266,13 @@
     {
       "id": "ten-det", "a": "Titans", "h": "Lions", "ar": "2-10", "hr": "9-3",
       "when": "Sun 1:00 ET · FOX", "kick": "2026-12-13T18:00:00Z",
-      "f": {"stakes": 5, "stars": 7, "close": 3, "drama": 4, "fresh": 7, "show": 6, "draft": 8},
+      "f": {"stakes": 6, "stars": 7, "close": 3, "drama": 4, "fresh": 7, "show": 6, "draft": 8},
+      "pf": {"stakes": 5, "stars": 7, "close": 3, "drama": 4, "fresh": 7, "show": 6, "draft": 8},
+      "moved": "Minnesota won Thursday, so a Lions loss would leave Detroit two games back in the NFC North.",
       "lede": "Rookie Carnell Tate set a rookie record with 174 first-half receiving yards last week. Next he faces a 9-3 Lions team led by the league's top rusher, in the week's highest-scoring projected game.",
       "why": [
-        "Detroit is 9-3 and in a three-way NFC North fight with Chicago and Minnesota; it can't afford a loss here.",
-        "Jahmyr Gibbs leads the NFL in rushing, though his 2,000-yard pace has slipped, and he sat out Wednesday's walkthrough with a low-ankle sprain; he could miss his first game of the season. If he sits, Detroit expects to bring Isiah Pacheco back from injured reserve.",
+        "Detroit is 9-3 and in a three-way NFC North fight with Chicago and Minnesota, who won Thursday to reach 10-3; it can't afford a loss here.",
+        "Jahmyr Gibbs leads the NFL in rushing, though his 2,000-yard pace has slipped, and he again did not practice Thursday with a low-ankle sprain; NFL Network reports he could miss his first game of the season. If he sits, Detroit expects to bring Isiah Pacheco back from injured reserve.",
         "Tate and Cam Ward give Tennessee a young duo to watch, and the Titans are still in the race for the No. 1 pick.",
         "Detroit is without Aidan Hutchinson (season) and Penei Sewell (knee)."
       ],
@@ -282,7 +292,8 @@
         {"t": "SI: Titans-Lions preview", "u": "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"},
         {"t": "Yahoo: Gibbs, Daniels ankle news", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-13-131112047.html"},
-        {"t": "SI: Lions Wednesday injury report", "u": "https://www.si.com/nfl/lions/onsi/detroit-lions-week-14-wednesday-estimated-injury-report-gibbs-sits"}
+        {"t": "SI: Lions Wednesday injury report", "u": "https://www.si.com/nfl/lions/onsi/detroit-lions-week-14-wednesday-estimated-injury-report-gibbs-sits"},
+        {"t": "NFL.com: injury report", "u": "https://www.nfl.com/injuries/"}
       ]
     },
     {
@@ -322,7 +333,8 @@
         "San Francisco leads the NFC and wants to lock up the No. 1 seed; the Rams are 7-5 in a three-team fight with Green Bay and Seattle for the final wild card.",
         "Purdy threw four touchdowns in his return from an ankle injury and is the MVP front-runner.",
         "It's a division rematch, and the Rams want revenge for the first meeting.",
-        "Stafford took a hit to his right shoulder against Kansas City, and Puka Nacua is out of the lineup."
+        "Stafford took a hit to his right shoulder against Kansas City but has been a full participant in practice; Puka Nacua is out of the lineup.",
+        "Rams pass rusher Myles Garrett did not practice and is week to week with a hamstring strain."
       ],
       "look": [
         "The Rams allowed their highest pressure rate of the season last week; count how often Stafford gets hit.",
@@ -337,6 +349,7 @@
       ],
       "src": [
         {"t": "B/R: Stafford status", "u": "https://bleacherreport.com/articles/25541237-matthew-stafford-injured-latest-news-rams-qb-and-status-week-14-vs-49ers"},
+        {"t": "NFL.com: injury report", "u": "https://www.nfl.com/injuries/"},
         {"t": "Turf Show Times: Purdy", "u": "https://www.turfshowtimes.com/los-angeles-rams-news/156745/rams-49ers-purdy-giants-injury-stafford"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"},
         {"t": "ESPN: Week 14 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"}

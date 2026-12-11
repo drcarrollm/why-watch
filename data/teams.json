@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-08T08:30:00-05:00",
-    "asOf":  "Records entering Week 14",
+    "updated":  "2026-12-11T08:20:00-05:00",
+    "asOf":  "Records through Thursday of Week 14",
     "teams":  {
                   "Bills":  {
                                 "c":  "AFC",
@@ -24,7 +24,7 @@
                   "Patriots":  {
                                    "c":  "AFC",
                                    "d":  "East",
-                                   "r":  "7-5",
+                                   "r":  "7-6",
                                    "stars":  [
                                                  {
                                                      "n":  "Tommy DeVito",
@@ -303,7 +303,7 @@
                   "Vikings":  {
                                   "c":  "NFC",
                                   "d":  "North",
-                                  "r":  "9-3",
+                                  "r":  "10-3",
                                   "stars":  [
                                                 {
                                                     "n":  "Justin Jefferson",
