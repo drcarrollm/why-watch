@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 14,
   "label": "Week 14 · Dec 10–14, 2026",
-  "updated": "2026-12-12T10:14:06-05:00",
+  "updated": "2026-12-14T07:45:00-05:00",
   "status": "researched",
   "games": [
     {
@@ -66,7 +66,8 @@
         {"t": "ESPN: Week 13 takeaways", "u": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026"},
         {"t": "Fantasy Life: draft order", "u": "https://www.fantasylife.com/articles/nfl-draft/2027-nfl-draft-order-predictions-chargers-titans-dolphins"},
         {"t": "Bleacher Nation: final injury report", "u": "https://www.bleachernation.com/bears/2026/12/11/dolphins-injury-report-3/"}
-      ]
+      ],
+      "final": {"a": 29, "h": 23}, "status": "final"
     },
     {
       "id": "atl-cle", "a": "Falcons", "h": "Browns", "ar": "3-9", "hr": "7-5",
@@ -94,7 +95,8 @@
         {"t": "CBS: Week 14 injury report", "u": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"},
         {"t": "ESPN: Week 14 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"}
-      ]
+      ],
+      "final": {"a": 13, "h": 27}, "status": "final"
     },
     {
       "id": "den-nyj", "a": "Broncos", "h": "Jets", "ar": "9-3", "hr": "4-8",
@@ -121,7 +123,8 @@
         {"t": "ESPN: Week 14 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"},
         {"t": "Jets.com: bye week", "u": "https://www.newyorkjets.com/news/jets-reach-week-13-bye-better-late-than-never-12-01-2026"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"}
-      ]
+      ],
+      "final": {"a": 24, "h": 22}, "status": "final"
     },
     {
       "id": "hou-was", "a": "Texans", "h": "Commanders", "ar": "5-7", "hr": "5-6-1",
@@ -148,7 +151,8 @@
         {"t": "Yahoo: Week 14 injury report", "u": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-14-latest-news-updates-for-jahmyr-gibbs-jayden-daniels-more-players-for-fantasy-football-183703976.html"},
         {"t": "theScore: Daniels practices in full", "u": "https://www.thescore.com/nfl/news/3680686/commanders-daniels-practices-in-full-wont-be-limited-vs-texans"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"}
-      ]
+      ],
+      "final": {"a": 19, "h": 22}, "status": "final"
     },
     {
       "id": "ind-phi", "a": "Colts", "h": "Eagles", "ar": "3-9", "hr": "4-8",
@@ -176,7 +180,8 @@
         {"t": "ESPN: Week 14 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"},
         {"t": "CBS: Week 14 injury report", "u": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/"}
-      ]
+      ],
+      "final": {"a": 27, "h": 0}, "status": "final"
     },
     {
       "id": "kc-cin", "a": "Chiefs", "h": "Bengals", "ar": "9-3", "hr": "8-4",
@@ -207,7 +212,8 @@
         {"t": "ESPN: Week 13 takeaways", "u": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026"},
         {"t": "SI: Steelers take AFC North lead", "u": "https://www.si.com/nfl/2026-nfl-playoff-picture-week-13-whos-in-whos-out"},
         {"t": "NFL.com: injury report", "u": "https://www.nfl.com/injuries/"}
-      ]
+      ],
+      "final": {"a": 20, "h": 30}, "status": "final"
     },
     {
       "id": "no-car", "a": "Saints", "h": "Panthers", "ar": "3-9", "hr": "6-6",
@@ -234,7 +240,8 @@
         {"t": "ESPN: Week 13 takeaways", "u": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"},
         {"t": "ESPN: Week 14 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"}
-      ]
+      ],
+      "final": {"a": 35, "h": 52}, "status": "final"
     },
     {
       "id": "tb-bal", "a": "Buccaneers", "h": "Ravens", "ar": "4-8", "hr": "4-8",
@@ -263,7 +270,8 @@
         {"t": "NFL.com: draft order", "u": "https://www.nfl.com/draftorder"},
         {"t": "Yahoo: Ravens final injury report", "u": "https://sports.yahoo.com/nfl/articles/ravens-vs-buccaneers-final-injury-213856950.html"},
         {"t": "ESPN: Week 14 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"}
-      ]
+      ],
+      "final": {"a": 33, "h": 32}, "status": "final"
     },
     {
       "id": "ten-det", "a": "Titans", "h": "Lions", "ar": "2-10", "hr": "9-3",
@@ -295,7 +303,8 @@
         {"t": "SI: Lions Wednesday injury report", "u": "https://www.si.com/nfl/lions/onsi/detroit-lions-week-14-wednesday-estimated-injury-report-gibbs-sits"},
         {"t": "PFT: Gibbs questionable", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-officially-questionable-for-week-14-vs-titans"},
         {"t": "NFL.com: injury report", "u": "https://www.nfl.com/injuries/"}
-      ]
+      ],
+      "final": {"a": 24, "h": 31}, "status": "final"
     },
     {
       "id": "lac-lv", "a": "Chargers", "h": "Raiders", "ar": "1-11", "hr": "5-7",
@@ -323,7 +332,8 @@
         {"t": "ESPN: Week 13 takeaways", "u": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"},
         {"t": "WalterFootball: matchup", "u": "https://walterfootball.com/nflteamhub2026-week14-chargers-at-raiders.php"}
-      ]
+      ],
+      "final": {"a": 41, "h": 18}, "status": "final"
     },
     {
       "id": "lar-sf", "a": "Rams", "h": "49ers", "ar": "7-5", "hr": "11-1",
@@ -355,7 +365,8 @@
         {"t": "Turf Show Times: Purdy", "u": "https://www.turfshowtimes.com/los-angeles-rams-news/156745/rams-49ers-purdy-giants-injury-stafford"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"},
         {"t": "ESPN: Week 14 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"}
-      ]
+      ],
+      "final": {"a": 12, "h": 27}, "status": "final"
     },
     {
       "id": "nyg-sea", "a": "Giants", "h": "Seahawks", "ar": "7-4-1", "hr": "7-5",
@@ -384,7 +395,8 @@
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"},
         {"t": "B/R: Week 14 playoff picture", "u": "https://bleacherreport.com/articles/25542946-nfl-playoff-picture-week-14-bracket-scenarios-afc-nfc-2026-postseason-matchups"},
         {"t": "Seahawks.com: injury report", "u": "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks"}
-      ]
+      ],
+      "final": {"a": 10, "h": 38}, "status": "final"
     },
     {
       "id": "buf-gb", "a": "Bills", "h": "Packers", "ar": "10-2", "hr": "7-5",
@@ -417,22 +429,26 @@
         {"t": "Packers.com: injury report", "u": "https://www.packers.com/news/packers-list-five-questionable-rule-out-two-vs-bills-week-14-injury-report"},
         {"t": "ESPN: Week 13 takeaways", "u": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026"},
         {"t": "ESPN: Week 14 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"}
-      ]
+      ],
+      "final": {"a": 40, "h": 37}, "status": "final"
     },
     {
       "id": "pit-jax", "a": "Steelers", "h": "Jaguars", "ar": "8-4", "hr": "8-4",
       "when": "Mon 8:15 ET · ESPN", "kick": "2026-12-15T01:15:00Z",
       "f": {"stakes": 8, "stars": 5, "close": 5, "drama": 7, "fresh": 5, "show": 7, "draft": 0},
-      "lede": "Two 8-4 division leaders on Monday night. Mason Rudolph is 2-0 since Pittsburgh released Aaron Rodgers, and Jacksonville's offensive line is in crisis.",
+      "lede": "Two 8-4 division leaders on Monday night, with rain in the forecast. Cincinnati's Sunday win dropped Pittsburgh a half-game back in the AFC North, and Jacksonville's offensive line is in crisis.",
       "why": [
-        "Pittsburgh leads the AFC North on a tiebreaker and Jacksonville leads the AFC South; the winner moves up in the AFC seeding race.",
+        "Cincinnati beat Kansas City on Sunday, so the Bengals sit a half-game ahead of Pittsburgh in the AFC North; a Steelers win pulls them level. Jacksonville leads the AFC South and moves closer to clinching it with a win.",
         "Chris Boswell's walk-off kick last week made him the Steelers' all-time leading scorer.",
         "The Jaguars are down to their fourth left tackle of the season: Anton Harrison and Walker Little are out for the year, and Cole Van Lanen hurt his knee in Chicago. They just added RB J.K. Dobbins and S Jessie Bates III.",
-        "Trevor Lawrence had his worst passing game in two seasons against Chicago."
+        "Trevor Lawrence had his worst passing game in two seasons against Chicago.",
+        "Both teams are banged up: Pittsburgh ruled out CBs Brandin Echols and Donte Kent and OLB Jack Sawyer; Jacksonville's leading receiver Parker Washington is out again and RB Bhayshul Tuten is questionable."
       ],
       "look": [
         "Count Steelers sacks; Pittsburgh's defense has been winning games, and Jacksonville's line is patched together.",
-        "Watch Dobbins' carries in his Jaguars debut.",
+        "Watch Dobbins' carries in his Jaguars debut, especially if Tuten is limited.",
+        "With rain expected, count how often both teams run on first down, and watch ball security.",
+        "Pittsburgh is thin at corner: see if Lawrence goes after Daylen Everette and the backups.",
         "Rudolph threw for 286 yards last week; see if he can do it on the road in prime time.",
         "If it's close late, Boswell's leg could decide it again."
       ],
@@ -447,7 +463,10 @@
         {"t": "Yahoo: Dobbins' Jaguars debut", "u": "https://sports.yahoo.com/nfl/articles/steelers-last-team-j-k-162433529.html"},
         {"t": "B/R: Week 13 takeaways", "u": "https://bleacherreport.com/articles/25541172-2026-nfl-week-13-biggest-takeaways-every-team"},
         {"t": "BetMGM: MNF preview", "u": "https://sports.betmgm.com/en/blog/nfl/jaguars-vs-steelers-prediction-odds-picks-week-14-2026-bm16/"},
-        {"t": "Athlon: Jaguars' battered line", "u": "https://athlonsports.com/nfl/steelers-week-14-scouting-report-jaguars-battered-offensive-line-gives-pittsburghs-pass-rush-an-opening"}
+        {"t": "Athlon: Jaguars' battered line", "u": "https://athlonsports.com/nfl/steelers-week-14-scouting-report-jaguars-battered-offensive-line-gives-pittsburghs-pass-rush-an-opening"},
+        {"t": "Yahoo: final injury report", "u": "https://sports.yahoo.com/nfl/articles/steelers-vs-jaguars-week-14-220956006.html"},
+        {"t": "CBS: MNF with AFC stakes", "u": "https://www.cbssports.com/nfl/news/jaguars-steelers-clash-on-mnf-with-afc-playoff-stakes/"},
+        {"t": "NFL.com: Week 14 what we learned", "u": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"}
       ]
     }
   ]

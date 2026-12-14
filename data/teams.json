@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-11T08:20:00-05:00",
-    "asOf":  "Records through Thursday of Week 14",
+    "updated":  "2026-12-14T07:45:00-05:00",
+    "asOf":  "Records through Sunday of Week 14",
     "teams":  {
                   "Bills":  {
                                 "c":  "AFC",
                                 "d":  "East",
-                                "r":  "10-2",
+                                "r":  "11-2",
                                 "stars":  [
                                               {
                                                   "n":  "Josh Allen",
@@ -39,7 +39,7 @@
                   "Dolphins":  {
                                    "c":  "AFC",
                                    "d":  "East",
-                                   "r":  "1-11",
+                                   "r":  "1-12",
                                    "stars":  [
                                                  {
                                                      "n":  "Kyle McCord",
@@ -50,7 +50,7 @@
                   "Jets":  {
                                "c":  "AFC",
                                "d":  "East",
-                               "r":  "4-8",
+                               "r":  "4-9",
                                "stars":  [
                                              {
                                                  "n":  "Geno Smith",
@@ -61,7 +61,7 @@
                   "Bengals":  {
                                   "c":  "AFC",
                                   "d":  "North",
-                                  "r":  "8-4",
+                                  "r":  "9-4",
                                   "stars":  [
                                                 {
                                                     "n":  "Joe Burrow",
@@ -91,7 +91,7 @@
                   "Browns":  {
                                  "c":  "AFC",
                                  "d":  "North",
-                                 "r":  "7-5",
+                                 "r":  "8-5",
                                  "stars":  [
                                                {
                                                    "n":  "Shedeur Sanders",
@@ -102,7 +102,7 @@
                   "Ravens":  {
                                  "c":  "AFC",
                                  "d":  "North",
-                                 "r":  "4-8",
+                                 "r":  "4-9",
                                  "stars":  [
                                                {
                                                    "n":  "Derrick Henry",
@@ -124,7 +124,7 @@
                   "Texans":  {
                                  "c":  "AFC",
                                  "d":  "South",
-                                 "r":  "5-7",
+                                 "r":  "5-8",
                                  "stars":  [
                                                {
                                                    "n":  "C.J. Stroud",
@@ -139,7 +139,7 @@
                   "Colts":  {
                                 "c":  "AFC",
                                 "d":  "South",
-                                "r":  "3-9",
+                                "r":  "4-9",
                                 "stars":  [
                                               {
                                                   "n":  "Jonathan Taylor",
@@ -154,7 +154,7 @@
                   "Titans":  {
                                  "c":  "AFC",
                                  "d":  "South",
-                                 "r":  "2-10",
+                                 "r":  "2-11",
                                  "stars":  [
                                                {
                                                    "n":  "Carnell Tate",
@@ -169,7 +169,7 @@
                   "Chiefs":  {
                                  "c":  "AFC",
                                  "d":  "West",
-                                 "r":  "9-3",
+                                 "r":  "9-4",
                                  "stars":  [
                                                {
                                                    "n":  "Patrick Mahomes",
@@ -184,7 +184,7 @@
                   "Broncos":  {
                                   "c":  "AFC",
                                   "d":  "West",
-                                  "r":  "9-3",
+                                  "r":  "10-3",
                                   "stars":  [
                                                 {
                                                     "n":  "Bo Nix",
@@ -203,7 +203,7 @@
                   "Raiders":  {
                                   "c":  "AFC",
                                   "d":  "West",
-                                  "r":  "5-7",
+                                  "r":  "5-8",
                                   "stars":  [
                                                 {
                                                     "n":  "Fernando Mendoza",
@@ -214,7 +214,7 @@
                   "Chargers":  {
                                    "c":  "AFC",
                                    "d":  "West",
-                                   "r":  "1-11",
+                                   "r":  "2-11",
                                    "stars":  [
                                                  {
                                                      "n":  "Justin Herbert",
@@ -229,7 +229,7 @@
                   "Giants":  {
                                  "c":  "NFC",
                                  "d":  "East",
-                                 "r":  "7-4-1",
+                                 "r":  "7-5-1",
                                  "stars":  [
                                                {
                                                    "n":  "J.J. McCarthy",
@@ -240,8 +240,12 @@
                   "Commanders":  {
                                      "c":  "NFC",
                                      "d":  "East",
-                                     "r":  "5-6-1",
+                                     "r":  "6-6-1",
                                      "stars":  [
+                                                   {
+                                                       "n":  "Jayden Daniels",
+                                                       "p":  "QB"
+                                                   },
                                                    {
                                                        "n":  "Stefon Diggs",
                                                        "p":  "WR"
@@ -262,7 +266,7 @@
                   "Eagles":  {
                                  "c":  "NFC",
                                  "d":  "East",
-                                 "r":  "4-8",
+                                 "r":  "4-9",
                                  "stars":  [
                                                {
                                                    "n":  "Saquon Barkley",
@@ -273,7 +277,7 @@
                   "Bears":  {
                                 "c":  "NFC",
                                 "d":  "North",
-                                "r":  "10-2",
+                                "r":  "11-2",
                                 "stars":  [
                                               {
                                                   "n":  "Caleb Williams",
@@ -288,15 +292,11 @@
                   "Lions":  {
                                 "c":  "NFC",
                                 "d":  "North",
-                                "r":  "9-3",
+                                "r":  "10-3",
                                 "stars":  [
                                               {
                                                   "n":  "Jared Goff",
                                                   "p":  "QB"
-                                              },
-                                              {
-                                                  "n":  "Jahmyr Gibbs",
-                                                  "p":  "RB"
                                               }
                                           ]
                             },
@@ -314,7 +314,7 @@
                   "Packers":  {
                                   "c":  "NFC",
                                   "d":  "North",
-                                  "r":  "7-5",
+                                  "r":  "7-6",
                                   "stars":  [
                                                 {
                                                     "n":  "Micah Parsons",
@@ -329,7 +329,7 @@
                   "Panthers":  {
                                    "c":  "NFC",
                                    "d":  "South",
-                                   "r":  "6-6",
+                                   "r":  "7-6",
                                    "stars":  [
                                                  {
                                                      "n":  "Chuba Hubbard",
@@ -340,7 +340,7 @@
                   "Buccaneers":  {
                                      "c":  "NFC",
                                      "d":  "South",
-                                     "r":  "4-8",
+                                     "r":  "5-8",
                                      "stars":  [
                                                    {
                                                        "n":  "Baker Mayfield",
@@ -355,7 +355,7 @@
                   "Falcons":  {
                                   "c":  "NFC",
                                   "d":  "South",
-                                  "r":  "3-9",
+                                  "r":  "3-10",
                                   "stars":  [
                                                 {
                                                     "n":  "Bijan Robinson",
@@ -366,7 +366,7 @@
                   "Saints":  {
                                  "c":  "NFC",
                                  "d":  "South",
-                                 "r":  "3-9",
+                                 "r":  "3-10",
                                  "stars":  [
                                                {
                                                    "n":  "Spencer Rattler",
@@ -377,7 +377,7 @@
                   "49ers":  {
                                 "c":  "NFC",
                                 "d":  "West",
-                                "r":  "11-1",
+                                "r":  "12-1",
                                 "stars":  [
                                               {
                                                   "n":  "Brock Purdy",
@@ -392,7 +392,7 @@
                   "Rams":  {
                                "c":  "NFC",
                                "d":  "West",
-                               "r":  "7-5",
+                               "r":  "7-6",
                                "stars":  [
                                              {
                                                  "n":  "Matthew Stafford",
@@ -407,7 +407,7 @@
                   "Seahawks":  {
                                    "c":  "NFC",
                                    "d":  "West",
-                                   "r":  "7-5",
+                                   "r":  "8-5",
                                    "stars":  [
                                                  {
                                                      "n":  "Sam Darnold",
