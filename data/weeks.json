@@ -1,7 +1,7 @@
 {
     "season":  2026,
-    "current":  14,
-    "updated":  "2026-12-08T08:30:00-05:00",
+    "current": 15,
+    "updated": "2026-12-15T08:14:43-05:00",
     "weeks":  [
                   {
                       "n":  13,
@@ -19,7 +19,7 @@
                       "n":  15,
                       "label":  "Week 15 · Dec 17–21, 2026",
                       "file":  "week-15.json",
-                      "status":  "early"
+                      "status":  "researched"
                   },
                   {
                       "n":  16,

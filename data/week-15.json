@@ -1,121 +1,488 @@
 {
-    "season":  2026,
-    "week":  15,
-    "label":  "Week 15 · Dec 17–21, 2026",
-    "updated":  "2026-12-03T12:00:00-05:00",
-    "status":  "early",
-    "games":  [
-                  {
-                      "id":  "sf-lac",
-                      "a":  "49ers",
-                      "h":  "Chargers",
-                      "when":  "Thu 8:15 ET · Prime Video",
-                      "kick":  "2026-12-18T01:15:00Z"
-                  },
-                  {
-                      "id":  "sea-phi",
-                      "a":  "Seahawks",
-                      "h":  "Eagles",
-                      "when":  "Sat 5:00 ET · FOX",
-                      "kick":  "2026-12-19T22:00:00Z"
-                  },
-                  {
-                      "id":  "chi-buf",
-                      "a":  "Bears",
-                      "h":  "Bills",
-                      "when":  "Sat 8:20 ET · CBS",
-                      "kick":  "2026-12-20T01:20:00Z"
-                  },
-                  {
-                      "id":  "bal-pit",
-                      "a":  "Ravens",
-                      "h":  "Steelers",
-                      "when":  "Sun 1:00 ET · CBS",
-                      "kick":  "2026-12-20T18:00:00Z"
-                  },
-                  {
-                      "id":  "atl-was",
-                      "a":  "Falcons",
-                      "h":  "Commanders",
-                      "when":  "Sun 1:00 ET · FOX",
-                      "kick":  "2026-12-20T18:00:00Z"
-                  },
-                  {
-                      "id":  "cin-car",
-                      "a":  "Bengals",
-                      "h":  "Panthers",
-                      "when":  "Sun 1:00 ET · FOX",
-                      "kick":  "2026-12-20T18:00:00Z"
-                  },
-                  {
-                      "id":  "cle-nyg",
-                      "a":  "Browns",
-                      "h":  "Giants",
-                      "when":  "Sun 1:00 ET · CBS",
-                      "kick":  "2026-12-20T18:00:00Z"
-                  },
-                  {
-                      "id":  "ind-ten",
-                      "a":  "Colts",
-                      "h":  "Titans",
-                      "when":  "Sun 1:00 ET · CBS",
-                      "kick":  "2026-12-20T18:00:00Z"
-                  },
-                  {
-                      "id":  "jax-hou",
-                      "a":  "Jaguars",
-                      "h":  "Texans",
-                      "when":  "Sun 1:00 ET · CBS",
-                      "kick":  "2026-12-20T18:00:00Z"
-                  },
-                  {
-                      "id":  "mia-gb",
-                      "a":  "Dolphins",
-                      "h":  "Packers",
-                      "when":  "Sun 1:00 ET · FOX",
-                      "kick":  "2026-12-20T18:00:00Z"
-                  },
-                  {
-                      "id":  "no-tb",
-                      "a":  "Saints",
-                      "h":  "Buccaneers",
-                      "when":  "Sun 1:00 ET · FOX",
-                      "kick":  "2026-12-20T18:00:00Z"
-                  },
-                  {
-                      "id":  "nyj-ari",
-                      "a":  "Jets",
-                      "h":  "Cardinals",
-                      "when":  "Sun 4:05 ET · FOX",
-                      "kick":  "2026-12-20T21:05:00Z"
-                  },
-                  {
-                      "id":  "dal-lar",
-                      "a":  "Cowboys",
-                      "h":  "Rams",
-                      "when":  "Sun 4:25 ET · CBS",
-                      "kick":  "2026-12-20T21:25:00Z"
-                  },
-                  {
-                      "id":  "den-lv",
-                      "a":  "Broncos",
-                      "h":  "Raiders",
-                      "when":  "Sun 4:25 ET · CBS",
-                      "kick":  "2026-12-20T21:25:00Z"
-                  },
-                  {
-                      "id":  "det-min",
-                      "a":  "Lions",
-                      "h":  "Vikings",
-                      "when":  "Sun 8:20 ET · NBC",
-                      "kick":  "2026-12-21T01:20:00Z"
-                  },
-                  {
-                      "id":  "ne-kc",
-                      "a":  "Patriots",
-                      "h":  "Chiefs",
-                      "when":  "Mon 8:15 ET · ABC",
-                      "kick":  "2026-12-22T01:15:00Z"
-                  }
-              ]
+  "season": 2026,
+  "week": 15,
+  "label": "Week 15 · Dec 17–21, 2026",
+  "updated": "2026-12-15T08:14:20-05:00",
+  "status": "researched",
+  "games": [
+    {
+      "id": "sf-lac", "a": "49ers", "h": "Chargers", "ar": "12-1", "hr": "2-11",
+      "when": "Thu 8:15 ET · Prime Video", "kick": "2026-12-18T01:15:00Z",
+      "f": {"stakes": 5, "stars": 8, "close": 2, "drama": 5, "fresh": 3, "show": 7, "draft": 7},
+      "lede": "MVP favorite Brock Purdy and the NFC West champion 49ers open Week 15 against a Chargers team that is eliminated but whose offense came alive in its first game after firing its coordinator.",
+      "why": [
+        "San Francisco has the inside track to the NFC's No. 1 seed and the only bye, but 11-2 Chicago is one game back.",
+        "Purdy is a heavy MVP favorite at the sportsbooks after another efficient game against the Rams.",
+        "The Chargers fired offensive coordinator Mike McDaniel, and with QB coach Shane Day calling plays, Justin Herbert threw three touchdowns and ran for another last week.",
+        "At 2-11, the Chargers are in a three-team race with Tennessee and Miami for the No. 1 pick."
+      ],
+      "look": [
+        "Watch whether Day keeps Herbert running; he picked up 57 rushing yards last week.",
+        "Count Christian McCaffrey and rookie Kaelon Black's touches; a big lead could mean an early rest for the starters.",
+        "See whether Quentin Johnston can repeat his breakout against the NFC's best team.",
+        "If the Chargers keep it close at halftime, the draft-order race gets interesting."
+      ],
+      "players": [
+        {"n": "Brock Purdy", "t": "49ers", "p": "QB"},
+        {"n": "Christian McCaffrey", "t": "49ers", "p": "RB"},
+        {"n": "Justin Herbert", "t": "Chargers", "p": "QB"},
+        {"n": "Khalil Mack", "t": "Chargers", "p": "EDGE"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"},
+        {"t": "Fantasy Life: 2027 draft order", "u": "https://www.fantasylife.com/articles/nfl-draft/2027-nfl-draft-order-projections-for-week-14"}
+      ]
+    },
+    {
+      "id": "sea-phi", "a": "Seahawks", "h": "Eagles", "ar": "8-5", "hr": "4-9",
+      "when": "Sat 5:00 ET · FOX", "kick": "2026-12-19T22:00:00Z",
+      "f": {"stakes": 7, "stars": 6, "close": 4, "drama": 7, "fresh": 4, "show": 6, "draft": 4},
+      "lede": "Sam Darnold threw five touchdowns last week, and Seattle holds the NFC's last playoff spot. A loss would likely end Philadelphia's season, with Nick Sirianni's job under scrutiny.",
+      "why": [
+        "Seattle holds the No. 7 seed by one game over the Rams and Packers, so a road slip would reopen the race.",
+        "The Eagles are on the brink of elimination, and Sirianni is on the hot seat after one of the worst offensive games in the league last week.",
+        "Seattle has won four of five, and Jaxon Smith-Njigba keeps producing explosive plays.",
+        "With Jalen Hurts out with blood clots, Joe Milton III is quarterbacking a Philadelphia offense that failed to convert a third or fourth down last week."
+      ],
+      "look": [
+        "Track Philadelphia's third-down conversions; it went 0-for-11 on third and fourth downs last week.",
+        "Watch Smith-Njigba against an Eagles secondary that is missing players.",
+        "Count Milton's deep shots; he needs big plays to keep this close.",
+        "If Seattle leads by double digits at halftime, watch the Philadelphia sideline and crowd."
+      ],
+      "players": [
+        {"n": "Sam Darnold", "t": "Seahawks", "p": "QB"},
+        {"n": "Jaxon Smith-Njigba", "t": "Seahawks", "p": "WR"},
+        {"n": "Joe Milton III", "t": "Eagles", "p": "QB"},
+        {"n": "Jalen Carter", "t": "Eagles", "p": "DT"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "Yahoo: Eagles near elimination", "u": "https://sports.yahoo.com/nfl/articles/nfc-playoff-picture-eagles-likely-175411258.html"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "Eagles: 2026 schedule", "u": "https://www.philadelphiaeagles.com/news/eagles-schedule-release-2026"}
+      ]
+    },
+    {
+      "id": "chi-buf", "a": "Bears", "h": "Bills", "ar": "11-2", "hr": "11-2",
+      "when": "Sat 8:20 ET · CBS", "kick": "2026-12-20T01:20:00Z",
+      "f": {"stakes": 9, "stars": 9, "close": 8, "drama": 6, "fresh": 2, "show": 9, "draft": 0},
+      "lede": "Two 11-2 teams under the Saturday-night lights in Buffalo. The Bills clinch the AFC East with a win; the Bears clinch a playoff spot with a win or tie.",
+      "why": [
+        "Buffalo leads the AFC but Denver is one game back, with a Christmas showdown in Denver next week.",
+        "Chicago leads the NFC North by one game and trails San Francisco by one for the NFC's only bye.",
+        "Josh Allen threw four touchdowns and led a game-winning drive Sunday night, but he has thrown an interception in seven straight games.",
+        "Caleb Williams has completed under 53% of his passes in his last two games, and the Bears may be without RB D'Andre Swift (knee) and LB Devin Bush Jr., who was carted off with a knee injury.",
+        "Buffalo had no sacks without Greg Rousseau (knee), second in the NFL with 12; the Bills hope to have him back."
+      ],
+      "look": [
+        "Count Allen's risky throws; will the interception streak reach eight?",
+        "Check whether Rousseau is active, then count how often Williams is pressured.",
+        "Watch Williams' accuracy early: a fast start would quiet the questions about his last two games.",
+        "If Swift sits again, see whether Kyle Monangai can carry the Bears' run game in the cold."
+      ],
+      "players": [
+        {"n": "Josh Allen", "t": "Bills", "p": "QB"},
+        {"n": "James Cook III", "t": "Bills", "p": "RB"},
+        {"n": "Caleb Williams", "t": "Bears", "p": "QB"},
+        {"n": "Rome Odunze", "t": "Bears", "p": "WR"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "B/R: Week 15 bracket scenarios", "u": "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars"},
+        {"t": "Yahoo: pivotal game for Williams", "u": "https://sports.yahoo.com/articles/bears-versus-bills-pivotal-game-133026599.html"},
+        {"t": "UPI: Week 14 injuries", "u": "https://www.upi.com/Sports_News/NFL/2026/12/14/NFL-injuries-Week14-Patrick-Mahomes-Tucker-Kraft/2611797254359/"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"}
+      ]
+    },
+    {
+      "id": "bal-pit", "a": "Ravens", "h": "Steelers", "ar": "4-9", "hr": "8-5",
+      "when": "Sun 1:00 ET · CBS", "kick": "2026-12-20T18:00:00Z",
+      "f": {"stakes": 7, "stars": 4, "close": 8, "drama": 8, "fresh": 2, "show": 3, "draft": 5},
+      "lede": "Pittsburgh's Monday-night loss in Jacksonville dropped it a game behind Cincinnati and into a wild-card fight. Now the rival Ravens visit, and Lamar Jackson's return hasn't been ruled out.",
+      "why": [
+        "The Steelers are 8-5, one game behind the Bengals in the AFC North and level with Cleveland for the last wild-card spots, with New England a game back.",
+        "Pittsburgh is unbeaten at home this season, but the offense has scored only two touchdowns in Mason Rudolph's three starts in place of Aaron Rodgers.",
+        "Jackson is on injured reserve after thumb surgery; coach Jesse Minter said nothing is ruled out. Jacoby Brissett threw for over 300 yards last week.",
+        "Baltimore tied an NFL record with its fifth loss this season after leading by double digits.",
+        "At 4-9, the Ravens are in the top-10 draft mix."
+      ],
+      "look": [
+        "Watch for the Ravens' QB news this week: a Jackson return would change this game.",
+        "Count Steelers red-zone trips that end in field goals; the offense hasn't found the end zone much under Rudolph.",
+        "If Baltimore leads in the fourth quarter, watch whether its defense finally holds.",
+        "Pittsburgh's run game has struggled for two weeks; see if it can get going on first down."
+      ],
+      "players": [
+        {"n": "Mason Rudolph", "t": "Steelers", "p": "QB"},
+        {"n": "Jalen Ramsey", "t": "Steelers", "p": "CB"},
+        {"n": "Chris Boswell", "t": "Steelers", "p": "K"},
+        {"n": "Derrick Henry", "t": "Ravens", "p": "RB"}
+      ],
+      "src": [
+        {"t": "ESPN: Ravens not ruling out Jackson", "u": "https://espn.com/nfl/story/_/id/50783520/ravens-not-ruling-qb-jackson-long-postseason-odds"},
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"}
+      ]
+    },
+    {
+      "id": "atl-was", "a": "Falcons", "h": "Commanders", "ar": "3-10", "hr": "6-6-1",
+      "when": "Sun 1:00 ET · FOX", "kick": "2026-12-20T18:00:00Z",
+      "f": {"stakes": 6, "stars": 4, "close": 7, "drama": 6, "fresh": 4, "show": 2, "draft": 6},
+      "lede": "Washington is one game behind the Giants in the NFC East and owns the tiebreaker. A Falcons team on a six-game skid stands in the way.",
+      "why": [
+        "The Giants have lost two straight, so the Commanders can pull within reach of the division lead with help.",
+        "Jayden Daniels has been playing through an ankle injury and threw for only 79 yards in last week's overtime win; Dan Quinn's seat is warm.",
+        "Atlanta is down to Andy Dalton with Michael Penix Jr. on injured reserve, and Bijan Robinson has been barely used the last two weeks.",
+        "Kevin Stefanski is on the hot seat in Atlanta, and the Falcons are in the top-10 draft mix."
+      ],
+      "look": [
+        "Count Robinson's carries; four at halftime last week was a career low.",
+        "Watch how much Daniels runs; it's the best sign of how his ankle feels.",
+        "Jacory Croskey-Merritt ran for 130 yards last week; see if Washington leans on him again.",
+        "Keep an eye on rookie safety Sonny Styles, whose interception set up a touchdown last week."
+      ],
+      "players": [
+        {"n": "Jayden Daniels", "t": "Commanders", "p": "QB"},
+        {"n": "Stefon Diggs", "t": "Commanders", "p": "WR"},
+        {"n": "Sonny Styles", "t": "Commanders", "p": "S"},
+        {"n": "Bijan Robinson", "t": "Falcons", "p": "RB"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"},
+        {"t": "News Tribune: Daniels, Penix hurt", "u": "https://www.newstribune.com/news/2026/dec/07/nfl-injury-roundup-qbs-daniels-penix-jr-hurt-again/"}
+      ]
+    },
+    {
+      "id": "cin-car", "a": "Bengals", "h": "Panthers", "ar": "9-4", "hr": "7-6",
+      "when": "Sun 1:00 ET · FOX", "kick": "2026-12-20T18:00:00Z",
+      "f": {"stakes": 7, "stars": 6, "close": 8, "drama": 4, "fresh": 4, "show": 6, "draft": 0},
+      "lede": "Two division leaders who can score: Joe Burrow's Bengals just beat Patrick Mahomes, and Carolina's offense exploded last week. The projected total jumped about seven points after opening.",
+      "why": [
+        "Cincinnati leads the AFC North by one game after Pittsburgh lost Monday night.",
+        "Carolina leads the NFC South by two games over Tampa Bay with four to play.",
+        "The Panthers' defense has given up 30-plus points in three of its last four games, under interim play-caller Todd Wash.",
+        "RB Jonathon Brooks, limited to seven games in three seasons by knee injuries, scored his first career touchdown last week."
+      ],
+      "look": [
+        "Count Burrow's deep completions against a Carolina defense that has struggled for a month.",
+        "Watch whether Chase Brown keeps the Bengals' run game going after a rare 100-yard team day.",
+        "Watch Bryce Young on third down; Carolina needs drives, not just big plays.",
+        "If it's a shootout by halftime, the last possession could decide it."
+      ],
+      "players": [
+        {"n": "Joe Burrow", "t": "Bengals", "p": "QB"},
+        {"n": "Chase Brown", "t": "Bengals", "p": "RB"},
+        {"n": "Bryce Young", "t": "Panthers", "p": "QB"},
+        {"n": "Chuba Hubbard", "t": "Panthers", "p": "RB"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"}
+      ]
+    },
+    {
+      "id": "cle-nyg", "a": "Browns", "h": "Giants", "ar": "8-5", "hr": "7-5-1",
+      "when": "Sun 1:00 ET · CBS", "kick": "2026-12-20T18:00:00Z",
+      "f": {"stakes": 8, "stars": 5, "close": 8, "drama": 7, "fresh": 6, "show": 3, "draft": 0},
+      "lede": "Shedeur Sanders opened last week with 16 straight completions, a Browns record. Now he takes Cleveland's wild-card push to MetLife against a Giants team whose NFC East lead is down to one game.",
+      "why": [
+        "Cleveland is 8-5 and in the AFC playoff field, level with Pittsburgh and a game ahead of New England.",
+        "The Giants have lost two straight, and Washington, one game back, owns the tiebreaker.",
+        "J.J. McCarthy has completed under 60% of his passes in four straight games.",
+        "Cleveland lost LB Carson Schwesinger for the season with a broken leg, and RB Quinshon Judkins has been out with a concussion."
+      ],
+      "look": [
+        "Watch Sanders' first few series; can he stay as accurate on the road?",
+        "Count McCarthy's completions on early downs; the Giants need him on schedule.",
+        "Watch Malik Nabers' targets; he's been vocal about wanting the ball.",
+        "If Washington wins early, the pressure on the Giants climbs in the fourth quarter."
+      ],
+      "players": [
+        {"n": "Shedeur Sanders", "t": "Browns", "p": "QB"},
+        {"n": "Denzel Ward", "t": "Browns", "p": "CB"},
+        {"n": "J.J. McCarthy", "t": "Giants", "p": "QB"},
+        {"n": "Malik Nabers", "t": "Giants", "p": "WR"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"},
+        {"t": "Fox Sports: game page", "u": "https://www.foxsports.com/nfl/week-15-cleveland-browns-vs-new-york-giants-dec-20-2026-game-boxscore-11106"}
+      ]
+    },
+    {
+      "id": "ind-ten", "a": "Colts", "h": "Titans", "ar": "4-9", "hr": "2-11",
+      "when": "Sun 1:00 ET · CBS", "kick": "2026-12-20T18:00:00Z",
+      "f": {"stakes": 1, "stars": 5, "close": 9, "drama": 4, "fresh": 8, "show": 2, "draft": 9},
+      "lede": "Nothing to play for in the standings, but plenty to watch: rookie Carnell Tate is the Offensive Rookie of the Year favorite, and Tennessee is in the race for the No. 1 pick. The line is under two points.",
+      "why": [
+        "Tate has 911 receiving yards in 11 games, with three straight 100-yard games.",
+        "Anthony Richardson threw a career-high three touchdowns without a turnover last week.",
+        "Tennessee's first win of the season came at Indianapolis in October, so the Colts want payback.",
+        "The 2-11 Titans are in a three-way race with Miami and the Chargers for the top pick."
+      ],
+      "look": [
+        "Watch Tate against a Colts secondary that lost Sauce Gardner to a neck injury last week.",
+        "Count Richardson's runs; he had 61 rushing yards last week.",
+        "Watch Cam Ward's protection; Tennessee's line has only one Week 1 starter left.",
+        "A Titans win would cost them ground in the draft race."
+      ],
+      "players": [
+        {"n": "Carnell Tate", "t": "Titans", "p": "WR"},
+        {"n": "Cam Ward", "t": "Titans", "p": "QB"},
+        {"n": "Anthony Richardson", "t": "Colts", "p": "QB"},
+        {"n": "Jonathan Taylor", "t": "Colts", "p": "RB"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "Titans: Week 6 postgame notes", "u": "https://www.tennesseetitans.com/news/titans-colts-week-6-postgame-notes-x8867"},
+        {"t": "Fantasy Life: 2027 draft order", "u": "https://www.fantasylife.com/articles/nfl-draft/2027-nfl-draft-order-projections-for-week-14"}
+      ]
+    },
+    {
+      "id": "jax-hou", "a": "Jaguars", "h": "Texans", "ar": "9-4", "hr": "5-8",
+      "when": "Sun 1:00 ET · CBS", "kick": "2026-12-20T18:00:00Z",
+      "f": {"stakes": 8, "stars": 5, "close": 8, "drama": 6, "fresh": 6, "show": 3, "draft": 0},
+      "lede": "Jacksonville clinches the AFC South with a win in Houston. The catch: Trevor Lawrence entered the concussion protocol after Monday night's win.",
+      "why": [
+        "A Jaguars win clinches the division; their head-to-head win over Cincinnati also has them in line for the AFC's No. 3 seed.",
+        "Lawrence self-reported concussion symptoms after Monday's game; if he can't clear the protocol, backup Quinn Ewers would likely start.",
+        "J.K. Dobbins scored in his Jaguars debut, and Bhayshul Tuten is back from injury.",
+        "Houston is no longer a realistic playoff contender and lost RB David Montgomery for the season."
+      ],
+      "look": [
+        "Check the Jaguars' QB news late in the week; an Ewers start would make this a different game.",
+        "Watch Will Anderson Jr. against Jacksonville's patched-together offensive line.",
+        "Count how often C.J. Stroud throws; he attempted 50 passes last week without a reliable run game.",
+        "Count Dobbins' and Tuten's carries; Jacksonville may lean on the run either way."
+      ],
+      "players": [
+        {"n": "Trevor Lawrence", "t": "Jaguars", "p": "QB"},
+        {"n": "J.K. Dobbins", "t": "Jaguars", "p": "RB"},
+        {"n": "C.J. Stroud", "t": "Texans", "p": "QB"},
+        {"n": "Will Anderson Jr.", "t": "Texans", "p": "EDGE"}
+      ],
+      "src": [
+        {"t": "PFT: Jaguars beat Steelers", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9"},
+        {"t": "World Today News: Lawrence in protocol", "u": "https://www.world-today-news.com/trevor-lawrence-enters-concussion-protocol-after-jaguars-win-status-for-texans-game-in-doubt/"},
+        {"t": "Fox Sports: MNF highlights", "u": "https://www.foxsports.com/live-blog/nfl/steelers-vs-jaguars-live-updates-score"},
+        {"t": "B/R: Week 15 bracket scenarios", "u": "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars"},
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"}
+      ]
+    },
+    {
+      "id": "mia-gb", "a": "Dolphins", "h": "Packers", "ar": "1-12", "hr": "7-6",
+      "when": "Sun 1:00 ET · FOX", "kick": "2026-12-20T18:00:00Z",
+      "f": {"stakes": 6, "stars": 5, "close": 2, "drama": 3, "fresh": 4, "show": 3, "draft": 9},
+      "lede": "Green Bay is a game out of the NFC's last playoff spot and needs this one. Miami, at 1-12, holds the inside track to the No. 1 pick.",
+      "why": [
+        "The Packers trail Seattle by one game for the No. 7 seed, tied with the Rams; a loss here would be close to fatal.",
+        "Green Bay lost TE Tucker Kraft, carted off with a knee injury against Buffalo.",
+        "Matthew Golden and Christian Watson combined for three touchdowns last week.",
+        "Miami may get QB Malik Willis back from injured reserve; Kyle McCord had his best game last week."
+      ],
+      "look": [
+        "Count Micah Parsons' pressures against a Dolphins line whose right tackle left last week with an elbow injury.",
+        "Watch who Jordan Love targets with Kraft out.",
+        "Check whether Willis or McCord starts for Miami.",
+        "If Miami is close in the second half, the No. 1-pick race and the NFC wild-card race both shift."
+      ],
+      "players": [
+        {"n": "Jordan Love", "t": "Packers", "p": "QB"},
+        {"n": "Micah Parsons", "t": "Packers", "p": "EDGE"},
+        {"n": "Josh Jacobs", "t": "Packers", "p": "RB"},
+        {"n": "Kyle McCord", "t": "Dolphins", "p": "QB"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "UPI: Week 14 injuries", "u": "https://www.upi.com/Sports_News/NFL/2026/12/14/NFL-injuries-Week14-Patrick-Mahomes-Tucker-Kraft/2611797254359/"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "Fantasy Life: 2027 draft order", "u": "https://www.fantasylife.com/articles/nfl-draft/2027-nfl-draft-order-projections-for-week-14"}
+      ]
+    },
+    {
+      "id": "no-tb", "a": "Saints", "h": "Buccaneers", "ar": "3-10", "hr": "5-8",
+      "when": "Sun 1:00 ET · FOX", "kick": "2026-12-20T18:00:00Z",
+      "f": {"stakes": 4, "stars": 4, "close": 6, "drama": 5, "fresh": 2, "show": 3, "draft": 6},
+      "lede": "Baker Mayfield is coming off a season-best four-touchdown game and a walk-off win. Tampa Bay is two games behind Carolina and needs to keep winning to stay alive in the NFC South.",
+      "why": [
+        "The Buccaneers are long shots to catch the Panthers, but a loss would all but end it.",
+        "The Saints are eliminated and have lost five straight, three by double digits; Kellen Moore is under pressure.",
+        "Tampa Bay leads the NFL in interceptions and takeaways.",
+        "The Saints are in the top-10 draft mix."
+      ],
+      "look": [
+        "Count Mayfield's throws to Cade Otton and Emeka Egbuka in the red zone.",
+        "Watch Spencer Rattler's runs; he scored twice on the ground last week.",
+        "Count Saints turnovers against the league's top ball-hawking defense.",
+        "Watch Bucky Irving's workload as the Bucs try to protect a lead."
+      ],
+      "players": [
+        {"n": "Baker Mayfield", "t": "Buccaneers", "p": "QB"},
+        {"n": "Bucky Irving", "t": "Buccaneers", "p": "RB"},
+        {"n": "Spencer Rattler", "t": "Saints", "p": "QB"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"}
+      ]
+    },
+    {
+      "id": "nyj-ari", "a": "Jets", "h": "Cardinals", "ar": "4-9", "hr": "4-9",
+      "when": "Sun 4:05 ET · FOX", "kick": "2026-12-20T21:05:00Z",
+      "f": {"stakes": 1, "stars": 3, "close": 8, "drama": 4, "fresh": 2, "show": 2, "draft": 8},
+      "lede": "Two 4-9 teams with little left but draft position. The Jets are road favorites, and Aaron Glenn is under fire after last week's clock-management choices.",
+      "why": [
+        "Arizona is mathematically eliminated, and the Jets are far out of the race.",
+        "Both teams are in the top-10 draft mix, so the loser likely moves up.",
+        "Glenn was criticized for not using timeouts before halftime in last week's loss to Denver.",
+        "Arizona is coming off its bye."
+      ],
+      "look": [
+        "Watch Trey McBride's targets; he is Arizona's main weapon.",
+        "Count Jets third-down conversions; they went 3-for-15 last week.",
+        "Watch Glenn's timeout use before halftime.",
+        "Check the draft-order tracker afterward: this one could swing the top 10."
+      ],
+      "players": [
+        {"n": "Geno Smith", "t": "Jets", "p": "QB"},
+        {"n": "Trey McBride", "t": "Cardinals", "p": "TE"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"}
+      ]
+    },
+    {
+      "id": "dal-lar", "a": "Cowboys", "h": "Rams", "ar": "5-8", "hr": "7-6",
+      "when": "Sun 4:25 ET · CBS", "kick": "2026-12-20T21:25:00Z",
+      "f": {"stakes": 7, "stars": 6, "close": 8, "drama": 5, "fresh": 2, "show": 6, "draft": 0},
+      "lede": "The Rams are one game out of the NFC's last playoff spot, and Matthew Stafford is reportedly playing through a UCL sprain in his throwing shoulder. Dallas comes off its bye.",
+      "why": [
+        "Los Angeles trails Seattle by one game for the No. 7 seed and plays the Seahawks on Christmas night, so it can't lose this one.",
+        "Stafford is without receivers Puka Nacua and Davante Adams.",
+        "Myles Garrett has been playing through hamstring and knee injuries.",
+        "At 5-8, Dallas is all but out of the race."
+      ],
+      "look": [
+        "Watch how far downfield Stafford throws with his shoulder; short passes all day would be a tell.",
+        "Count Garrett's pressures; he's the Rams' best player on defense.",
+        "Watch CeeDee Lamb against the Rams' corners.",
+        "If Seattle lost on Saturday, the stakes rise for the Rams."
+      ],
+      "players": [
+        {"n": "Matthew Stafford", "t": "Rams", "p": "QB"},
+        {"n": "Myles Garrett", "t": "Rams", "p": "EDGE"},
+        {"n": "CeeDee Lamb", "t": "Cowboys", "p": "WR"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"},
+        {"t": "Rams: Cowboys opponent breakdown", "u": "https://therams.com/news/rams-2026-opponent-breakdown-dallas-cowboys"}
+      ]
+    },
+    {
+      "id": "den-lv", "a": "Broncos", "h": "Raiders", "ar": "10-3", "hr": "5-8",
+      "when": "Sun 4:25 ET · CBS", "kick": "2026-12-20T21:25:00Z",
+      "f": {"stakes": 7, "stars": 5, "close": 6, "drama": 5, "fresh": 7, "show": 4, "draft": 2},
+      "lede": "Denver controls its path to the AFC's No. 1 seed and can clinch a playoff spot with a win and a Patriots loss. Rookie Fernando Mendoza has been sacked 22 times in four starts.",
+      "why": [
+        "The Broncos are one game behind Buffalo and host the Bills on Christmas, so they can't afford a slip.",
+        "Bo Nix led his 14th career fourth-quarter comeback last week.",
+        "Denver's pass rush against a Raiders line that has struggled to protect Mendoza is the key matchup.",
+        "Las Vegas gave up 41 points last week, and its defensive coordinator is under pressure."
+      ],
+      "look": [
+        "Count Broncos sacks; Mendoza has taken 22 in four starts.",
+        "Watch second-year WR Pat Bryant, who has become Nix's go-to target.",
+        "See if Mendoza can make plays with his legs when Denver blitzes.",
+        "Watch for a late Wil Lutz kick; Denver keeps playing close games."
+      ],
+      "players": [
+        {"n": "Bo Nix", "t": "Broncos", "p": "QB"},
+        {"n": "Pat Bryant", "t": "Broncos", "p": "WR"},
+        {"n": "Zach Allen", "t": "Broncos", "p": "DE"},
+        {"n": "Fernando Mendoza", "t": "Raiders", "p": "QB"}
+      ],
+      "src": [
+        {"t": "Yahoo: Broncos can clinch", "u": "https://sports.yahoo.com/nfl/articles/broncos-clinch-spot-nfl-playoffs-170107037.html"},
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "Raiders: Mendoza vs. Broncos preview", "u": "https://www.raiders.com/news/game-preview-fernando-mendoza-raiders-face-another-stiff-test-against-potent-broncos-defense"}
+      ]
+    },
+    {
+      "id": "det-min", "a": "Lions", "h": "Vikings", "ar": "10-3", "hr": "10-3",
+      "when": "Sun 8:20 ET · NBC", "kick": "2026-12-21T01:20:00Z",
+      "f": {"stakes": 9, "stars": 8, "close": 8, "drama": 7, "fresh": 3, "show": 9, "draft": 0},
+      "lede": "Two 10-3 NFC North teams on Sunday night, one game behind Chicago. Detroit already beat Minnesota once, so a sweep would give the Lions the tiebreaker.",
+      "why": [
+        "Both teams are chasing the 11-2 Bears for the division; the loser likely settles for a wild card.",
+        "The Lions can clinch a playoff berth with a win and a Packers loss or tie.",
+        "Jahmyr Gibbs, the NFL's leading rusher, missed last week with an ankle injury but is trending toward a return.",
+        "Detroit is without Penei Sewell (injured reserve), Aidan Hutchinson (season) and S Brian Branch, while Minnesota lost sack leader Andrew Van Ginkel for the season.",
+        "Justin Jefferson against a banged-up Lions secondary is the marquee matchup."
+      ],
+      "look": [
+        "Check whether Gibbs is active, then count his touches in the first half.",
+        "Watch Jefferson on third down; Detroit's secondary is thin.",
+        "Count Lions sacks: DJ Wonnum and rookie Derrick Moore have been hot.",
+        "Watch Jameson Williams deep; he had 132 receiving yards last week."
+      ],
+      "players": [
+        {"n": "Jared Goff", "t": "Lions", "p": "QB"},
+        {"n": "Jahmyr Gibbs", "t": "Lions", "p": "RB"},
+        {"n": "Jameson Williams", "t": "Lions", "p": "WR"},
+        {"n": "Justin Jefferson", "t": "Vikings", "p": "WR"}
+      ],
+      "src": [
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "SI: Gibbs news and SNF odds", "u": "https://www.si.com/betting/jahmyr-gibbs-injury-news-doesn-t-change-lions-vs-vikings-odds-for-sunday-night-football-in-week-15-2026"},
+        {"t": "SI: Vikings lost key linebacker", "u": "https://www.si.com/nfl/lions/onsi/lions-will-face-vikings-team-week-15-that-lost-key-linebacker"},
+        {"t": "Lions clinching scenarios", "u": "https://detroitsportsnation.com/detroit-lions-playoff-clinching-scenarios-week-15-2026/ddrysdale/detroit-lions/12/14/2026/515263/"},
+        {"t": "Yahoo: Lions-Vikings predictions", "u": "https://sports.yahoo.com/nfl/articles/lions-vs-vikings-bold-predictions-070616121.html"}
+      ]
+    },
+    {
+      "id": "ne-kc", "a": "Patriots", "h": "Chiefs", "ar": "7-6", "hr": "9-4",
+      "when": "Mon 8:15 ET · ESPN/ABC", "kick": "2026-12-22T01:15:00Z",
+      "f": {"stakes": 8, "stars": 7, "close": 4, "drama": 7, "fresh": 4, "show": 8, "draft": 0},
+      "lede": "Patrick Mahomes tweaked his hamstring last week but says he'll be ready. New England is a game out of the AFC field and may be down to its third quarterback.",
+      "why": [
+        "Kansas City is one game behind Denver in the AFC West and holds a wild card; New England is one game behind Cleveland and Pittsburgh for the last spot.",
+        "Tommy DeVito hurt his ribs against Minnesota and is in doubt; with Drake Maye out, Behren Morton or Brandon Allen could start.",
+        "Mahomes threw a late red-zone interception in Cincinnati and hurt his hamstring on a sideline run, but he expects to play.",
+        "New England won the turnover battle against Minnesota last week but managed only 193 yards of offense, and DeVito was hit 10 times."
+      ],
+      "look": [
+        "Watch how freely Mahomes scrambles; a cautious Mahomes would show the hamstring is bothering him.",
+        "Check who starts at QB for New England, and how much it trusts him on third down.",
+        "Count Christian Gonzalez's matchups with the Chiefs' top receiver.",
+        "If the Patriots lead at halftime, the AFC wild-card race tightens."
+      ],
+      "players": [
+        {"n": "Patrick Mahomes", "t": "Chiefs", "p": "QB"},
+        {"n": "Kenneth Walker III", "t": "Chiefs", "p": "RB"},
+        {"n": "Tommy DeVito", "t": "Patriots", "p": "QB"},
+        {"n": "Christian Gonzalez", "t": "Patriots", "p": "CB"}
+      ],
+      "src": [
+        {"t": "Yahoo: Mahomes hamstring, DeVito ribs", "u": "https://sports.yahoo.com/nfl/articles/mahomes-shrugs-off-hamstring-devito-162205353.html"},
+        {"t": "Yahoo: DeVito may miss Week 15", "u": "https://sports.yahoo.com/nfl/breaking-news/article/patriots-quarterback-tommy-devito-in-jeopardy-of-missing-week-15-due-to-rib-injury-164513584.html"},
+        {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "NBC Boston: Patriots playoff picture", "u": "https://www.nbcsportsboston.com/nfl/new-england-patriots/nfl-playoff-picture-afc-wild-card-race-week-14/819841/"}
+      ]
+    }
+  ]
 }

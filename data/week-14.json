@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 14,
   "label": "Week 14 · Dec 10–14, 2026",
-  "updated": "2026-12-14T08:15:00-05:00",
+  "updated": "2026-12-15T08:14:43-05:00",
   "status": "researched",
   "games": [
     {
@@ -467,7 +467,7 @@
         {"t": "Yahoo: final injury report", "u": "https://sports.yahoo.com/nfl/articles/steelers-vs-jaguars-week-14-220956006.html"},
         {"t": "CBS: MNF with AFC stakes", "u": "https://www.cbssports.com/nfl/news/jaguars-steelers-clash-on-mnf-with-afc-playoff-stakes/"},
         {"t": "NFL.com: Week 14 what we learned", "u": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"}
-      ]
+      ], "final": {"a": 9, "h": 27}, "status": "final"
     }
   ]
 }

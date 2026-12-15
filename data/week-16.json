@@ -2,14 +2,14 @@
     "season":  2026,
     "week":  16,
     "label":  "Week 16 · Dec 24–28, 2026",
-    "updated":  "2026-12-03T12:00:00-05:00",
+    "updated":  "2026-12-15T08:14:56-05:00",
     "status":  "early",
     "games":  [
                   {
                       "id":  "hou-phi",
                       "a":  "Texans",
                       "h":  "Eagles",
-                      "when":  "Thu 8:15 ET · Prime Video",
+                      "when":  "Christmas Eve 8:15 ET · Prime Video",
                       "kick":  "2026-12-25T01:15:00Z"
                   },
                   {
@@ -37,33 +37,29 @@
                       "id":  "car-pit",
                       "a":  "Panthers",
                       "h":  "Steelers",
-                      "when":  "Sun time TBD",
-                      "kick":  "2026-12-27T18:00:00Z",
-                      "tbd":  true
+                      "when":  "Sun 1:00 ET · FOX",
+                      "kick":  "2026-12-27T18:00:00Z"
                   },
                   {
                       "id":  "cin-ind",
                       "a":  "Bengals",
                       "h":  "Colts",
-                      "when":  "Sun time TBD",
-                      "kick":  "2026-12-27T18:00:00Z",
-                      "tbd":  true
+                      "when":  "Sat 4:30 ET · NFL Network",
+                      "kick":  "2026-12-26T21:30:00Z"
                   },
                   {
                       "id":  "tb-atl",
                       "a":  "Buccaneers",
                       "h":  "Falcons",
-                      "when":  "Sun time TBD",
-                      "kick":  "2026-12-27T18:00:00Z",
-                      "tbd":  true
+                      "when":  "Sun 1:00 ET · CBS",
+                      "kick":  "2026-12-27T18:00:00Z"
                   },
                   {
                       "id":  "was-min",
                       "a":  "Commanders",
                       "h":  "Vikings",
-                      "when":  "Sun time TBD",
-                      "kick":  "2026-12-27T18:00:00Z",
-                      "tbd":  true
+                      "when":  "Sat 8:00 ET · NFL Network",
+                      "kick":  "2026-12-27T01:00:00Z"
                   },
                   {
                       "id":  "ari-no",

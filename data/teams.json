@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-14T07:45:00-05:00",
-    "asOf":  "Records through Sunday of Week 14",
+    "updated":  "2026-12-15T08:14:43-05:00",
+    "asOf":  "Records entering Week 15",
     "teams":  {
                   "Bills":  {
                                 "c":  "AFC",
@@ -72,7 +72,7 @@
                   "Steelers":  {
                                    "c":  "AFC",
                                    "d":  "North",
-                                   "r":  "8-4",
+                                   "r":  "8-5",
                                    "stars":  [
                                                  {
                                                      "n":  "Mason Rudolph",
@@ -113,7 +113,7 @@
                   "Jaguars":  {
                                   "c":  "AFC",
                                   "d":  "South",
-                                  "r":  "8-4",
+                                  "r":  "9-4",
                                   "stars":  [
                                                 {
                                                     "n":  "Trevor Lawrence",
@@ -297,6 +297,10 @@
                                               {
                                                   "n":  "Jared Goff",
                                                   "p":  "QB"
+                                              },
+                                              {
+                                                  "n":  "Jameson Williams",
+                                                  "p":  "WR"
                                               }
                                           ]
                             },
