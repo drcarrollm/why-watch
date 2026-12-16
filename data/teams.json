@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-15T08:14:43-05:00",
+    "updated":  "2026-12-16T08:11:59-05:00",
     "asOf":  "Records entering Week 15",
     "teams":  {
                   "Bills":  {
@@ -301,6 +301,10 @@
                                               {
                                                   "n":  "Jameson Williams",
                                                   "p":  "WR"
+                                              },
+                                              {
+                                                  "n":  "Jahmyr Gibbs",
+                                                  "p":  "RB"
                                               }
                                           ]
                             },

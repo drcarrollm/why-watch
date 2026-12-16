@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "label": "Week 15 · Dec 17–21, 2026",
-  "updated": "2026-12-15T08:14:20-05:00",
+  "updated": "2026-12-16T08:11:59-05:00",
   "status": "researched",
   "games": [
     {
@@ -11,15 +11,16 @@
       "f": {"stakes": 5, "stars": 8, "close": 2, "drama": 5, "fresh": 3, "show": 7, "draft": 7},
       "lede": "MVP favorite Brock Purdy and the NFC West champion 49ers open Week 15 against a Chargers team that is eliminated but whose offense came alive in its first game after firing its coordinator.",
       "why": [
-        "San Francisco has the inside track to the NFC's No. 1 seed and the only bye, but 11-2 Chicago is one game back.",
+        "NFL.com gives San Francisco about an 89% chance at the NFC's No. 1 seed and only bye; a loss would drop that to about 78%, with 11-2 Chicago one game back.",
         "Purdy is a heavy MVP favorite at the sportsbooks after another efficient game against the Rams.",
+        "On the short week, the 49ers could be without CB Deommodore Lenoir (knee), and WR Mike Evans is managing Achilles tendinitis; Kyle Shanahan called Evans' chances of playing realistic.",
         "The Chargers fired offensive coordinator Mike McDaniel, and with QB coach Shane Day calling plays, Justin Herbert threw three touchdowns and ran for another last week.",
         "At 2-11, the Chargers are in a three-team race with Tennessee and Miami for the No. 1 pick."
       ],
       "look": [
         "Watch whether Day keeps Herbert running; he picked up 57 rushing yards last week.",
         "Count Christian McCaffrey and rookie Kaelon Black's touches; a big lead could mean an early rest for the starters.",
-        "See whether Quentin Johnston can repeat his breakout against the NFC's best team.",
+        "Check whether Lenoir is active; without him, see if Herbert picks on his replacement.",
         "If the Chargers keep it close at halftime, the draft-order race gets interesting."
       ],
       "players": [
@@ -30,8 +31,9 @@
       ],
       "src": [
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
-        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
-        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"},
+        {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
+        {"t": "Yahoo: Mike Evans injury update", "u": "https://sports.yahoo.com/nfl/articles/49ers-announce-mike-evans-injury-015922391.html"},
+        {"t": "SI: 49ers-Chargers injury report", "u": "https://www.si.com/nfl/49ers/onsi/49ers-chargers-injury-report-not-looking-good-deommodore-lenoir"},
         {"t": "Fantasy Life: 2027 draft order", "u": "https://www.fantasylife.com/articles/nfl-draft/2027-nfl-draft-order-projections-for-week-14"}
       ]
     },
@@ -41,15 +43,15 @@
       "f": {"stakes": 7, "stars": 6, "close": 4, "drama": 7, "fresh": 4, "show": 6, "draft": 4},
       "lede": "Sam Darnold threw five touchdowns last week, and Seattle holds the NFC's last playoff spot. A loss would likely end Philadelphia's season, with Nick Sirianni's job under scrutiny.",
       "why": [
-        "Seattle holds the No. 7 seed by one game over the Rams and Packers, so a road slip would reopen the race.",
-        "The Eagles are on the brink of elimination, and Sirianni is on the hot seat after one of the worst offensive games in the league last week.",
+        "Seattle holds the No. 7 seed by one game over the Rams and Packers; NFL.com puts its playoff odds at about 65%, rising to 71% with a win or falling to 44% with a loss.",
+        "The Eagles are on the brink of elimination, and Sirianni is on the hot seat after a shutout loss last week. Pass rusher Jonathan Greenard went on injured reserve, ending his season.",
         "Seattle has won four of five, and Jaxon Smith-Njigba keeps producing explosive plays.",
-        "With Jalen Hurts out with blood clots, Joe Milton III is quarterbacking a Philadelphia offense that failed to convert a third or fourth down last week."
+        "With Jalen Hurts out with blood clots, Joe Milton III keeps the job: Sirianni said Milton was pulled late last week only because of the score, not benched."
       ],
       "look": [
         "Track Philadelphia's third-down conversions; it went 0-for-11 on third and fourth downs last week.",
         "Watch Smith-Njigba against an Eagles secondary that is missing players.",
-        "Count Milton's deep shots; he needs big plays to keep this close.",
+        "Count Milton's deep shots, and watch whether Tanner McKee warms up if the offense stalls again.",
         "If Seattle leads by double digits at halftime, watch the Philadelphia sideline and crowd."
       ],
       "players": [
@@ -61,6 +63,9 @@
       "src": [
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
         {"t": "Yahoo: Eagles near elimination", "u": "https://sports.yahoo.com/nfl/articles/nfc-playoff-picture-eagles-likely-175411258.html"},
+        {"t": "Yahoo: Sirianni sticks with Milton", "u": "https://sports.yahoo.com/nfl/articles/nick-sirianni-announces-eagles-arent-192328609.html"},
+        {"t": "Yahoo: Week 15 news and injuries", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"},
+        {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
         {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
         {"t": "Eagles: 2026 schedule", "u": "https://www.philadelphiaeagles.com/news/eagles-schedule-release-2026"}
       ]
@@ -71,10 +76,10 @@
       "f": {"stakes": 9, "stars": 9, "close": 8, "drama": 6, "fresh": 2, "show": 9, "draft": 0},
       "lede": "Two 11-2 teams under the Saturday-night lights in Buffalo. The Bills clinch the AFC East with a win; the Bears clinch a playoff spot with a win or tie.",
       "why": [
-        "Buffalo leads the AFC but Denver is one game back, with a Christmas showdown in Denver next week.",
-        "Chicago leads the NFC North by one game and trails San Francisco by one for the NFC's only bye.",
+        "Buffalo leads the AFC but Denver is one game back, with a Christmas showdown in Denver next week. NFL.com puts the Bills' No. 1-seed odds at about 68%: 76% with a win, 55% with a loss.",
+        "Chicago leads the NFC North by one game and trails San Francisco by one for the NFC's only bye; its division odds swing from about 46% to 59% with a win or 35% with a loss.",
         "Josh Allen threw four touchdowns and led a game-winning drive Sunday night, but he has thrown an interception in seven straight games.",
-        "Caleb Williams has completed under 53% of his passes in his last two games, and the Bears may be without RB D'Andre Swift (knee) and LB Devin Bush Jr., who was carted off with a knee injury.",
+        "Caleb Williams has completed under 53% of his passes in his last two games, and the Bears are expected to be without TE Colston Loveland (MCL sprain) and may be without RB D'Andre Swift (knee) and LB Devin Bush Jr. (knee).",
         "Buffalo had no sacks without Greg Rousseau (knee), second in the NFL with 12; the Bills hope to have him back."
       ],
       "look": [
@@ -93,6 +98,8 @@
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
         {"t": "B/R: Week 15 bracket scenarios", "u": "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars"},
         {"t": "Yahoo: pivotal game for Williams", "u": "https://sports.yahoo.com/articles/bears-versus-bills-pivotal-game-133026599.html"},
+        {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
+        {"t": "Yahoo: Week 15 news and injuries", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"},
         {"t": "UPI: Week 14 injuries", "u": "https://www.upi.com/Sports_News/NFL/2026/12/14/NFL-injuries-Week14-Patrick-Mahomes-Tucker-Kraft/2611797254359/"},
         {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"}
       ]
@@ -103,8 +110,8 @@
       "f": {"stakes": 7, "stars": 4, "close": 8, "drama": 8, "fresh": 2, "show": 3, "draft": 5},
       "lede": "Pittsburgh's Monday-night loss in Jacksonville dropped it a game behind Cincinnati and into a wild-card fight. Now the rival Ravens visit, and Lamar Jackson's return hasn't been ruled out.",
       "why": [
-        "The Steelers are 8-5, one game behind the Bengals in the AFC North and level with Cleveland for the last wild-card spots, with New England a game back.",
-        "Pittsburgh is unbeaten at home this season, but the offense has scored only two touchdowns in Mason Rudolph's three starts in place of Aaron Rodgers.",
+        "The Steelers are 8-5, one game behind the Bengals in the AFC North and level with Cleveland for the last wild-card spots. NFL.com has their playoff odds at about 83%: about 93% with a win, 71% with a loss.",
+        "Pittsburgh is unbeaten at home this season, but the offense has scored only two touchdowns in Mason Rudolph's three starts in place of Aaron Rodgers. Mike McCarthy confirmed Rudolph starts again.",
         "Jackson is on injured reserve after thumb surgery; coach Jesse Minter said nothing is ruled out. Jacoby Brissett threw for over 300 yards last week.",
         "Baltimore tied an NFL record with its fifth loss this season after leading by double digits.",
         "At 4-9, the Ravens are in the top-10 draft mix."
@@ -123,6 +130,8 @@
       ],
       "src": [
         {"t": "ESPN: Ravens not ruling out Jackson", "u": "https://espn.com/nfl/story/_/id/50783520/ravens-not-ruling-qb-jackson-long-postseason-odds"},
+        {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
+        {"t": "Yahoo: Week 15 news and injuries", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"},
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
         {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
         {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"}
@@ -164,9 +173,9 @@
       "f": {"stakes": 7, "stars": 6, "close": 8, "drama": 4, "fresh": 4, "show": 6, "draft": 0},
       "lede": "Two division leaders who can score: Joe Burrow's Bengals just beat Patrick Mahomes, and Carolina's offense exploded last week. The projected total jumped about seven points after opening.",
       "why": [
-        "Cincinnati leads the AFC North by one game after Pittsburgh lost Monday night.",
-        "Carolina leads the NFC South by two games over Tampa Bay with four to play.",
-        "The Panthers' defense has given up 30-plus points in three of its last four games, under interim play-caller Todd Wash.",
+        "Cincinnati leads the AFC North by one game after Pittsburgh lost Monday night; NFL.com puts its division odds at about 68%, 77% with a win and 51% with a loss.",
+        "Carolina leads the NFC South by two games over Tampa Bay with four to play and can clinch the division this week.",
+        "The Panthers' defense has given up 30-plus points in three of its last four games, under interim play-caller Todd Wash, and LB Devin Lloyd (groin) is out.",
         "RB Jonathon Brooks, limited to seven games in three seasons by knee injuries, scored his first career touchdown last week."
       ],
       "look": [
@@ -184,7 +193,9 @@
       "src": [
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
         {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
-        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"}
+        {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
+        {"t": "ClutchPoints: Week 15 division clinchers", "u": "https://clutchpoints.com/nfl/nfl-news-how-bills-jaguars-panthers-can-clinch-division-titles-in-week-15"},
+        {"t": "Yahoo: Week 15 news and injuries", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"}
       ]
     },
     {
@@ -193,15 +204,16 @@
       "f": {"stakes": 8, "stars": 5, "close": 8, "drama": 7, "fresh": 6, "show": 3, "draft": 0},
       "lede": "Shedeur Sanders opened last week with 16 straight completions, a Browns record. Now he takes Cleveland's wild-card push to MetLife against a Giants team whose NFC East lead is down to one game.",
       "why": [
-        "Cleveland is 8-5 and in the AFC playoff field, level with Pittsburgh and a game ahead of New England.",
+        "Cleveland is 8-5 and in the AFC playoff field, level with Pittsburgh and a game ahead of New England. NFL.com puts its playoff odds at about 66%: 82% with a win, 55% with a loss.",
         "The Giants have lost two straight, and Washington, one game back, owns the tiebreaker.",
         "J.J. McCarthy has completed under 60% of his passes in four straight games.",
-        "Cleveland lost LB Carson Schwesinger for the season with a broken leg, and RB Quinshon Judkins has been out with a concussion."
+        "Cleveland lost LB Carson Schwesinger for the season with a broken leg, and RB Quinshon Judkins is still in the concussion protocol.",
+        "Giants kicker Dominic Zvada has missed nine kicks this season, and the team signed Ben Sauls to its practice squad."
       ],
       "look": [
         "Watch Sanders' first few series; can he stay as accurate on the road?",
         "Count McCarthy's completions on early downs; the Giants need him on schedule.",
-        "Watch Malik Nabers' targets; he's been vocal about wanting the ball.",
+        "Watch the Giants' kicker on every field goal and extra point; a miss could decide a close game.",
         "If Washington wins early, the pressure on the Giants climbs in the fourth quarter."
       ],
       "players": [
@@ -214,7 +226,9 @@
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
         {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
         {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"},
-        {"t": "Fox Sports: game page", "u": "https://www.foxsports.com/nfl/week-15-cleveland-browns-vs-new-york-giants-dec-20-2026-game-boxscore-11106"}
+        {"t": "Fox Sports: game page", "u": "https://www.foxsports.com/nfl/week-15-cleveland-browns-vs-new-york-giants-dec-20-2026-game-boxscore-11106"},
+        {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
+        {"t": "Yahoo: Week 15 news and injuries", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"}
       ]
     },
     {
@@ -254,8 +268,8 @@
       "lede": "Jacksonville clinches the AFC South with a win in Houston. The catch: Trevor Lawrence entered the concussion protocol after Monday night's win.",
       "why": [
         "A Jaguars win clinches the division; their head-to-head win over Cincinnati also has them in line for the AFC's No. 3 seed.",
-        "Lawrence self-reported concussion symptoms after Monday's game; if he can't clear the protocol, backup Quinn Ewers would likely start.",
-        "J.K. Dobbins scored in his Jaguars debut, and Bhayshul Tuten is back from injury.",
+        "Lawrence self-reported concussion symptoms after Monday's game; Liam Coen says he is determined to play, but if he can't clear the protocol, backup Quinn Ewers would likely start.",
+        "J.K. Dobbins scored in his Jaguars debut, Bhayshul Tuten is back from injury, and WR Parker Washington (shoulder) appears ready to return after missing three games.",
         "Houston is no longer a realistic playoff contender and lost RB David Montgomery for the season."
       ],
       "look": [
@@ -273,6 +287,8 @@
       "src": [
         {"t": "PFT: Jaguars beat Steelers", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9"},
         {"t": "World Today News: Lawrence in protocol", "u": "https://www.world-today-news.com/trevor-lawrence-enters-concussion-protocol-after-jaguars-win-status-for-texans-game-in-doubt/"},
+        {"t": "Yahoo: Lawrence status changes Houston prep", "u": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-uncertain-status-changes-023759428.html"},
+        {"t": "Yahoo: Week 15 news and injuries", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"},
         {"t": "Fox Sports: MNF highlights", "u": "https://www.foxsports.com/live-blog/nfl/steelers-vs-jaguars-live-updates-score"},
         {"t": "B/R: Week 15 bracket scenarios", "u": "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars"},
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"}
@@ -284,8 +300,8 @@
       "f": {"stakes": 6, "stars": 5, "close": 2, "drama": 3, "fresh": 4, "show": 3, "draft": 9},
       "lede": "Green Bay is a game out of the NFC's last playoff spot and needs this one. Miami, at 1-12, holds the inside track to the No. 1 pick.",
       "why": [
-        "The Packers trail Seattle by one game for the No. 7 seed, tied with the Rams; a loss here would be close to fatal.",
-        "Green Bay lost TE Tucker Kraft, carted off with a knee injury against Buffalo.",
+        "The Packers trail Seattle by one game for the No. 7 seed, tied with the Rams. NFL.com gives them about a 21% playoff chance, which would drop to about 5% with a loss.",
+        "Green Bay lost TE Tucker Kraft to a torn MCL; he is likely out for the season.",
         "Matthew Golden and Christian Watson combined for three touchdowns last week.",
         "Miami may get QB Malik Willis back from injured reserve; Kyle McCord had his best game last week."
       ],
@@ -303,8 +319,8 @@
       ],
       "src": [
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
-        {"t": "UPI: Week 14 injuries", "u": "https://www.upi.com/Sports_News/NFL/2026/12/14/NFL-injuries-Week14-Patrick-Mahomes-Tucker-Kraft/2611797254359/"},
-        {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
+        {"t": "NBC: Week 15 injury report", "u": "https://www.nbcsports.com/fantasy/football/news/nfl-week-15-injury-report-tucker-kraft-tears-mcl-judkins-still-in-protocol-trevor-lawrence-concussed"},
+        {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
         {"t": "Fantasy Life: 2027 draft order", "u": "https://www.fantasylife.com/articles/nfl-draft/2027-nfl-draft-order-projections-for-week-14"}
       ]
     },
@@ -317,13 +333,14 @@
         "The Buccaneers are long shots to catch the Panthers, but a loss would all but end it.",
         "The Saints are eliminated and have lost five straight, three by double digits; Kellen Moore is under pressure.",
         "Tampa Bay leads the NFL in interceptions and takeaways.",
+        "Bucky Irving posted a message this week that hinted at retirement; the Buccaneers have not commented.",
         "The Saints are in the top-10 draft mix."
       ],
       "look": [
         "Count Mayfield's throws to Cade Otton and Emeka Egbuka in the red zone.",
         "Watch Spencer Rattler's runs; he scored twice on the ground last week.",
         "Count Saints turnovers against the league's top ball-hawking defense.",
-        "Watch Bucky Irving's workload as the Bucs try to protect a lead."
+        "Check whether Bucky Irving is active, and watch his workload if he plays."
       ],
       "players": [
         {"n": "Baker Mayfield", "t": "Buccaneers", "p": "QB"},
@@ -333,7 +350,8 @@
       "src": [
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
         {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
-        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"}
+        {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"},
+        {"t": "Yahoo: Week 15 news and injuries", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"}
       ]
     },
     {
@@ -369,8 +387,8 @@
       "f": {"stakes": 7, "stars": 6, "close": 8, "drama": 5, "fresh": 2, "show": 6, "draft": 0},
       "lede": "The Rams are one game out of the NFC's last playoff spot, and Matthew Stafford is reportedly playing through a UCL sprain in his throwing shoulder. Dallas comes off its bye.",
       "why": [
-        "Los Angeles trails Seattle by one game for the No. 7 seed and plays the Seahawks on Christmas night, so it can't lose this one.",
-        "Stafford is without receivers Puka Nacua and Davante Adams.",
+        "Los Angeles trails Seattle by one game for the No. 7 seed and plays the Seahawks on Christmas night; NFL.com gives the Rams about a 20% playoff chance, 12% with a loss.",
+        "Stafford is without receivers Puka Nacua and Davante Adams, whose return is at least two more weeks away, and RT Warren McClendon Jr. is out for the season.",
         "Myles Garrett has been playing through hamstring and knee injuries.",
         "At 5-8, Dallas is all but out of the race."
       ],
@@ -389,7 +407,9 @@
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
         {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
         {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"},
-        {"t": "Rams: Cowboys opponent breakdown", "u": "https://therams.com/news/rams-2026-opponent-breakdown-dallas-cowboys"}
+        {"t": "Rams: Cowboys opponent breakdown", "u": "https://therams.com/news/rams-2026-opponent-breakdown-dallas-cowboys"},
+        {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
+        {"t": "Yahoo: Week 15 news and injuries", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"}
       ]
     },
     {
@@ -398,7 +418,7 @@
       "f": {"stakes": 7, "stars": 5, "close": 6, "drama": 5, "fresh": 7, "show": 4, "draft": 2},
       "lede": "Denver controls its path to the AFC's No. 1 seed and can clinch a playoff spot with a win and a Patriots loss. Rookie Fernando Mendoza has been sacked 22 times in four starts.",
       "why": [
-        "The Broncos are one game behind Buffalo and host the Bills on Christmas, so they can't afford a slip.",
+        "The Broncos are one game behind Buffalo and host the Bills on Christmas. NFL.com puts their AFC West odds at about 67%: 79% with a win, 39% with a loss.",
         "Bo Nix led his 14th career fourth-quarter comeback last week.",
         "Denver's pass rush against a Raiders line that has struggled to protect Mendoza is the key matchup.",
         "Las Vegas gave up 41 points last week, and its defensive coordinator is under pressure."
@@ -419,7 +439,8 @@
         {"t": "Yahoo: Broncos can clinch", "u": "https://sports.yahoo.com/nfl/articles/broncos-clinch-spot-nfl-playoffs-170107037.html"},
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
         {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
-        {"t": "Raiders: Mendoza vs. Broncos preview", "u": "https://www.raiders.com/news/game-preview-fernando-mendoza-raiders-face-another-stiff-test-against-potent-broncos-defense"}
+        {"t": "Raiders: Mendoza vs. Broncos preview", "u": "https://www.raiders.com/news/game-preview-fernando-mendoza-raiders-face-another-stiff-test-against-potent-broncos-defense"},
+        {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"}
       ]
     },
     {
@@ -428,9 +449,9 @@
       "f": {"stakes": 9, "stars": 8, "close": 8, "drama": 7, "fresh": 3, "show": 9, "draft": 0},
       "lede": "Two 10-3 NFC North teams on Sunday night, one game behind Chicago. Detroit already beat Minnesota once, so a sweep would give the Lions the tiebreaker.",
       "why": [
-        "Both teams are chasing the 11-2 Bears for the division; the loser likely settles for a wild card.",
+        "Both teams are chasing the 11-2 Bears for the division. Per NFL.com, a win lifts Detroit's division odds from about 19% to 40% and Minnesota's from 35% to 53%; the loser drops to single digits.",
         "The Lions can clinch a playoff berth with a win and a Packers loss or tie.",
-        "Jahmyr Gibbs, the NFL's leading rusher, missed last week with an ankle injury but is trending toward a return.",
+        "Jahmyr Gibbs, the NFL's leading rusher, missed last week with an ankle injury; Dan Campbell says the plan is for him to play. Backup Sione Vaki is in the concussion protocol.",
         "Detroit is without Penei Sewell (injured reserve), Aidan Hutchinson (season) and S Brian Branch, while Minnesota lost sack leader Andrew Van Ginkel for the season.",
         "Justin Jefferson against a banged-up Lions secondary is the marquee matchup."
       ],
@@ -451,17 +472,19 @@
         {"t": "SI: Gibbs news and SNF odds", "u": "https://www.si.com/betting/jahmyr-gibbs-injury-news-doesn-t-change-lions-vs-vikings-odds-for-sunday-night-football-in-week-15-2026"},
         {"t": "SI: Vikings lost key linebacker", "u": "https://www.si.com/nfl/lions/onsi/lions-will-face-vikings-team-week-15-that-lost-key-linebacker"},
         {"t": "Lions clinching scenarios", "u": "https://detroitsportsnation.com/detroit-lions-playoff-clinching-scenarios-week-15-2026/ddrysdale/detroit-lions/12/14/2026/515263/"},
-        {"t": "Yahoo: Lions-Vikings predictions", "u": "https://sports.yahoo.com/nfl/articles/lions-vs-vikings-bold-predictions-070616121.html"}
+        {"t": "Yahoo: Lions-Vikings predictions", "u": "https://sports.yahoo.com/nfl/articles/lions-vs-vikings-bold-predictions-070616121.html"},
+        {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
+        {"t": "Yahoo: Week 15 news and injuries", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"}
       ]
     },
     {
       "id": "ne-kc", "a": "Patriots", "h": "Chiefs", "ar": "7-6", "hr": "9-4",
       "when": "Mon 8:15 ET · ESPN/ABC", "kick": "2026-12-22T01:15:00Z",
       "f": {"stakes": 8, "stars": 7, "close": 4, "drama": 7, "fresh": 4, "show": 8, "draft": 0},
-      "lede": "Patrick Mahomes tweaked his hamstring last week but says he'll be ready. New England is a game out of the AFC field and may be down to its third quarterback.",
+      "lede": "Patrick Mahomes tweaked his hamstring last week but says he'll be ready. New England is a game out of the AFC field and hopes Tommy DeVito can play through a rib injury.",
       "why": [
-        "Kansas City is one game behind Denver in the AFC West and holds a wild card; New England is one game behind Cleveland and Pittsburgh for the last spot.",
-        "Tommy DeVito hurt his ribs against Minnesota and is in doubt; with Drake Maye out, Behren Morton or Brandon Allen could start.",
+        "Kansas City is one game behind Denver in the AFC West and holds a wild card; New England is one game behind Cleveland and Pittsburgh for the last spot. NFL.com says a win would lift the Patriots' playoff odds from about 52% to 79%.",
+        "Tommy DeVito hurt his ribs against Minnesota and missed Tuesday's practice, but Mike Vrabel is optimistic he'll play; with Drake Maye out, Behren Morton is next in line.",
         "Mahomes threw a late red-zone interception in Cincinnati and hurt his hamstring on a sideline run, but he expects to play.",
         "New England won the turnover battle against Minnesota last week but managed only 193 yards of offense, and DeVito was hit 10 times."
       ],
@@ -479,7 +502,9 @@
       ],
       "src": [
         {"t": "Yahoo: Mahomes hamstring, DeVito ribs", "u": "https://sports.yahoo.com/nfl/articles/mahomes-shrugs-off-hamstring-devito-162205353.html"},
-        {"t": "Yahoo: DeVito may miss Week 15", "u": "https://sports.yahoo.com/nfl/breaking-news/article/patriots-quarterback-tommy-devito-in-jeopardy-of-missing-week-15-due-to-rib-injury-164513584.html"},
+        {"t": "Yahoo: Vrabel's DeVito update", "u": "https://sports.yahoo.com/nfl/articles/mike-vrabel-tommy-devito-injury-234001544.html"},
+        {"t": "CBS: Morton next man up", "u": "https://cbssports.com/fantasy/football/news/patriots-behren-morton-next-man-up-for-week-15-if-devito-cant-play"},
+        {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
         {"t": "NBC Boston: Patriots playoff picture", "u": "https://www.nbcsportsboston.com/nfl/new-england-patriots/nfl-playoff-picture-afc-wild-card-race-week-14/819841/"}
       ]
