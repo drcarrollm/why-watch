@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "label": "Week 15 · Dec 17–21, 2026",
-  "updated": "2026-12-17T08:30:00-05:00",
+  "updated": "2026-12-18T08:25:00-05:00",
   "status": "researched",
   "games": [
     {
@@ -34,8 +34,10 @@
         {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
         {"t": "Yahoo: Mike Evans injury update", "u": "https://sports.yahoo.com/nfl/articles/49ers-announce-mike-evans-injury-015922391.html"},
         {"t": "SI: 49ers-Chargers injury report", "u": "https://www.si.com/nfl/49ers/onsi/49ers-chargers-injury-report-not-looking-good-deommodore-lenoir"},
-        {"t": "Fantasy Life: 2027 draft order", "u": "https://www.fantasylife.com/articles/nfl-draft/2027-nfl-draft-order-projections-for-week-14"}
-      ]
+        {"t": "Fantasy Life: 2027 draft order", "u": "https://www.fantasylife.com/articles/nfl-draft/2027-nfl-draft-order-projections-for-week-14"},
+        {"t": "ESPN: TNF recap", "u": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"}
+      ],
+      "final": {"a": 31, "h": 21}, "status": "final"
     },
     {
       "id": "sea-phi", "a": "Seahawks", "h": "Eagles", "ar": "8-5", "hr": "4-9",
@@ -79,14 +81,14 @@
         "Buffalo leads the AFC but Denver is one game back, with a Christmas showdown in Denver next week. NFL.com puts the Bills' No. 1-seed odds at about 68%: 76% with a win, 55% with a loss.",
         "Chicago leads the NFC North by one game and trails San Francisco by one for the NFC's only bye; its division odds swing from about 46% to 59% with a win or 35% with a loss.",
         "Josh Allen threw four touchdowns and led a game-winning drive Sunday night, but he has thrown an interception in seven straight games.",
-        "Caleb Williams has completed under 53% of his passes in his last two games, and TE Colston Loveland (knee) didn't practice Wednesday. RB D'Andre Swift had another full practice and is on track to return.",
-        "Buffalo had no sacks without Greg Rousseau (knee), second in the NFL with 12; he was limited in Wednesday's practice."
+        "Caleb Williams has completed under 53% of his passes in his last two games, and the Bears ruled out TE Colston Loveland (knee) for a third straight game. RB D'Andre Swift returns without an injury designation.",
+        "Buffalo had no sacks without Greg Rousseau (knee), second in the NFL with 12; he was limited all week and is questionable."
       ],
       "look": [
         "Count Allen's risky throws; will the interception streak reach eight?",
         "Check whether Rousseau is active, then count how often Williams is pressured.",
         "Watch Williams' accuracy early: a fast start would quiet the questions about his last two games.",
-        "If Swift is back, watch how the Bears split carries between him and Kyle Monangai in the cold."
+        "With Swift back, watch how the Bears split carries between him and Kyle Monangai in the cold."
       ],
       "players": [
         {"n": "Josh Allen", "t": "Bills", "p": "QB"},
@@ -95,7 +97,8 @@
         {"n": "Rome Odunze", "t": "Bears", "p": "WR"}
       ],
       "src": [
-        {"t": "SI: Bears Wednesday injury report", "u": "https://www.si.com/nfl/bears/onsi/bears-wednesday-injury-report-colston-loveland-d-andre-swift-coby-bryant-updates"},
+        {"t": "Yahoo: Bears final injury report", "u": "https://sports.yahoo.com/nfl/articles/bears-final-injury-report-game-192919816.html"},
+        {"t": "Windy City Gridiron: Bears-Bills injuries", "u": "https://www.windycitygridiron.com/chicago-bears-injuries/130068/bears-vs-bills-injury-report-chicago-has-4-out-austin-booker-questionable-cam-lewis-coby-bryant"},
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
         {"t": "B/R: Week 15 bracket scenarios", "u": "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars"},
         {"t": "Yahoo: pivotal game for Williams", "u": "https://sports.yahoo.com/articles/bears-versus-bills-pivotal-game-133026599.html"},
@@ -108,17 +111,19 @@
     {
       "id": "bal-pit", "a": "Ravens", "h": "Steelers", "ar": "4-9", "hr": "8-5",
       "when": "Sun 1:00 ET · CBS", "kick": "2026-12-20T18:00:00Z",
-      "f": {"stakes": 7, "stars": 4, "close": 8, "drama": 8, "fresh": 2, "show": 3, "draft": 5},
-      "lede": "Pittsburgh's Monday-night loss in Jacksonville dropped it a game behind Cincinnati and into a wild-card fight. Now the rival Ravens visit, and Lamar Jackson's return hasn't been ruled out.",
+      "f": {"stakes": 7, "stars": 4, "close": 8, "drama": 7, "fresh": 2, "show": 3, "draft": 5},
+      "pf": {"stakes": 7, "stars": 4, "close": 8, "drama": 8, "fresh": 2, "show": 3, "draft": 5},
+      "moved": "Lamar Jackson is expected to stay on injured reserve, so Jacoby Brissett starts again for Baltimore.",
+      "lede": "Pittsburgh's Monday-night loss in Jacksonville dropped it a game behind Cincinnati and into a wild-card fight. Now the rival Ravens visit with Jacoby Brissett expected to start again in place of Lamar Jackson.",
       "why": [
         "The Steelers are 8-5, one game behind the Bengals in the AFC North and level with Cleveland for the last wild-card spots. NFL.com has their playoff odds at about 83%: about 93% with a win, 71% with a loss.",
         "Pittsburgh is unbeaten at home this season, but the offense has scored only two touchdowns in Mason Rudolph's three starts in place of Aaron Rodgers. Mike McCarthy confirmed Rudolph starts again.",
-        "Jackson is on injured reserve after thumb surgery; coach Jesse Minter said nothing is ruled out. Jacoby Brissett threw for over 300 yards last week.",
+        "Jackson is on injured reserve after thumb surgery and isn't practicing; reports expect him to miss this game despite Jesse Minter's refusal to rule him out. Jacoby Brissett threw for over 300 yards last week.",
         "Baltimore tied an NFL record with its fifth loss this season after leading by double digits. CB Nate Wiggins (concussion) and pass rusher Trey Hendrickson (elbow) missed Wednesday's practice.",
         "At 4-9, the Ravens are in the top-10 draft mix."
       ],
       "look": [
-        "Watch for the Ravens' QB news this week: a Jackson return would change this game.",
+        "Brissett threw for over 300 yards last week; count how often he tests Jalen Ramsey and the Steelers' secondary.",
         "Count Steelers red-zone trips that end in field goals; the offense hasn't found the end zone much under Rudolph.",
         "If Baltimore leads in the fourth quarter, watch whether its defense finally holds.",
         "Pittsburgh's run game has struggled for two weeks; see if it can get going on first down."
@@ -131,6 +136,8 @@
       ],
       "src": [
         {"t": "Yahoo: Steelers-Ravens Wednesday injury report", "u": "https://sports.yahoo.com/nfl/articles/steelers-vs-ravens-week-15-222447352.html"},
+        {"t": "Yahoo: Steelers-Ravens storylines", "u": "https://sports.yahoo.com/nfl/articles/steelers-vs-ravens-week-15-150837640.html"},
+        {"t": "FantasyPros: Is Lamar Jackson playing?", "u": "https://www.fantasypros.com/nfl/myplaybook/are-they-playing/lamar-jackson"},
         {"t": "ESPN: Ravens not ruling out Jackson", "u": "https://espn.com/nfl/story/_/id/50783520/ravens-not-ruling-qb-jackson-long-postseason-odds"},
         {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},
         {"t": "Yahoo: Week 15 news and injuries", "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"},
@@ -266,16 +273,18 @@
     {
       "id": "jax-hou", "a": "Jaguars", "h": "Texans", "ar": "9-4", "hr": "5-8",
       "when": "Sun 1:00 ET · CBS", "kick": "2026-12-20T18:00:00Z",
-      "f": {"stakes": 8, "stars": 5, "close": 8, "drama": 6, "fresh": 6, "show": 3, "draft": 0},
-      "lede": "Jacksonville clinches the AFC South with a win in Houston. The catch: Trevor Lawrence entered the concussion protocol after Monday night's win.",
+      "f": {"stakes": 8, "stars": 4, "close": 8, "drama": 6, "fresh": 6, "show": 3, "draft": 0},
+      "pf": {"stakes": 8, "stars": 5, "close": 8, "drama": 6, "fresh": 6, "show": 3, "draft": 0},
+      "moved": "Trevor Lawrence missed practice again Thursday and is still in the concussion protocol, so Quinn Ewers is likely to start.",
+      "lede": "Jacksonville clinches the AFC South with a win in Houston. The catch: Trevor Lawrence is still in the concussion protocol, and Quinn Ewers is preparing to start.",
       "why": [
-        "A Jaguars win clinches the division; their head-to-head win over Cincinnati also has them in line for the AFC's No. 3 seed.",
-        "Lawrence was limited Wednesday while still in the concussion protocol; Liam Coen said he is getting better each day but called the timing tight. If he can't clear the protocol, Quinn Ewers would start.",
-        "J.K. Dobbins scored in his Jaguars debut, Bhayshul Tuten is back from injury, and WR Parker Washington (shoulder) appears ready to return after missing three games.",
+        "A Jaguars win clinches the division and a playoff spot; their head-to-head win over Cincinnati also has them in line for the AFC's No. 3 seed.",
+        "Lawrence did not practice Wednesday or Thursday and remains in the concussion protocol. Liam Coen hasn't ruled him out, but Ewers, who went 1-2 in three starts for Miami last season, would make his first Jaguars start.",
+        "J.K. Dobbins scored in his Jaguars debut, Bhayshul Tuten is back from injury, and WR Parker Washington (shoulder) was a full participant Thursday after missing three games.",
         "Houston is no longer a realistic playoff contender and lost RB David Montgomery for the season."
       ],
       "look": [
-        "Check the Jaguars' QB news late in the week; an Ewers start would make this a different game.",
+        "If Ewers starts, watch his first few throws and whether Jacksonville leans on short passes to settle him in.",
         "Watch Will Anderson Jr. against Jacksonville's patched-together offensive line.",
         "Count how often C.J. Stroud throws; he attempted 50 passes last week without a reliable run game.",
         "Count Dobbins' and Tuten's carries; Jacksonville may lean on the run either way."
@@ -288,6 +297,8 @@
       ],
       "src": [
         {"t": "Black and Teal: Jaguars injury report", "u": "https://blackandteal.com/jaguars-1st-injury-report-vs-texans-trevor-lawrence-in-concussion-protocol-afc-south"},
+        {"t": "PFT: Lawrence DNP Thursday", "u": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-officially-dnp-thursday-parker-washington-upgraded-to-full"},
+        {"t": "Athlon: Ewers preps for start", "u": "https://athlonsports.com/nfl/jacksonville-jaguars/jaguars-quinn-ewers-start-trevor-lawrence-concussion-texans"},
         {"t": "PFT: Jaguars beat Steelers", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9"},
         {"t": "World Today News: Lawrence in protocol", "u": "https://www.world-today-news.com/trevor-lawrence-enters-concussion-protocol-after-jaguars-win-status-for-texans-game-in-doubt/"},
         {"t": "Yahoo: Lawrence status changes Houston prep", "u": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-uncertain-status-changes-023759428.html"},
@@ -336,7 +347,7 @@
         "The Buccaneers are long shots to catch the Panthers, but a loss would all but end it.",
         "The Saints are eliminated and have lost five straight, three by double digits; Kellen Moore is under pressure.",
         "Tampa Bay leads the NFL in interceptions and takeaways.",
-        "Bucky Irving, who posted a message this week that hinted at retirement, was excused from Wednesday's practice for personal reasons and is also listed with an ankle injury; Todd Bowles isn't sure he'll play.",
+        "Bucky Irving, who posted a message this week that hinted at retirement, has missed practice and is also listed with an ankle injury. Todd Bowles called his status fluid, and the Bucs were reported to be preparing without him, with Sean Tucker and Josh Williams leading the backfield.",
         "The Saints are in the top-10 draft mix."
       ],
       "look": [
@@ -352,6 +363,7 @@
       ],
       "src": [
         {"t": "CBS: Week 15 injuries", "u": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/"},
+        {"t": "Buccaneers: Irving status fluid", "u": "https://www.buccaneers.com/news/todd-bowles-bucky-irving-status-fluid-has-team-support"},
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
         {"t": "B/R: Week 14 takeaways", "u": "https://bleacherreport.com/articles/25543861-2026-nfl-week-14-biggest-takeaways-every-team"},
         {"t": "PFT: playoff picture", "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"},
@@ -455,7 +467,7 @@
       "why": [
         "Both teams are chasing the 11-2 Bears for the division. Per NFL.com, a win lifts Detroit's division odds from about 19% to 40% and Minnesota's from 35% to 53%; the loser drops to single digits.",
         "The Lions can clinch a playoff berth with a win and a Packers loss or tie.",
-        "Jahmyr Gibbs, the NFL's leading rusher, missed last week with an ankle injury; he was limited in Wednesday's practice, and Dan Campbell says the plan is for him to play. Backup Sione Vaki is in the concussion protocol.",
+        "Jahmyr Gibbs, the NFL's leading rusher, missed last week with an ankle injury; he was limited again Thursday but said he feels 90-95% better, and Dan Campbell says the plan is for him to play. Backup Sione Vaki is in the concussion protocol.",
         "Detroit is without Penei Sewell (injured reserve), Aidan Hutchinson (season) and S Brian Branch, while Minnesota lost sack leader Andrew Van Ginkel for the season.",
         "Justin Jefferson against a banged-up Lions secondary is the marquee matchup."
       ],
@@ -474,6 +486,7 @@
       "src": [
         {"t": "CBS: Week 15 injuries", "u": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/"},
         {"t": "ESPN: Week 15 lines", "u": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"},
+        {"t": "Yahoo: Week 15 injury report", "u": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-15-latest-news-updates-for-jahmyr-gibbs-trevor-lawrence-bucky-irving-and-more-for-fantasy-football-playoffs-143159544.html"},
         {"t": "SI: Gibbs news and SNF odds", "u": "https://www.si.com/betting/jahmyr-gibbs-injury-news-doesn-t-change-lions-vs-vikings-odds-for-sunday-night-football-in-week-15-2026"},
         {"t": "SI: Vikings lost key linebacker", "u": "https://www.si.com/nfl/lions/onsi/lions-will-face-vikings-team-week-15-that-lost-key-linebacker"},
         {"t": "Lions clinching scenarios", "u": "https://detroitsportsnation.com/detroit-lions-playoff-clinching-scenarios-week-15-2026/ddrysdale/detroit-lions/12/14/2026/515263/"},
@@ -489,8 +502,8 @@
       "lede": "Patrick Mahomes tweaked his hamstring last week but says he'll be ready. New England is a game out of the AFC field and hopes Tommy DeVito can play through a rib injury.",
       "why": [
         "Kansas City is one game behind Denver in the AFC West and holds a wild card; New England is one game behind Cleveland and Pittsburgh for the last spot. NFL.com says a win would lift the Patriots' playoff odds from about 52% to 79%.",
-        "Tommy DeVito hurt his ribs against Minnesota and missed Tuesday's practice, but Mike Vrabel is optimistic he'll play; with Drake Maye out, Behren Morton is next in line.",
-        "Mahomes threw a late red-zone interception in Cincinnati and hurt his hamstring on a sideline run, but he expects to play.",
+        "Tommy DeVito hurt his ribs against Minnesota but was back at practice on a limited basis, and Mike Vrabel is optimistic he'll play; with Drake Maye out, Behren Morton is next in line.",
+        "Mahomes threw a late red-zone interception in Cincinnati and hurt his hamstring on a sideline run, but he was a full participant in Thursday's practice and expects to play.",
         "New England won the turnover battle against Minnesota last week but managed only 193 yards of offense, and DeVito was hit 10 times."
       ],
       "look": [
@@ -507,6 +520,7 @@
       ],
       "src": [
         {"t": "Yahoo: Mahomes hamstring, DeVito ribs", "u": "https://sports.yahoo.com/nfl/articles/mahomes-shrugs-off-hamstring-devito-162205353.html"},
+        {"t": "Yahoo: Chiefs-Patriots Thursday injury report", "u": "https://sports.yahoo.com/nfl/articles/chiefs-patriots-week-15-thursday-213000165.html"},
         {"t": "Yahoo: Vrabel's DeVito update", "u": "https://sports.yahoo.com/nfl/articles/mike-vrabel-tommy-devito-injury-234001544.html"},
         {"t": "CBS: Morton next man up", "u": "https://cbssports.com/fantasy/football/news/patriots-behren-morton-next-man-up-for-week-15-if-devito-cant-play"},
         {"t": "NFL.com: Week 15 playoff probabilities", "u": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures"},

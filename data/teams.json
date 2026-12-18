@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T08:11:59-05:00",
+    "updated":  "2026-12-18T08:25:00-05:00",
     "asOf":  "Records entering Week 15",
     "teams":  {
                   "Bills":  {
@@ -214,7 +214,7 @@
                   "Chargers":  {
                                    "c":  "AFC",
                                    "d":  "West",
-                                   "r":  "2-11",
+                                   "r":  "2-12",
                                    "stars":  [
                                                  {
                                                      "n":  "Justin Herbert",
@@ -385,7 +385,7 @@
                   "49ers":  {
                                 "c":  "NFC",
                                 "d":  "West",
-                                "r":  "12-1",
+                                "r":  "13-1",
                                 "stars":  [
                                               {
                                                   "n":  "Brock Purdy",
